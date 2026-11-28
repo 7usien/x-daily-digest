@@ -4,61 +4,173 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>إحاطة X اليومية — 28 نوفمبر 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#f5f7fb; --card:#fff; --ink:#1d2433; --muted:#6b7385; --line:#e3e7ef; --accent:#1d4ed8; }
+  :root {
+    --bg: #0b0f17;
+    --surface: #131a26;
+    --surface-2: #1a2333;
+    --line: #243047;
+    --text: #e6ebf5;
+    --muted: #8b97ad;
+    --accent: #60a5fa;
+    --accent-2: #a78bfa;
+    --good: #34d399;
+    --warn: #fbbf24;
+    --radius: 14px;
+  }
   * { box-sizing: border-box; }
-  body { margin:0; font-family: "Segoe UI", Tahoma, "Noto Naskh Arabic", sans-serif; background:var(--bg); color:var(--ink); line-height:1.7; }
-  header { background:linear-gradient(135deg,#1e3a8a,#2563eb); color:#fff; padding:28px 20px; }
-  header h1 { margin:0 0 6px; font-size:1.6rem; }
-  header p { margin:0; opacity:.9; font-size:.95rem; }
-  main { max-width:1080px; margin:0 auto; padding:20px; }
-  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:12px; margin:-40px 0 24px; }
-  .stat { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; box-shadow:0 2px 8px rgba(0,0,0,.04); }
-  .stat b { display:block; font-size:1.5rem; color:var(--accent); }
-  .stat span { color:var(--muted); font-size:.9rem; }
-  section { margin:26px 0; }
-  h2 { font-size:1.25rem; border-right:4px solid var(--accent); padding-right:10px; margin:0 0 12px; }
-  .trends { display:grid; grid-template-columns:1fr 1fr; gap:14px; }
-  @media (max-width:700px){ .trends{grid-template-columns:1fr;} }
-  .box { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; }
-  .box h3 { margin:0 0 8px; font-size:1rem; }
-  ol, ul { margin:0; padding-right:20px; }
-  li { margin:3px 0; }
-  .note { background:#fff8e1; border:1px solid #f1d98a; border-radius:12px; padding:12px 14px; color:#5b4a00; font-size:.92rem; }
-  .cards { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:12px; }
-  .tw { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px; display:flex; flex-direction:column; gap:8px; }
-  .tw .meta { display:flex; justify-content:space-between; gap:8px; font-size:.82rem; color:var(--muted); }
-  .tw .src { font-weight:700; color:var(--ink); }
-  .tw p { margin:0; font-size:.95rem; }
-  .tw .eng { font-size:.8rem; color:var(--muted); }
-  .tw a { color:var(--accent); text-decoration:none; font-size:.85rem; }
-  .tag { display:inline-block; background:#eef2ff; color:#3730a3; border-radius:999px; padding:2px 10px; font-size:.78rem; }
-  footer { color:var(--muted); font-size:.85rem; text-align:center; padding:24px; }
+  html { color-scheme: dark; }
+  body {
+    margin: 0;
+    font-family: "IBM Plex Sans Arabic", system-ui, sans-serif;
+    font-size: 15px;
+    line-height: 1.75;
+    background: var(--bg);
+    color: var(--text);
+  }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+
+  /* Header */
+  header {
+    background: linear-gradient(135deg, #0f1d3d 0%, #1b1f4b 60%, #2a1a4a 100%);
+    border-bottom: 1px solid var(--line);
+    padding: 36px 0 30px;
+  }
+  .eyebrow { color: var(--accent); font-size: .85rem; font-weight: 600; letter-spacing: .02em; }
+  header h1 { margin: 6px 0 8px; font-size: 2rem; font-weight: 700; }
+  .sub { color: var(--muted); font-size: .92rem; }
+
+  /* KPI strip */
+  .kpis {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin: -26px 0 8px;
+  }
+  .kpi {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+  }
+  .kpi .v { font-size: 1.7rem; font-weight: 700; color: var(--text); line-height: 1.2; }
+  .kpi .l { color: var(--muted); font-size: .85rem; }
+  .kpi.warn .v { color: var(--warn); font-size: 1.1rem; font-weight: 600; padding-top: 6px; }
+  @media (max-width: 760px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
+
+  section { margin: 34px 0; }
+  .sec-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+  h2 { margin: 0; font-size: 1.2rem; font-weight: 600; }
+  .count {
+    background: var(--surface-2);
+    color: var(--muted);
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    padding: 2px 12px;
+    font-size: .8rem;
+  }
+
+  /* Highlights */
+  .highlights {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 18px 20px;
+  }
+  .highlights ul { margin: 0; padding-right: 18px; }
+  .highlights li { margin: 6px 0; }
+  .highlights b { color: var(--accent); font-weight: 600; }
+
+  /* Trends */
+  .trends { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+  @media (max-width: 760px) { .trends { grid-template-columns: 1fr; } }
+  .panel {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+  }
+  .panel h3 { margin: 0 0 10px; font-size: 1rem; font-weight: 600; color: var(--accent-2); }
+  .panel ol { margin: 0; padding-right: 20px; }
+  .panel li { margin: 4px 0; }
+  .panel.empty { color: var(--muted); }
+  .panel.empty strong { color: var(--warn); font-weight: 600; }
+
+  /* Tweet cards */
+  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
+  .tw {
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    transition: border-color .15s ease, transform .15s ease;
+  }
+  .tw:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .tw .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: .8rem; color: var(--muted); }
+  .tw .src { color: var(--text); font-weight: 600; font-size: .88rem; }
+  .tw p { margin: 0; font-size: .93rem; color: #d3dbea; }
+  .tw .foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 8px; border-top: 1px dashed var(--line); font-size: .8rem; color: var(--muted); }
+  .tw .foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
+  .tw .foot a:hover { text-decoration: underline; }
+  .eng span { margin-left: 10px; }
+
+  .note {
+    background: #201a0b;
+    border: 1px solid #5c4a1a;
+    color: #f5d68a;
+    border-radius: var(--radius);
+    padding: 14px 18px;
+    font-size: .9rem;
+  }
+  footer { color: var(--muted); font-size: .82rem; text-align: center; padding: 30px 0 44px; border-top: 1px solid var(--line); margin-top: 40px; }
 </style>
 </head>
 <body>
-<header>
-  <h1>إحاطة X اليومية</h1>
-  <p>تاريخ التقرير: 28 نوفمبر 2026 · نافذة المراجعة: 27 نوفمبر 10:56 إلى 28 نوفمبر 08:56 (UTC)</p>
-</header>
-<main>
 
-  <div class="stats">
-    <div class="stat"><b>430</b><span>تغريدة مؤرخة تم جمعها وتوحيدها</span></div>
-    <div class="stat"><b>415</b><span>بعد استبعاد الإعلانات والعروض</span></div>
-    <div class="stat"><b>4</b><span>تصنيفات في هذا التقرير</span></div>
-    <div class="stat"><b>0</b><span>ترند مصر (لم يُجمع بعد)</span></div>
+<header>
+  <div class="wrap">
+    <div class="eyebrow">إحاطة X اليومية</div>
+    <h1>تقرير 28 نوفمبر 2026</h1>
+    <div class="sub">نافذة المراجعة: 27 نوفمبر 10:56 إلى 28 نوفمبر 08:56 (UTC)</div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="kpis">
+    <div class="kpi"><div class="v">430</div><div class="l">تغريدة تم جمعها وتوحيدها</div></div>
+    <div class="kpi"><div class="v">415</div><div class="l">بعد استبعاد الإعلانات والعروض</div></div>
+    <div class="kpi"><div class="v">4</div><div class="l">تصنيفات في التقرير</div></div>
+    <div class="kpi warn"><div class="v">مصر: لم تُجمع</div><div class="l">الترند المصري يحتاج إعداداً في X</div></div>
   </div>
 
-  <div class="note">
-    <strong>حدود التقرير:</strong> الجمع من حسابات أتابعها فقط، ومن نتائج البحث في X، وليس من كل التغريدات المنشورة. لم أجد نتائج لساعات 15:00 إلى 16:00 (27 نوفمبر) ولا من 09:00 إلى 10:58 (28 نوفمبر)، وتوقف البحث مؤقتاً بسبب قيود X. التصنيف تقريبي بالكلمات المفتاحية. تُعرض أعلى 8 تغريدات في كل تصنيف حسب التفاعل.
+  <div class="note" style="margin-top:18px">
+    <strong>حدود التقرير:</strong> الجمع من حسابات أتابعها ومن نتائج البحث في X، وليس من كل ما نُشر. لا توجد تغريدات مجمعة لساعات 15:00 إلى 16:00 يوم 27 نوفمبر، ولا من 09:00 إلى 10:58 يوم 28 نوفمبر، لأن X توقف البحث مؤقتاً. التصنيف بالكلمات المفتاحية وقد يحمل أخطاء. تُعرض أعلى 8 تغريدات في كل تصنيف حسب التفاعل.
   </div>
 
   <section>
-    <h2>ترند اليوم</h2>
+    <div class="sec-head"><h2>أبرز ما حدث</h2></div>
+    <div class="highlights">
+      <ul>
+        <li><b>التصعيد في اليمن:</b> التحالف أعلن اعتراض صواريخ ومسيّرات باتجاه الرياض والجنوب، وتدمير منصات وأهداف في صنعاء والحديدة، وتبعه تضامن من الكويت وقطر وفرنسا.</li>
+        <li><b>حلف مكة الدفاعي:</b> السعودية وباكستان وتركيا تؤكد التزامها بالدفاع الجماعي، وإندونيسيا ترفض الانضمام.</li>
+        <li><b>الأسواق:</b> مراجعة MSCI الاثنين المقبل قد تحرّك سيولة كبيرة في السوق السعودي، وسوق دبي ارتفع نحو 14% في نوفمبر.</li>
+        <li><b>الذكاء الاصطناعي:</b> أدوات بناء المحتوى والفيديو بالوكلاء تتوسع، مع نقاش حول شركات يديرها الذكاء الاصطناعي بشكل مستقل.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-head"><h2>الترند اليوم</h2></div>
     <div class="trends">
-      <div class="box">
-        <h3>🇸🇦 السعودية (من تبويب Explore)</h3>
+      <div class="panel">
+        <h3>🇸🇦 السعودية</h3>
         <ol>
           <li>#الاتحاد_نيوم</li>
           <li>#كلمه_ولو__جبرر_خاطر</li>
@@ -72,72 +184,76 @@
           <li>فينالدوم</li>
         </ol>
       </div>
-      <div class="box">
+      <div class="panel empty">
         <h3>🇪🇬 مصر</h3>
-        <p>لم أتمكن من جمع ترند مصر، لأن تبويب Explore يعرض ترند موقع الحساب (السعودية). يحتاج تغيير موقع الترند في إعدادات X.</p>
+        <p><strong>لم يُجمع بعد.</strong> تبويب Explore يعرض ترند موقع الحساب، وهو السعودية. يلزم تغيير موقع الترند في إعدادات X لجمع ترند مصر.</p>
       </div>
     </div>
   </section>
 
   <section>
-    <h2>🚨 أمن وسياسة وأنظمة <span class="tag">110 تغريدة مطابقة</span></h2>
+    <div class="sec-head"><h2>🚨 أمن وسياسة وأنظمة <span class="count">110 تغريدة</span></h2></div>
     <div class="cards">
-      <article class="tw"><div class="meta"><span class="src">@CJFCSpox</span><span>27 نوفمبر 11:21</span></div><p>التحالف: اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض.</p><div class="eng">7,324 إعجاب · 2,075 إعادة نشر</div><a href="https://x.com/CJFCSpox/status/2126275237398430202">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@CJFCSpox</span><span>28 نوفمبر 03:11</span></div><p>التحالف: الدفاع الجوي اعترض ودمر صاروخ طواف (كروز) أطلقته الميليشيا الحوثية باتجاه منطقة الرياض.</p><div class="eng">6,447 إعجاب · 1,878 إعادة نشر</div><a href="https://x.com/CJFCSpox/status/2126514230325035094">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 23:52</span></div><p>مشهد من إسلام آباد يجسّد الشراكة بين دول حلف مكة الدفاعي.</p><div class="eng">6,169 إعجاب · 819 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126464111928336604">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 14:14</span></div><p>رواتب وبدلات ومكافآت.. أبرز مزايا القضاة: سيارة بقيمة 250 ألف ريال كل 4 سنوات، وبدل سكن سنوي يعادل 3 رواتب.</p><div class="eng">5,098 إعجاب · 554 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126318831152795773">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 20:25</span></div><p>رئيس الوزراء الباكستاني يستقبل وزير الدفاع الأمير خالد بن سلمان في إسلام آباد.</p><div class="eng">2,957 إعجاب · 376 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126412199732380141">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 12:11</span></div><p>بقرار رسمي: يُحظر استخدام لغة أو سلوك تعسفي أو مسيء تجاه المستهلك. (نظام حماية المستهلك)</p><div class="eng">2,144 إعجاب · 245 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126287682083193271">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>28 نوفمبر 03:15</span></div><p>عاجل: اعتراض وتدمير صاروخ طواف (كروز) أطلقته الميليشيا الحوثية باتجاه منطقة الرياض. (التحالف)</p><div class="eng">1,889 إعجاب · 203 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126515277416554577">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 23:14</span></div><p>عاجل: الآن.. قصف مواقع حوثية في صنعاء.</p><div class="eng">1,858 إعجاب · 206 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126454745728712704">عرض التغريدة ↗</a></article>
+      <article class="tw"><div class="top"><span class="src">@CJFCSpox</span><span>27 نوفمبر · 11:21</span></div><p>التحالف: اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية باتجاه منطقة الرياض.</p><div class="foot"><span class="eng"><span>7,324 إعجاب</span><span>2,075 إعادة نشر</span></span><a href="https://x.com/CJFCSpox/status/2126275237398430202">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@CJFCSpox</span><span>28 نوفمبر · 03:11</span></div><p>التحالف: الدفاع الجوي اعترض ودمر صاروخ طواف (كروز) أطلقته الميليشيا الحوثية باتجاه منطقة الرياض.</p><div class="foot"><span class="eng"><span>6,447 إعجاب</span><span>1,878 إعادة نشر</span></span><a href="https://x.com/CJFCSpox/status/2126514230325035094">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 23:52</span></div><p>مشهد من إسلام آباد يجسّد الشراكة بين دول حلف مكة الدفاعي.</p><div class="foot"><span class="eng"><span>6,169 إعجاب</span><span>819 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126464111928336604">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 14:14</span></div><p>أبرز مزايا القضاة: سيارة بقيمة 250 ألف ريال كل 4 سنوات، وبدل سكن سنوي يعادل 3 رواتب.</p><div class="foot"><span class="eng"><span>5,098 إعجاب</span><span>554 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126318831152795773">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 20:25</span></div><p>رئيس الوزراء الباكستاني يستقبل وزير الدفاع الأمير خالد بن سلمان في إسلام آباد.</p><div class="foot"><span class="eng"><span>2,957 إعجاب</span><span>376 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126412199732380141">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 12:11</span></div><p>يُحظر استخدام لغة أو سلوك تعسفي أو مسيء تجاه المستهلك (نظام حماية المستهلك).</p><div class="foot"><span class="eng"><span>2,144 إعجاب</span><span>245 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126287682083193271">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>28 نوفمبر · 03:15</span></div><p>عاجل: اعتراض وتدمير صاروخ طواف (كروز) أطلقته الميليشيا الحوثية باتجاه منطقة الرياض.</p><div class="foot"><span class="eng"><span>1,889 إعجاب</span><span>203 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126515277416554577">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 23:14</span></div><p>عاجل: قصف مواقع حوثية في صنعاء.</p><div class="foot"><span class="eng"><span>1,858 إعجاب</span><span>206 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126454745728712704">فتح ↗</a></div></article>
     </div>
   </section>
 
   <section>
-    <h2>📈 اقتصاد وأسواق <span class="tag">98 تغريدة مطابقة</span></h2>
+    <div class="sec-head"><h2>📈 اقتصاد وأسواق <span class="count">98 تغريدة</span></h2></div>
     <div class="cards">
-      <article class="tw"><div class="meta"><span class="src">@Investment_corn</span><span>27 نوفمبر 11:57</span></div><p>مزاد إغلاق استثنائي في السوق السعودي الاثنين المقبل مع مراجعة MSCI، وتقديرات تشير إلى 7 شركات قد تتجاوز أسهمها المتداولة 1,000% من متوسط التداول اليومي.</p><div class="eng">63 إعجاب · 10 إعادة نشر</div><a href="https://x.com/Investment_corn/status/2126284231902908879">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@Ezzo_Khrais</span><span>27 نوفمبر 11:54</span></div><p>تقرير بلومبرغ: سوق دبي يمحو خسائر الحرب، وارتفع مؤشر DFM نحو 14% في نوفمبر، وهي أكبر مكاسب شهرية منذ أبريل 2020.</p><div class="eng">67 إعجاب · 21 إعادة نشر</div><a href="https://x.com/Ezzo_Khrais/status/2126283401422361040">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@malmuqti</span><span>27 نوفمبر 18:00</span></div><p>مصرف الراجحي يرفع العوائد: 5.1% لمدة شهر، و5.5% لثلاثة أشهر، و6.1% لستة أشهر.</p><div class="eng">142 إعجاب · 24 إعادة نشر</div><a href="https://x.com/malmuqti/status/2126375620418449637">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@DividendHunterX</span><span>27 نوفمبر 13:49</span></div><p>صناديق الريت بعد إضافة آخر التوزيعات: بعضها تجاوز 10%، منها الاستثمار ريت 12.04% وجدوى ريت السعودية 10.0%.</p><div class="eng">122 إعجاب · 19 إعادة نشر</div><a href="https://x.com/DividendHunterX/status/2126312441931759939">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@DividendHunterX</span><span>27 نوفمبر 12:06</span></div><p>بنك دبي الإسلامي يعلن الاستحواذ على كامل أسهم بنك الإمارات الإسلامي، في اندماج بنكي كبير في دبي.</p><div class="eng">إعجابات وإعادات نشر: لم تُسجل في البيانات المجمعة</div><a href="https://x.com/DividendHunterX/status/2126286553949294790">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@Dawoodsa117</span><span>27 نوفمبر 12:13</span></div><p>ما هي الأسهم السعودية في تاسي التي توزع أرباحاً ربع سنوية بانتظام خلال 2026، بناءً على إغلاق الخميس.</p><div class="eng">73 إعجاب · 18 إعادة نشر</div><a href="https://x.com/Dawoodsa117/status/2126288307684274306">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@AJELNEWS24</span><span>27 نوفمبر 17:30</span></div><p>العراق يعلن رسمياً: 100 مليار دولار خسائر البلاد جراء تهريب النفط عبر إقليم كردستان بين 2008 و2025.</p><div class="eng">20 إعجاب · 11 إعادة نشر</div><a href="https://x.com/AJELNEWS24/status/2126367954170482921">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@mubasher</span><span>27 نوفمبر 12:00</span></div><p>أوبك+ تتجه لتثبيت مستهدفات إنتاج النفط في الربع الأول من 2027، بحسب مصادر نقلتها رويترز.</p><div class="eng">إعجابات وإعادات نشر: لم تُسجل في البيانات المجمعة</div><a href="https://x.com/mubasher/status/2126284909018788239">عرض التغريدة ↗</a></article>
+      <article class="tw"><div class="top"><span class="src">@Investment_corn</span><span>27 نوفمبر · 11:57</span></div><p>مزاد إغلاق استثنائي في السوق السعودي الاثنين المقبل مع مراجعة MSCI، وتقديرات تشير إلى 7 شركات قد تتجاوز أسهمها 1,000% من متوسط التداول اليومي.</p><div class="foot"><span class="eng"><span>63 إعجاب</span><span>10 إعادة نشر</span></span><a href="https://x.com/Investment_corn/status/2126284231902908879">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@Ezzo_Khrais</span><span>27 نوفمبر · 11:54</span></div><p>تقرير بلومبرغ: سوق دبي يمحو خسائر الحرب، وارتفع مؤشر DFM نحو 14% في نوفمبر، أكبر مكسب شهري منذ أبريل 2020.</p><div class="foot"><span class="eng"><span>67 إعجاب</span><span>21 إعادة نشر</span></span><a href="https://x.com/Ezzo_Khrais/status/2126283401422361040">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@malmuqti</span><span>27 نوفمبر · 18:00</span></div><p>مصرف الراجحي يرفع العوائد: 5.1% لشهر، و5.5% لثلاثة أشهر، و6.1% لستة أشهر.</p><div class="foot"><span class="eng"><span>142 إعجاب</span><span>24 إعادة نشر</span></span><a href="https://x.com/malmuqti/status/2126375620418449637">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@DividendHunterX</span><span>27 نوفمبر · 13:49</span></div><p>صناديق الريت بعد آخر التوزيعات: بعضها تجاوز 10%، منها الاستثمار ريت 12.04% وجدوى ريت السعودية 10.0%.</p><div class="foot"><span class="eng"><span>122 إعجاب</span><span>19 إعادة نشر</span></span><a href="https://x.com/DividendHunterX/status/2126312441931759939">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@DividendHunterX</span><span>27 نوفمبر · 12:06</span></div><p>بنك دبي الإسلامي يعلن الاستحواذ على كامل أسهم بنك الإمارات الإسلامي.</p><div class="foot"><span class="eng"><span>لم تُسجل في البيانات</span></span><a href="https://x.com/DividendHunterX/status/2126286553949294790">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@Dawoodsa117</span><span>27 نوفمبر · 12:13</span></div><p>الأسهم السعودية في تاسي التي توزع أرباحاً ربع سنوية بانتظام خلال 2026، بناءً على إغلاق الخميس.</p><div class="foot"><span class="eng"><span>73 إعجاب</span><span>18 إعادة نشر</span></span><a href="https://x.com/Dawoodsa117/status/2126288307684274306">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@AJELNEWS24</span><span>27 نوفمبر · 17:30</span></div><p>العراق يعلن رسمياً: 100 مليار دولار خسائر من تهريب النفط عبر إقليم كردستان بين 2008 و2025.</p><div class="foot"><span class="eng"><span>20 إعجاب</span><span>11 إعادة نشر</span></span><a href="https://x.com/AJELNEWS24/status/2126367954170482921">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@mubasher</span><span>27 نوفمبر · 12:00</span></div><p>أوبك+ تتجه لتثبيت مستهدفات إنتاج النفط في الربع الأول من 2027، بحسب مصادر نقلتها رويترز.</p><div class="foot"><span class="eng"><span>لم تُسجل في البيانات</span></span><a href="https://x.com/mubasher/status/2126284909018788239">فتح ↗</a></div></article>
     </div>
   </section>
 
   <section>
-    <h2>🤖 ذكاء اصطناعي وتقنية <span class="tag">64 تغريدة مطابقة</span></h2>
+    <div class="sec-head"><h2>🤖 ذكاء اصطناعي وتقنية <span class="count">64 تغريدة</span></h2></div>
     <div class="cards">
-      <article class="tw"><div class="meta"><span class="src">@gregisenberg</span><span>27 نوفمبر 16:43</span></div><p>اتجاه جديد: تؤسس الشركة برأس مال مخاطر، ثم تفشل، فيصبح المؤسس صانع محتوى يحقق 500 ألف إلى 5 ملايين دولار سنوياً، ويحتضن مشاريع مستقلة.</p><div class="eng">3,283 إعجاب · 197 إعادة نشر</div><a href="https://x.com/gregisenberg/status/2126356350875709581">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@rileybrown</span><span>27 نوفمبر 21:41</span></div><p>إطلاق v2video: "GitHub" لتحرير الفيديو بالوكلاء الذكيين، مفتوح المصدر ومجاني، يحفظ كل نسخة مع البرومبتات والملفات والتعليقات.</p><div class="eng">2,218 إعجاب · 183 إعادة نشر</div><a href="https://x.com/rileybrown/status/2126431351914233943">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@alex_prompter</span><span>27 نوفمبر 18:07</span></div><p>مشروع قانون في ديلاوير يسمح بتشغيل وكلاء الذكاء الاصطناعي لكيانات تجارية بشكل مستقل (النص ظهر مقطوعاً في الجمع).</p><div class="eng">1,205 إعجاب · 81 إعادة نشر</div><a href="https://x.com/alex_prompter/status/2126377322899288319">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@gregisenberg</span><span>27 نوفمبر 21:18</span></div><p>الحاجة إلى "YC" للشركات المستقلة الصغيرة التي يديرها الذكاء الاصطناعي في معظمها، ويقودها صانعو المحتوى.</p><div class="eng">664 إعجاب · 25 إعادة نشر</div><a href="https://x.com/gregisenberg/status/2126425412200964224">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@alex_prompter</span><span>27 نوفمبر 16:21</span></div><p>ألغى كاتب اشتراكه في Granola، ويستخدم Wispr Flow للإملاء وأوامر صوتية تُدخل النصوص مباشرة.</p><div class="eng">601 إعجاب · 45 إعادة نشر</div><a href="https://x.com/alex_prompter/status/2126350674439139370">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@EXM7777</span><span>27 نوفمبر 17:59</span></div><p>طريقة بناء مهارة لـ Gemini لكتابة محتوى بشري الأسلوب: مرحلة تشخيص تفحص العبارات الممنوعة والجمل المتكررة، ثم مرحلة إعادة الكتابة.</p><div class="eng">531 إعجاب · 30 إعادة نشر</div><a href="https://x.com/EXM7777/status/2126375264297083076">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@DavidOndrej1</span><span>27 نوفمبر 21:19</span></div><p>Anthropic تستقطب موظفين من Cloudflare بقوة، وهذا قد يكشف عن تحركاتها القادمة.</p><div class="eng">423 إعجاب · 14 إعادة نشر</div><a href="https://x.com/DavidOndrej1/status/2126425626525761928">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@Electronynet</span><span>27 نوفمبر 18:08</span></div><p>تيليجرام يهاجم Apple وGoogle في تغريدة لاذعة من حسابه الرسمي على X.</p><div class="eng">171 إعجاب · 17 إعادة نشر</div><a href="https://x.com/Electronynet/status/2126377624767250857">عرض التغريدة ↗</a></article>
+      <article class="tw"><div class="top"><span class="src">@gregisenberg</span><span>27 نوفمبر · 16:43</span></div><p>اتجاه جديد: شركة تجمع رأس مال مخاطر ثم تفشل، فيتحول المؤسس إلى صانع محتوى يحقق 500 ألف إلى 5 ملايين دولار سنوياً، ويحتضن مشاريع مستقلة.</p><div class="foot"><span class="eng"><span>3,283 إعجاب</span><span>197 إعادة نشر</span></span><a href="https://x.com/gregisenberg/status/2126356350875709581">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@rileybrown</span><span>27 نوفمبر · 21:41</span></div><p>إطلاق v2video: أداة مجانية ومفتوحة المصدر لتحرير الفيديو بالوكلاء الذكيين، تحفظ كل نسخة مع البرومبتات والملفات.</p><div class="foot"><span class="eng"><span>2,218 إعجاب</span><span>183 إعادة نشر</span></span><a href="https://x.com/rileybrown/status/2126431351914233943">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@alex_prompter</span><span>27 نوفمبر · 18:07</span></div><p>مشروع قانون في ديلاوير يسمح بتشغيل وكلاء الذكاء الاصطناعي لكيانات تجارية بشكل مستقل (النص ظهر مقطوعاً).</p><div class="foot"><span class="eng"><span>1,205 إعجاب</span><span>81 إعادة نشر</span></span><a href="https://x.com/alex_prompter/status/2126377322899288319">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@gregisenberg</span><span>27 نوفمبر · 21:18</span></div><p>الحاجة إلى "YC" للشركات المستقلة الصغيرة التي يديرها الذكاء الاصطناعي ويقودها صانعو المحتوى.</p><div class="foot"><span class="eng"><span>664 إعجاب</span><span>25 إعادة نشر</span></span><a href="https://x.com/gregisenberg/status/2126425412200964224">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@alex_prompter</span><span>27 نوفمبر · 16:21</span></div><p>كاتب ألغى اشتراكه في Granola، ويستخدم Wispr Flow للإملاء والأوامر الصوتية التي تُدخل النصوص مباشرة.</p><div class="foot"><span class="eng"><span>601 إعجاب</span><span>45 إعادة نشر</span></span><a href="https://x.com/alex_prompter/status/2126350674439139370">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@EXM7777</span><span>27 نوفمبر · 17:59</span></div><p>طريقة بناء مهارة لـ Gemini لكتابة محتوى بشري الأسلوب: تشخيص العبارات الممنوعة والجمل المتكررة، ثم إعادة الكتابة.</p><div class="foot"><span class="eng"><span>531 إعجاب</span><span>30 إعادة نشر</span></span><a href="https://x.com/EXM7777/status/2126375264297083076">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@DavidOndrej1</span><span>27 نوفمبر · 21:19</span></div><p>Anthropic تستقطب موظفين من Cloudflare بقوة، وقد يكشف ذلك عن تحركاتها القادمة.</p><div class="foot"><span class="eng"><span>423 إعجاب</span><span>14 إعادة نشر</span></span><a href="https://x.com/DavidOndrej1/status/2126425626525761928">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@Electronynet</span><span>27 نوفمبر · 18:08</span></div><p>تيليجرام يهاجم Apple وGoogle في تغريدة لاذعة من حسابه الرسمي على X.</p><div class="foot"><span class="eng"><span>171 إعجاب</span><span>17 إعادة نشر</span></span><a href="https://x.com/Electronynet/status/2126377624767250857">فتح ↗</a></div></article>
     </div>
   </section>
 
   <section>
-    <h2>💬 ثقافة ونقاش وأخرى <span class="tag">143 تغريدة مطابقة</span></h2>
+    <div class="sec-head"><h2>💬 ثقافة ونقاش وأخرى <span class="count">143 تغريدة</span></h2></div>
     <div class="cards">
-      <article class="tw"><div class="meta"><span class="src">@egeberkina</span><span>27 نوفمبر 20:40</span></div><p>Postcards from Indonesia — منشور مقتبس مع رسالة "Ahlan Masr".</p><div class="eng">18,998 إعجاب · 3,747 إعادة نشر</div><a href="https://x.com/egeberkina/status/2126415966548455725">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 14:23</span></div><p>إيطاليا: حظر ارتداء النقاب والبرقع داخل المدارس، فيما لا يشمل الحظر ارتداء الحجاب.</p><div class="eng">2,573 إعجاب · 300 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126320962685767792">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@AbdulElSayed</span><span>27 نوفمبر 19:27</span></div><p>Michigan-grown ingredients and a deep love for Detroit: how Sister Pie brings people together.</p><div class="eng">2,053 إعجاب · 317 إعادة نشر</div><a href="https://x.com/AbdulElSayed/status/2126397601323040979">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 16:06</span></div><p>كيف خبأ مقيم يمني 21 ألف قرص داخل مركبته؟ (الخبر كاملاً في الرابط)</p><div class="eng">1,397 إعجاب · 346 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126346984135029092">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 20:17</span></div><p>يُسمح للمواطن بتحديث صورة هويته الوطنية عبر أبشر مرة واحدة كل عام. (الأحوال المدنية)</p><div class="eng">1,232 إعجاب · 142 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126410179088421339">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 20:23</span></div><p>وجود الرصاص في بعض مكملات البروتين قد يؤدي إلى تلف الكلى والدماغ، بحسب الدكتور محمد الأحمدي.</p><div class="eng">1,018 إعجاب · 151 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126411493897892191">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 14:10</span></div><p>الجمعة اليوم.. أجواء إيمانية ومشاهد مفعمة بالسكينة.</p><div class="eng">909 إعجاب · 157 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126317724884242590">عرض التغريدة ↗</a></article>
-      <article class="tw"><div class="meta"><span class="src">@SaudiNews50</span><span>27 نوفمبر 12:16</span></div><p>تعيين الحاصل على الدبلوم العالي للعلوم القانونية من معهد الإدارة العامة بشروط محددة.</p><div class="eng">937 إعجاب · 81 إعادة نشر</div><a href="https://x.com/SaudiNews50/status/2126289120490295380">عرض التغريدة ↗</a></article>
+      <article class="tw"><div class="top"><span class="src">@egeberkina</span><span>27 نوفمبر · 20:40</span></div><p>منشور مقتبس عن إندونيسيا، ويتضمن رسالة موجهة لمصر.</p><div class="foot"><span class="eng"><span>18,998 إعجاب</span><span>3,747 إعادة نشر</span></span><a href="https://x.com/egeberkina/status/2126415966548455725">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 14:23</span></div><p>إيطاليا: حظر ارتداء النقاب والبرقع داخل المدارس، ولا يشمل الحظر الحجاب.</p><div class="foot"><span class="eng"><span>2,573 إعجاب</span><span>300 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126320962685767792">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@AbdulElSayed</span><span>27 نوفمبر · 19:27</span></div><p>مكونات من ميشيغان وحب كبير لديترويت: كيف تجمع Sister Pie الناس.</p><div class="foot"><span class="eng"><span>2,053 إعجاب</span><span>317 إعادة نشر</span></span><a href="https://x.com/AbdulElSayed/status/2126397601323040979">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 16:06</span></div><p>مقيم يمني يخبئ 21 ألف قرص مخدر داخل مركبته (التفاصيل في الرابط).</p><div class="foot"><span class="eng"><span>1,397 إعجاب</span><span>346 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126346984135029092">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 20:17</span></div><p>يُسمح للمواطن بتحديث صورة هويته الوطنية عبر أبشر مرة واحدة كل عام.</p><div class="foot"><span class="eng"><span>1,232 إعجاب</span><span>142 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126410179088421339">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 20:23</span></div><p>وجود الرصاص في بعض مكملات البروتين قد يؤدي إلى تلف الكلى والدماغ، بحسب الدكتور محمد الأحمدي.</p><div class="foot"><span class="eng"><span>1,018 إعجاب</span><span>151 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126411493897892191">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 14:10</span></div><p>الجمعة اليوم: أجواء إيمانية ومشاهد مفعمة بالسكينة.</p><div class="foot"><span class="eng"><span>909 إعجاب</span><span>157 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126317724884242590">فتح ↗</a></div></article>
+      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 12:16</span></div><p>شروط تعيين الحاصل على الدبلوم العالي للعلوم القانونية من معهد الإدارة العامة.</p><div class="foot"><span class="eng"><span>937 إعجاب</span><span>81 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126289120490295380">فتح ↗</a></div></article>
     </div>
   </section>
 
-  <footer>
-    أُعدّ هذا التقرير من تغريدات الحسابات التي أتابعها ونتائج البحث في X، ولم أتحقق من الأخبار خارج X. الأرقام تقريبية كما تظهر في الصفحة وقت الجمع.
-  </footer>
 </main>
+
+<footer>
+  <div class="wrap">
+    أُعدّ هذا التقرير من تغريدات الحسابات المتابَعة ونتائج البحث في X، ولم يُتحقق من الأخبار خارج X. الأرقام تقريبية كما ظهرت في الصفحة وقت الجمع.
+  </div>
+</footer>
+
 </body>
 </html>
