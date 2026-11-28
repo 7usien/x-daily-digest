@@ -1,259 +1,2173 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>إحاطة X اليومية — 28 نوفمبر 2026</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root {
-    --bg: #0b0f17;
-    --surface: #131a26;
-    --surface-2: #1a2333;
-    --line: #243047;
-    --text: #e6ebf5;
-    --muted: #8b97ad;
-    --accent: #60a5fa;
-    --accent-2: #a78bfa;
-    --good: #34d399;
-    --warn: #fbbf24;
-    --radius: 14px;
-  }
-  * { box-sizing: border-box; }
-  html { color-scheme: dark; }
-  body {
-    margin: 0;
-    font-family: "IBM Plex Sans Arabic", system-ui, sans-serif;
-    font-size: 15px;
-    line-height: 1.75;
-    background: var(--bg);
-    color: var(--text);
-  }
-  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
-
-  /* Header */
-  header {
-    background: linear-gradient(135deg, #0f1d3d 0%, #1b1f4b 60%, #2a1a4a 100%);
-    border-bottom: 1px solid var(--line);
-    padding: 36px 0 30px;
-  }
-  .eyebrow { color: var(--accent); font-size: .85rem; font-weight: 600; letter-spacing: .02em; }
-  header h1 { margin: 6px 0 8px; font-size: 2rem; font-weight: 700; }
-  .sub { color: var(--muted); font-size: .92rem; }
-
-  /* KPI strip */
-  .kpis {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 12px;
-    margin: -26px 0 8px;
-  }
-  .kpi {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 16px 18px;
-  }
-  .kpi .v { font-size: 1.7rem; font-weight: 700; color: var(--text); line-height: 1.2; }
-  .kpi .l { color: var(--muted); font-size: .85rem; }
-  .kpi.warn .v { color: var(--warn); font-size: 1.1rem; font-weight: 600; padding-top: 6px; }
-  @media (max-width: 760px) { .kpis { grid-template-columns: repeat(2, 1fr); } }
-
-  section { margin: 34px 0; }
-  .sec-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
-  h2 { margin: 0; font-size: 1.2rem; font-weight: 600; }
-  .count {
-    background: var(--surface-2);
-    color: var(--muted);
-    border: 1px solid var(--line);
-    border-radius: 999px;
-    padding: 2px 12px;
-    font-size: .8rem;
-  }
-
-  /* Highlights */
-  .highlights {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 18px 20px;
-  }
-  .highlights ul { margin: 0; padding-right: 18px; }
-  .highlights li { margin: 6px 0; }
-  .highlights b { color: var(--accent); font-weight: 600; }
-
-  /* Trends */
-  .trends { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  @media (max-width: 760px) { .trends { grid-template-columns: 1fr; } }
-  .panel {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 16px 18px;
-  }
-  .panel h3 { margin: 0 0 10px; font-size: 1rem; font-weight: 600; color: var(--accent-2); }
-  .panel ol { margin: 0; padding-right: 20px; }
-  .panel li { margin: 4px 0; }
-  .panel.empty { color: var(--muted); }
-  .panel.empty strong { color: var(--warn); font-weight: 600; }
-
-  /* Tweet cards */
-  .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 12px; }
-  .tw {
-    background: var(--surface);
-    border: 1px solid var(--line);
-    border-radius: var(--radius);
-    padding: 14px 16px;
-    display: flex;
-    flex-direction: column;
-    gap: 8px;
-    transition: border-color .15s ease, transform .15s ease;
-  }
-  .tw:hover { border-color: var(--accent); transform: translateY(-2px); }
-  .tw .top { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: .8rem; color: var(--muted); }
-  .tw .src { color: var(--text); font-weight: 600; font-size: .88rem; }
-  .tw p { margin: 0; font-size: .93rem; color: #d3dbea; }
-  .tw .foot { display: flex; justify-content: space-between; align-items: center; margin-top: auto; padding-top: 8px; border-top: 1px dashed var(--line); font-size: .8rem; color: var(--muted); }
-  .tw .foot a { color: var(--accent); text-decoration: none; font-weight: 500; }
-  .tw .foot a:hover { text-decoration: underline; }
-  .eng span { margin-left: 10px; }
-
-  .note {
-    background: #201a0b;
-    border: 1px solid #5c4a1a;
-    color: #f5d68a;
-    border-radius: var(--radius);
-    padding: 14px 18px;
-    font-size: .9rem;
-  }
-  footer { color: var(--muted); font-size: .82rem; text-align: center; padding: 30px 0 44px; border-top: 1px solid var(--line); margin-top: 40px; }
-</style>
-</head>
-<body>
-
-<header>
-  <div class="wrap">
-    <div class="eyebrow">إحاطة X اليومية</div>
-    <h1>تقرير 28 نوفمبر 2026</h1>
-    <div class="sub">نافذة المراجعة: 27 نوفمبر 10:56 إلى 28 نوفمبر 08:56 (UTC)</div>
-  </div>
-</header>
-
+:root{--bg:#0b0f17;--s:#131a26;--s2:#1a2333;--line:#243047;--t:#e6ebf5;--m:#8b97ad;--a:#60a5fa;--a2:#a78bfa;--w:#fbbf24}
+*{box-sizing:border-box}html{color-scheme:dark}
+body{margin:0;font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;font-size:15px;line-height:1.7;background:var(--bg);color:var(--t)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,#0f1d3d,#1b1f4b 60%,#2a1a4a);border-bottom:1px solid var(--line);padding:34px 0 28px}
+.eyebrow{color:var(--a);font-size:.85rem;font-weight:600}
+header h1{margin:6px 0 6px;font-size:2rem;font-weight:700}
+.sub{color:var(--m);font-size:.92rem}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:-22px 0 6px}
+.kpi{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.kpi .v{font-size:1.6rem;font-weight:700;line-height:1.2}.kpi .l{color:var(--m);font-size:.85rem}
+@media(max-width:760px){.kpis{grid-template-columns:1fr}}
+.note{background:#201a0b;border:1px solid #5c4a1a;color:#f5d68a;border-radius:14px;padding:12px 16px;font-size:.9rem;margin:16px 0}
+h2{margin:0;font-size:1.2rem;font-weight:600}
+.block{margin:30px 0}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 12px;flex-wrap:wrap}
+.count{background:var(--s2);color:var(--m);border:1px solid var(--line);border-radius:999px;padding:2px 12px;font-size:.8rem}
+.highlights,.panel,.sum{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.highlights ul,.sum ul{margin:0;padding-right:18px}.highlights li,.sum li{margin:6px 0}
+.sum{margin-bottom:12px;border-right:3px solid var(--a2)}
+.sum-t{color:var(--a2);font-weight:600;margin-bottom:4px;font-size:.92rem}
+.trends{display:grid;grid-template-columns:1fr;gap:12px}
+.panel h3{margin:0 0 8px;font-size:1rem;color:var(--a2)}
+.panel ol{margin:0;padding-right:20px}.panel li{margin:3px 0}
+.search{width:100%;background:var(--s);border:1px solid var(--line);color:var(--t);border-radius:12px;padding:10px 14px;font:inherit;margin:8px 0 4px}
+.search:focus{outline:none;border-color:var(--a)}
+.list{display:flex;flex-direction:column;gap:6px}
+.row{display:grid;grid-template-columns:132px 150px 1fr 74px;gap:12px;align-items:center;background:var(--s);border:1px solid var(--line);border-radius:12px;padding:9px 14px;color:var(--t);text-decoration:none;transition:border-color .15s}
+.row:hover{border-color:var(--a)}
+.time{color:var(--m);font-size:.8rem;white-space:nowrap}
+.who{color:var(--a);font-size:.85rem;font-weight:500;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.txt{font-size:.92rem;color:#d3dbea}
+.eng{color:var(--m);font-size:.8rem;text-align:left;white-space:nowrap}
+@media(max-width:820px){.row{grid-template-columns:1fr;gap:4px}.eng{text-align:right}}
+footer{color:var(--m);font-size:.82rem;text-align:center;padding:28px 0 44px;border-top:1px solid var(--line);margin-top:36px}
+</style></head><body>
+<header><div class="wrap"><div class="eyebrow">إحاطة X اليومية</div><h1>تقرير 28 نوفمبر 2026</h1>
+<div class="sub">نافذة المراجعة: 27 نوفمبر 10:56 إلى 28 نوفمبر 08:56 (UTC) · المصدر: X</div></div></header>
 <main class="wrap">
+<div class="kpis">
+ <div class="kpi"><div class="v">430</div><div class="l">تغريدة تم جمعها وتوحيدها</div></div>
+ <div class="kpi"><div class="v">415</div><div class="l">تغريدة بعد استبعاد الإعلانات والعروض، وكلها معروضة أدناه</div></div>
+ <div class="kpi"><div class="v">4</div><div class="l">تصنيفات، لكل منها ملخص عام</div></div>
+</div>
+<div class="note"><strong>حدود التقرير:</strong> الجمع من حسابات أتابعها ومن نتائج البحث في X، وليس من كل ما نُشر. لا توجد تغريدات مجمعة لساعات 15:00 إلى 16:00 يوم 27 نوفمبر، ولا من 09:00 إلى 10:58 يوم 28 نوفمبر، لأن X توقف البحث مؤقتاً. التصنيف بالكلمات المفتاحية وقد يحمل أخطاء.</div>
 
-  <div class="kpis">
-    <div class="kpi"><div class="v">430</div><div class="l">تغريدة تم جمعها وتوحيدها</div></div>
-    <div class="kpi"><div class="v">415</div><div class="l">بعد استبعاد الإعلانات والعروض</div></div>
-    <div class="kpi"><div class="v">4</div><div class="l">تصنيفات في التقرير</div></div>
-    <div class="kpi warn"><div class="v">مصر: لم تُجمع</div><div class="l">الترند المصري يحتاج إعداداً في X</div></div>
-  </div>
+<section class="block"><div class="sec-head"><h2>أبرز ما حدث</h2></div>
+<div class="highlights"><ul>
+ <li><b>التصعيد في اليمن:</b> التحالف يعلن اعتراض صواريخ ومسيّرات باتجاه الرياض والجنوب، وتضامن خليجي ودولي مع السعودية.</li>
+ <li><b>حلف مكة الدفاعي:</b> الاجتماع الثاني في إسلام آباد، وبيان مشترك للسعودية وباكستان وتركيا.</li>
+ <li><b>الأسواق:</b> مراجعة MSCI الاثنين المقبل، وسوق دبي يرتفع نحو 14% في نوفمبر.</li>
+ <li><b>الذكاء الاصطناعي:</b> أدوات الوكلاء تتوسع، مع نقاش حول نماذج Claude وGemini وNeon.</li>
+</ul></div></section>
 
-  <div class="note" style="margin-top:18px">
-    <strong>حدود التقرير:</strong> الجمع من حسابات أتابعها ومن نتائج البحث في X، وليس من كل ما نُشر. لا توجد تغريدات مجمعة لساعات 15:00 إلى 16:00 يوم 27 نوفمبر، ولا من 09:00 إلى 10:58 يوم 28 نوفمبر، لأن X توقف البحث مؤقتاً. التصنيف بالكلمات المفتاحية وقد يحمل أخطاء. تُعرض أعلى 8 تغريدات في كل تصنيف حسب التفاعل.
-  </div>
+<section class="block"><div class="sec-head"><h2>الترند اليوم في السعودية</h2><span class="count">من تبويب Explore</span></div>
+<div class="trends"><div class="panel"><ol>
+ <li>#الاتحاد_نيوم</li><li>#كلمه_ولو__جبرر_خاطر</li><li>#الوطن_امانه_وامنه_خط_احمر</li><li>#٢٠٣٠_بلا_نقاب59</li><li>#لات_الم</li>
+ <li>التوت الازرق</li><li>راكان الغامدي</li><li>اليوم السبت</li><li>اليوم الفضيل</li><li>فينالدوم</li>
+</ol></div></div></section>
 
-  <section>
-    <div class="sec-head"><h2>أبرز ما حدث</h2></div>
-    <div class="highlights">
-      <ul>
-        <li><b>التصعيد في اليمن:</b> التحالف أعلن اعتراض صواريخ ومسيّرات باتجاه الرياض والجنوب، وتدمير منصات وأهداف في صنعاء والحديدة، وتبعه تضامن من الكويت وقطر وفرنسا.</li>
-        <li><b>حلف مكة الدفاعي:</b> السعودية وباكستان وتركيا تؤكد التزامها بالدفاع الجماعي، وإندونيسيا ترفض الانضمام.</li>
-        <li><b>الأسواق:</b> مراجعة MSCI الاثنين المقبل قد تحرّك سيولة كبيرة في السوق السعودي، وسوق دبي ارتفع نحو 14% في نوفمبر.</li>
-        <li><b>الذكاء الاصطناعي:</b> أدوات بناء المحتوى والفيديو بالوكلاء تتوسع، مع نقاش حول شركات يديرها الذكاء الاصطناعي بشكل مستقل.</li>
-      </ul>
-    </div>
-  </section>
+<section class="block">
+<input class="search" id="q" type="search" placeholder="ابحث في كل التغريدات: اسم الحساب أو كلمة...">
 
-  <section>
-    <div class="sec-head"><h2>الترند اليوم</h2></div>
-    <div class="trends">
-      <div class="panel">
-        <h3>🇸🇦 السعودية</h3>
-        <ol>
-          <li>#الاتحاد_نيوم</li>
-          <li>#كلمه_ولو__جبرر_خاطر</li>
-          <li>#الوطن_امانه_وامنه_خط_احمر</li>
-          <li>#٢٠٣٠_بلا_نقاب59</li>
-          <li>#لات_الم</li>
-          <li>التوت الازرق</li>
-          <li>راكان الغامدي</li>
-          <li>اليوم السبت</li>
-          <li>اليوم الفضيل</li>
-          <li>فينالدوم</li>
-        </ol>
-      </div>
-      <div class="panel empty">
-        <h3>🇪🇬 مصر</h3>
-        <p><strong>لم يُجمع بعد.</strong> تبويب Explore يعرض ترند موقع الحساب، وهو السعودية. يلزم تغيير موقع الترند في إعدادات X لجمع ترند مصر.</p>
-      </div>
-    </div>
-  </section>
-
-  <section>
-    <div class="sec-head"><h2>🚨 أمن وسياسة وأنظمة <span class="count">110 تغريدة</span></h2></div>
-    <div class="cards">
-      <article class="tw"><div class="top"><span class="src">@CJFCSpox</span><span>27 نوفمبر · 11:21</span></div><p>التحالف: اعتراض وتدمير طائرة مسيرة أطلقتها الميليشيا الحوثية باتجاه منطقة الرياض.</p><div class="foot"><span class="eng"><span>7,324 إعجاب</span><span>2,075 إعادة نشر</span></span><a href="https://x.com/CJFCSpox/status/2126275237398430202">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@CJFCSpox</span><span>28 نوفمبر · 03:11</span></div><p>التحالف: الدفاع الجوي اعترض ودمر صاروخ طواف (كروز) أطلقته الميليشيا الحوثية باتجاه منطقة الرياض.</p><div class="foot"><span class="eng"><span>6,447 إعجاب</span><span>1,878 إعادة نشر</span></span><a href="https://x.com/CJFCSpox/status/2126514230325035094">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 23:52</span></div><p>مشهد من إسلام آباد يجسّد الشراكة بين دول حلف مكة الدفاعي.</p><div class="foot"><span class="eng"><span>6,169 إعجاب</span><span>819 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126464111928336604">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 14:14</span></div><p>أبرز مزايا القضاة: سيارة بقيمة 250 ألف ريال كل 4 سنوات، وبدل سكن سنوي يعادل 3 رواتب.</p><div class="foot"><span class="eng"><span>5,098 إعجاب</span><span>554 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126318831152795773">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 20:25</span></div><p>رئيس الوزراء الباكستاني يستقبل وزير الدفاع الأمير خالد بن سلمان في إسلام آباد.</p><div class="foot"><span class="eng"><span>2,957 إعجاب</span><span>376 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126412199732380141">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 12:11</span></div><p>يُحظر استخدام لغة أو سلوك تعسفي أو مسيء تجاه المستهلك (نظام حماية المستهلك).</p><div class="foot"><span class="eng"><span>2,144 إعجاب</span><span>245 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126287682083193271">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>28 نوفمبر · 03:15</span></div><p>عاجل: اعتراض وتدمير صاروخ طواف (كروز) أطلقته الميليشيا الحوثية باتجاه منطقة الرياض.</p><div class="foot"><span class="eng"><span>1,889 إعجاب</span><span>203 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126515277416554577">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 23:14</span></div><p>عاجل: قصف مواقع حوثية في صنعاء.</p><div class="foot"><span class="eng"><span>1,858 إعجاب</span><span>206 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126454745728712704">فتح ↗</a></div></article>
-    </div>
-  </section>
-
-  <section>
-    <div class="sec-head"><h2>📈 اقتصاد وأسواق <span class="count">98 تغريدة</span></h2></div>
-    <div class="cards">
-      <article class="tw"><div class="top"><span class="src">@Investment_corn</span><span>27 نوفمبر · 11:57</span></div><p>مزاد إغلاق استثنائي في السوق السعودي الاثنين المقبل مع مراجعة MSCI، وتقديرات تشير إلى 7 شركات قد تتجاوز أسهمها 1,000% من متوسط التداول اليومي.</p><div class="foot"><span class="eng"><span>63 إعجاب</span><span>10 إعادة نشر</span></span><a href="https://x.com/Investment_corn/status/2126284231902908879">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@Ezzo_Khrais</span><span>27 نوفمبر · 11:54</span></div><p>تقرير بلومبرغ: سوق دبي يمحو خسائر الحرب، وارتفع مؤشر DFM نحو 14% في نوفمبر، أكبر مكسب شهري منذ أبريل 2020.</p><div class="foot"><span class="eng"><span>67 إعجاب</span><span>21 إعادة نشر</span></span><a href="https://x.com/Ezzo_Khrais/status/2126283401422361040">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@malmuqti</span><span>27 نوفمبر · 18:00</span></div><p>مصرف الراجحي يرفع العوائد: 5.1% لشهر، و5.5% لثلاثة أشهر، و6.1% لستة أشهر.</p><div class="foot"><span class="eng"><span>142 إعجاب</span><span>24 إعادة نشر</span></span><a href="https://x.com/malmuqti/status/2126375620418449637">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@DividendHunterX</span><span>27 نوفمبر · 13:49</span></div><p>صناديق الريت بعد آخر التوزيعات: بعضها تجاوز 10%، منها الاستثمار ريت 12.04% وجدوى ريت السعودية 10.0%.</p><div class="foot"><span class="eng"><span>122 إعجاب</span><span>19 إعادة نشر</span></span><a href="https://x.com/DividendHunterX/status/2126312441931759939">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@DividendHunterX</span><span>27 نوفمبر · 12:06</span></div><p>بنك دبي الإسلامي يعلن الاستحواذ على كامل أسهم بنك الإمارات الإسلامي.</p><div class="foot"><span class="eng"><span>لم تُسجل في البيانات</span></span><a href="https://x.com/DividendHunterX/status/2126286553949294790">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@Dawoodsa117</span><span>27 نوفمبر · 12:13</span></div><p>الأسهم السعودية في تاسي التي توزع أرباحاً ربع سنوية بانتظام خلال 2026، بناءً على إغلاق الخميس.</p><div class="foot"><span class="eng"><span>73 إعجاب</span><span>18 إعادة نشر</span></span><a href="https://x.com/Dawoodsa117/status/2126288307684274306">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@AJELNEWS24</span><span>27 نوفمبر · 17:30</span></div><p>العراق يعلن رسمياً: 100 مليار دولار خسائر من تهريب النفط عبر إقليم كردستان بين 2008 و2025.</p><div class="foot"><span class="eng"><span>20 إعجاب</span><span>11 إعادة نشر</span></span><a href="https://x.com/AJELNEWS24/status/2126367954170482921">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@mubasher</span><span>27 نوفمبر · 12:00</span></div><p>أوبك+ تتجه لتثبيت مستهدفات إنتاج النفط في الربع الأول من 2027، بحسب مصادر نقلتها رويترز.</p><div class="foot"><span class="eng"><span>لم تُسجل في البيانات</span></span><a href="https://x.com/mubasher/status/2126284909018788239">فتح ↗</a></div></article>
-    </div>
-  </section>
-
-  <section>
-    <div class="sec-head"><h2>🤖 ذكاء اصطناعي وتقنية <span class="count">64 تغريدة</span></h2></div>
-    <div class="cards">
-      <article class="tw"><div class="top"><span class="src">@gregisenberg</span><span>27 نوفمبر · 16:43</span></div><p>اتجاه جديد: شركة تجمع رأس مال مخاطر ثم تفشل، فيتحول المؤسس إلى صانع محتوى يحقق 500 ألف إلى 5 ملايين دولار سنوياً، ويحتضن مشاريع مستقلة.</p><div class="foot"><span class="eng"><span>3,283 إعجاب</span><span>197 إعادة نشر</span></span><a href="https://x.com/gregisenberg/status/2126356350875709581">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@rileybrown</span><span>27 نوفمبر · 21:41</span></div><p>إطلاق v2video: أداة مجانية ومفتوحة المصدر لتحرير الفيديو بالوكلاء الذكيين، تحفظ كل نسخة مع البرومبتات والملفات.</p><div class="foot"><span class="eng"><span>2,218 إعجاب</span><span>183 إعادة نشر</span></span><a href="https://x.com/rileybrown/status/2126431351914233943">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@alex_prompter</span><span>27 نوفمبر · 18:07</span></div><p>مشروع قانون في ديلاوير يسمح بتشغيل وكلاء الذكاء الاصطناعي لكيانات تجارية بشكل مستقل (النص ظهر مقطوعاً).</p><div class="foot"><span class="eng"><span>1,205 إعجاب</span><span>81 إعادة نشر</span></span><a href="https://x.com/alex_prompter/status/2126377322899288319">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@gregisenberg</span><span>27 نوفمبر · 21:18</span></div><p>الحاجة إلى "YC" للشركات المستقلة الصغيرة التي يديرها الذكاء الاصطناعي ويقودها صانعو المحتوى.</p><div class="foot"><span class="eng"><span>664 إعجاب</span><span>25 إعادة نشر</span></span><a href="https://x.com/gregisenberg/status/2126425412200964224">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@alex_prompter</span><span>27 نوفمبر · 16:21</span></div><p>كاتب ألغى اشتراكه في Granola، ويستخدم Wispr Flow للإملاء والأوامر الصوتية التي تُدخل النصوص مباشرة.</p><div class="foot"><span class="eng"><span>601 إعجاب</span><span>45 إعادة نشر</span></span><a href="https://x.com/alex_prompter/status/2126350674439139370">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@EXM7777</span><span>27 نوفمبر · 17:59</span></div><p>طريقة بناء مهارة لـ Gemini لكتابة محتوى بشري الأسلوب: تشخيص العبارات الممنوعة والجمل المتكررة، ثم إعادة الكتابة.</p><div class="foot"><span class="eng"><span>531 إعجاب</span><span>30 إعادة نشر</span></span><a href="https://x.com/EXM7777/status/2126375264297083076">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@DavidOndrej1</span><span>27 نوفمبر · 21:19</span></div><p>Anthropic تستقطب موظفين من Cloudflare بقوة، وقد يكشف ذلك عن تحركاتها القادمة.</p><div class="foot"><span class="eng"><span>423 إعجاب</span><span>14 إعادة نشر</span></span><a href="https://x.com/DavidOndrej1/status/2126425626525761928">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@Electronynet</span><span>27 نوفمبر · 18:08</span></div><p>تيليجرام يهاجم Apple وGoogle في تغريدة لاذعة من حسابه الرسمي على X.</p><div class="foot"><span class="eng"><span>171 إعجاب</span><span>17 إعادة نشر</span></span><a href="https://x.com/Electronynet/status/2126377624767250857">فتح ↗</a></div></article>
-    </div>
-  </section>
-
-  <section>
-    <div class="sec-head"><h2>💬 ثقافة ونقاش وأخرى <span class="count">143 تغريدة</span></h2></div>
-    <div class="cards">
-      <article class="tw"><div class="top"><span class="src">@egeberkina</span><span>27 نوفمبر · 20:40</span></div><p>منشور مقتبس عن إندونيسيا، ويتضمن رسالة موجهة لمصر.</p><div class="foot"><span class="eng"><span>18,998 إعجاب</span><span>3,747 إعادة نشر</span></span><a href="https://x.com/egeberkina/status/2126415966548455725">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 14:23</span></div><p>إيطاليا: حظر ارتداء النقاب والبرقع داخل المدارس، ولا يشمل الحظر الحجاب.</p><div class="foot"><span class="eng"><span>2,573 إعجاب</span><span>300 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126320962685767792">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@AbdulElSayed</span><span>27 نوفمبر · 19:27</span></div><p>مكونات من ميشيغان وحب كبير لديترويت: كيف تجمع Sister Pie الناس.</p><div class="foot"><span class="eng"><span>2,053 إعجاب</span><span>317 إعادة نشر</span></span><a href="https://x.com/AbdulElSayed/status/2126397601323040979">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 16:06</span></div><p>مقيم يمني يخبئ 21 ألف قرص مخدر داخل مركبته (التفاصيل في الرابط).</p><div class="foot"><span class="eng"><span>1,397 إعجاب</span><span>346 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126346984135029092">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 20:17</span></div><p>يُسمح للمواطن بتحديث صورة هويته الوطنية عبر أبشر مرة واحدة كل عام.</p><div class="foot"><span class="eng"><span>1,232 إعجاب</span><span>142 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126410179088421339">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 20:23</span></div><p>وجود الرصاص في بعض مكملات البروتين قد يؤدي إلى تلف الكلى والدماغ، بحسب الدكتور محمد الأحمدي.</p><div class="foot"><span class="eng"><span>1,018 إعجاب</span><span>151 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126411493897892191">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 14:10</span></div><p>الجمعة اليوم: أجواء إيمانية ومشاهد مفعمة بالسكينة.</p><div class="foot"><span class="eng"><span>909 إعجاب</span><span>157 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126317724884242590">فتح ↗</a></div></article>
-      <article class="tw"><div class="top"><span class="src">@SaudiNews50</span><span>27 نوفمبر · 12:16</span></div><p>شروط تعيين الحاصل على الدبلوم العالي للعلوم القانونية من معهد الإدارة العامة.</p><div class="foot"><span class="eng"><span>937 إعجاب</span><span>81 إعادة نشر</span></span><a href="https://x.com/SaudiNews50/status/2126289120490295380">فتح ↗</a></div></article>
-    </div>
-  </section>
-
+<section class="sec" id="s0">
+  <div class="sec-head"><h2>🚨 أمن وسياسة وأنظمة</h2><span class="count">111 تغريدة</span></div>
+  <div class="sum"><div class="sum-t">ملخص القسم</div><ul><li>التصعيد مع الحوثيين يتصدّر: اعتراض مسيّرات وصواريخ كروز وباليستية باتجاه الرياض والجنوب، وضربات على مواقع ومنصات وورش تصنيع في صنعاء والحديدة وتعز، وفق بيانات التحالف والقوات اليمنية.</li><li>تضامن خليجي ودولي مع السعودية بعد استهداف مصفاة جازان، من الكويت وقطر ومجلس التعاون وفرنسا.</li><li>حلف مكة الدفاعي: الاجتماع الثاني في إسلام آباد، وبيان مشترك للسعودية وباكستان وتركيا، ومشاركة وزير الدفاع الأمير خالد بن سلمان.</li><li>أنظمة جديدة في الواجهة: حماية المستهلك (منع الإعلان الترويجي غير الواضح، وحظر الاستغلال والتهديد)، ومزايا القضاة.</li><li>إنذارات مبكرة في الشرقية والخرج، ثم إعلان زوال الخطر.</li></ul></div>
+  <div class="list"><a class="row" href="https://x.com/mubasher/status/2126600902463070327" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:55</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">رأس الأمير خالد بن سلمان بن عبدالعزيز</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ERC_egy/status/2126600486086164769" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:54</span>
+  <span class="who">@ERC_egy</span>
+  <span class="txt">محمد عفت الصعيدي ضابط شرطة</span>
+  <span class="eng">♥ 18</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126594943535960194" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:31</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">السعودية تبدأ مشروعاً</span>
+  <span class="eng">♥ 37</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126589698659238100" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:11</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">التحالف: اعتراض صاروخ باليستي</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126587003143667751" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:00</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">رسالة نصية قد تتحول إلى خلاف</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/Argaam/status/2126574267911303642" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:09</span>
+  <span class="who">@Argaam</span>
+  <span class="txt">وزير البلديات يصدر قراراً</span>
+  <span class="eng">♥ 7</span>
+</a><a class="row" href="https://x.com/mhmd7sn/status/2126562097936937191" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:21</span>
+  <span class="who">@mhmd7sn</span>
+  <span class="txt">نوفمبر قاسٍ على الأسهم الأمريكية</span>
+  <span class="eng">♥ 7</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126541597701497019" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 05:00</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">متاحف تحتضن كنوز فنية</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126518800141140465" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 03:29</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">شكراً لأبطال قوات الدفاع الجوي</span>
+  <span class="eng">♥ 129</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126517966628139061" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 03:26</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">التحالف: اعتراض صاروخ كروز باتجاه الرياض</span>
+  <span class="eng">♥ 74</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126515277416554577" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 03:15</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">عاجل: اعتراض صاروخ كروز باتجاه الرياض</span>
+  <span class="eng">♥ 1889</span>
+</a><a class="row" href="https://x.com/CJFCSpox/status/2126514230325035094" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 03:11</span>
+  <span class="who">@CJFCSpox</span>
+  <span class="txt">اعتراض صاروخ كروز باتجاه الرياض</span>
+  <span class="eng">♥ 6447</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126472567468757159" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:25</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">حلف مكة الدفاعي: شراكة متكاملة</span>
+  <span class="eng">♥ 76</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126471274113233155" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:20</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">مصادر: دوي انفجارات في مناطق متفرقة</span>
+  <span class="eng">♥ 85</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126467723962053090" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:06</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">كلمة وزير الدفاع عن حلف مكة</span>
+  <span class="eng">♥ 11</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126467666638467299" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:06</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">بحث سبل تعزيز التعاون</span>
+  <span class="eng">♥ 12</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126467545112727976" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:05</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">رأس الأمير خالد بن سلمان الاجتماع</span>
+  <span class="eng">♥ 15</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126467045369716870" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:03</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">وزير الدفاع الأمير خالد بن سلمان</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126466981415006677" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:03</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">وزير الدفاع الأمير خالد بن سلمان</span>
+  <span class="eng">♥ 21</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126466602652561695" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:02</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">الإشادة بمخرجات الاجتماع</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126466537150193875" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:01</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">التقى الأمير خالد بن سلمان</span>
+  <span class="eng">♥ 16</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126465970147393908" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:59</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">وزير الدفاع الأمير خالد بن سلمان</span>
+  <span class="eng">♥ 11</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126464111928336604" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:52</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">مشهد من إسلام آباد يجسّد شراكة حلف مكة</span>
+  <span class="eng">♥ 6169</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126462412656160769" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:45</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">الوفد السعودي في الاجتماع الثاني</span>
+  <span class="eng">♥ 540</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126461660915544556" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:42</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">وزير الدفاع: انطلاق حلف مكة للدفاع المشترك</span>
+  <span class="eng">♥ 304</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126461218038890775" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:40</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">وزير الدفاع وقائد قوات الدفاع الباكستاني</span>
+  <span class="eng">♥ 247</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126459742134399341" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:34</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">وزير الدفاع يلتقي نظيره التركي</span>
+  <span class="eng">♥ 224</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126454745728712704" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:14</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">الآن: قصف مواقع حوثية في صنعاء</span>
+  <span class="eng">♥ 1858</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126441319136387458" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:21</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">الدفاع المدني: زوال الخطر</span>
+  <span class="eng">♥ 40</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126439330243805409" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:13</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">الدفاع المدني: زوال الخطر عن منطقة</span>
+  <span class="eng">♥ 37</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126438833986080898" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:11</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">الدفاع المدني: إنذار من المنصة الوطنية</span>
+  <span class="eng">♥ 37</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126438749366341944" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:11</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">الدفاع المدني: إنذار من المنصة الوطنية</span>
+  <span class="eng">♥ 96</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126438166794006606" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:09</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">إنذار مبكر في الخرج</span>
+  <span class="eng">♥ 909</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126437869388800051" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:07</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">إنذار مبكر في الشرقية</span>
+  <span class="eng">♥ 1472</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126428881196347471" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:32</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">أمير الرياض يتسلم جائزة بالنيابة عن ولي العهد</span>
+  <span class="eng">♥ 39</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126428014594425028" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:28</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">قصف مواقع الحوثيين غرب تعز</span>
+  <span class="eng">♥ 563</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126427833111400931" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:27</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">مواجهات عنيفة مع الحوثيين في جبهة</span>
+  <span class="eng">♥ 547</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126413252079063352" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:30</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">حماية المستهلك: منع الإعلان عن منتجات غير متوفرة</span>
+  <span class="eng">♥ 28</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126413226175013284" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:29</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">من إسلام آباد: دول حلف مكة تسرّع دعم</span>
+  <span class="eng">♥ 23</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126412199732380141" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:25</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">رئيس الوزراء الباكستاني يستقبل وزير الدفاع</span>
+  <span class="eng">♥ 2957</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126410179088421339" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:17</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">تحديث صورة الهوية الوطنية عبر أبشر</span>
+  <span class="eng">♥ 1232</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126408823141490960" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:12</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">تحالف مكة يرفع سقف التنسيق الدفاعي</span>
+  <span class="eng">♥ 131</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126405901536162094" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:00</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">حق المستهلك في نظام حماية المستهلك الجديد</span>
+  <span class="eng">♥ 218</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126397283293954376" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 19:26</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">مشهد أخوي عفوي لرئيس وزراء باكستان</span>
+  <span class="eng">♥ 996</span>
+</a><a class="row" href="https://x.com/AlhumudMona/status/2126389593587277967" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:56</span>
+  <span class="who">@AlhumudMona</span>
+  <span class="txt">لا تبنِ وكيلاً لكل شيء</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126387739704578536" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:48</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">إدانة فرنسية للهجمات الحوثية على السعودية</span>
+  <span class="eng">♥ 397</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126385523443028098" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:39</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">السلطة المحلية بتعز تدعو الأمم المتحدة</span>
+  <span class="eng">♥ 219</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126385091689771471" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:38</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">جريمة حوثية جديدة في تعز</span>
+  <span class="eng">♥ 749</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126385011557355707" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:37</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">وزير خارجية باكستان: تجديد الالتزام</span>
+  <span class="eng">♥ 19</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126383882463252790" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:33</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">مشاهد من الاجتماع الثاني لحلف مكة</span>
+  <span class="eng">♥ 265</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126383648475594766" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:32</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">وزير الخارجية الباكستاني: العزم الجماعي</span>
+  <span class="eng">♥ 219</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126383243918241809" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:30</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">وزير خارجية باكستان: تجديد التزام حلف مكة</span>
+  <span class="eng">♥ 256</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126381994518917241" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:25</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">أمطار نوفمبر تخفف مخاوف الفول الصويا</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126381336533557624" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:23</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">لحظة استهداف ورش التصنيع الحوثية</span>
+  <span class="eng">♥ 340</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126381131826348244" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:22</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">التحالف يقصف ورش التصنيع الحوثية في صنعاء</span>
+  <span class="eng">♥ 724</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126376939392835781" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:05</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">القيادة المركزية الأمريكية تعلن تعطيل سفينة</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/AljawazatKSA/status/2126376021595193819" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:02</span>
+  <span class="who">@AljawazatKSA</span>
+  <span class="txt">سؤال وجواب عن تصحيح أوضاع المخالفين</span>
+  <span class="eng">♥ 71</span>
+</a><a class="row" href="https://x.com/AnasHabib98/status/2126375505624494139" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:00</span>
+  <span class="who">@AnasHabib98</span>
+  <span class="txt">تعليق عن المشهد السياسي في مصر</span>
+  <span class="eng">♥ 384</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126374274214642051" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:55</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">البوندستاغ يقر موازنة مرتبطة بالحلفاء</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126372697315664370" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:48</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">البيان المشترك للاجتماع الثاني للجنة</span>
+  <span class="eng">♥ 36</span>
+</a><a class="row" href="https://x.com/sersaudi/status/2126371209755389954" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:42</span>
+  <span class="who">@sersaudi</span>
+  <span class="txt">البيان المشترك للاجتماع الثاني للجنة الإستراتيجية</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126371208316981276" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:42</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">صورة تذكارية لاجتماع اللجنة السياسية والدفاعية</span>
+  <span class="eng">♥ 954</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126371216109736350" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:42</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">بيان حلف مكة: تعزيز التعاون الدفاعي</span>
+  <span class="eng">♥ 26</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126357730894250079" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:49</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">القوات اليمنية تؤكد مواصلة مهامها</span>
+  <span class="eng">♥ 50</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126357657980477770" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:49</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">القوات اليمنية: 726 عملية في ساعات</span>
+  <span class="eng">♥ 12</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126357480175206861" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:48</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">القوات اليمنية: عمليات في تعز</span>
+  <span class="eng">♥ 13</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126357422205980761" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:48</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">القوات اليمنية: عملية فجر اليمن</span>
+  <span class="eng">♥ 31</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126355926235955482" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:42</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">ضربات متلاحقة على القدرات العسكرية للحوثي</span>
+  <span class="eng">♥ 496</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126355561734348892" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:40</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">إفشال محاولات الحوثي استحداث متارس</span>
+  <span class="eng">♥ 254</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126355410642686449" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:40</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">القوات اليمنية: خسائر فادحة للحوثي</span>
+  <span class="eng">♥ 643</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126355349045141993" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:39</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">القوات اليمنية تعلن معارك شرسة في تعز</span>
+  <span class="eng">♥ 795</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126355215607582827" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:39</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">القوات اليمنية: 726 عملية استهداف</span>
+  <span class="eng">♥ 134</span>
+</a><a class="row" href="https://x.com/inSaudi/status/2126354807883506159" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:37</span>
+  <span class="who">@inSaudi</span>
+  <span class="txt">محافظ الطائف يزور مصنع الورد</span>
+  <span class="eng">♥ 31</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126353887317856576" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:34</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">أمانة الرياض تطلق استطلاع صوت العميل</span>
+  <span class="eng">♥ 129</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126353299662405696" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:31</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">الكويت: ضبط شخصين بحوزتهما حشيش</span>
+  <span class="eng">♥ 100</span>
+</a><a class="row" href="https://x.com/all_hamor/status/2126350494490890626" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:20</span>
+  <span class="who">@all_hamor</span>
+  <span class="txt">أمير حائل يشكر شركة المياه بتوطين الوظائف</span>
+  <span class="eng">♥ 66</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126350372839051295" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:20</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">الكويت تكشف تفاصيل القبض على فرد من الأسرة الحاكمة</span>
+  <span class="eng">♥ 454</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126349076958708131" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:15</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">لا أحد فوق القانون في الكويت</span>
+  <span class="eng">♥ 42</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126347014145220993" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:06</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">القبض على مقيم يمني بـ21 ألف قرص</span>
+  <span class="eng">♥ 120</span>
+</a><a class="row" href="https://x.com/AljawazatKSA/status/2126346177419292849" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:03</span>
+  <span class="who">@AljawazatKSA</span>
+  <span class="txt">تصحيح أوضاع المخالفين في المملكة</span>
+  <span class="eng">♥ 30</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126346065670701521" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:03</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">أمانة الرياض تطلق استطلاع صوت العميل</span>
+  <span class="eng">♥ 14</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126328858680963533" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:54</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">مكافأة سنوية تصل 4 رواتب للقاضي</span>
+  <span class="eng">♥ 134</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126325614495805615" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:41</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">وول ستريت ترتفع عند الافتتاح</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126325610968391951" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:41</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">توقعات سوق الديزل العالمي</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126322657167634502" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:30</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">السعودية وتركيا توقعان مذكرة تفاهم</span>
+  <span class="eng">♥ 56</span>
+</a><a class="row" href="https://x.com/codrops/status/2126321704972489019" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:26</span>
+  <span class="who">@codrops</span>
+  <span class="txt">الذكاء الاصطناعي بحاجة لمن يمسك به</span>
+  <span class="eng">♥ 15</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126318831152795773" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:14</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">أبرز مزايا القضاة المالية والعينية</span>
+  <span class="eng">♥ 5098</span>
+</a><a class="row" href="https://x.com/AljawazatKSA/status/2126315716194267252" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:02</span>
+  <span class="who">@AljawazatKSA</span>
+  <span class="txt">خدمة توصيل الطلبات عبر أبشر</span>
+  <span class="eng">♥ 11</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126315638293749885" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:02</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">ترامب: لا حاجة لنفط الشرق الأوسط</span>
+  <span class="eng">♥ 196</span>
+</a><a class="row" href="https://x.com/inSaudi/status/2126311447105859763" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:45</span>
+  <span class="who">@inSaudi</span>
+  <span class="txt">أمير عسير يطلق موسم شتاء عسير 2026</span>
+  <span class="eng">♥ 21</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126311328390517220" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:45</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">تقدم الجيش السوداني في خور مقنزا</span>
+  <span class="eng">♥ 20</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126294504802025679" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:38</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">الرياض تترقب جوائز معرض «سيف»</span>
+  <span class="eng">♥ 35</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126292644750065885" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:30</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">قصف مواقع الحوثيين في الحديدة</span>
+  <span class="eng">♥ 78</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126291725341901050" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:27</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">بدل خدمة هاتفية للقضاة</span>
+  <span class="eng">♥ 140</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126289184851931448" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:17</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">القضاة المجتازون: دبلوم إعدادي في القانون</span>
+  <span class="eng">♥ 105</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126287973054390745" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:12</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">يُمنع تهديد المستهلك بإجراءات غير نظامية</span>
+  <span class="eng">♥ 276</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126287812299489579" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:11</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">حماية المستهلك: حظر استغلال جهله</span>
+  <span class="eng">♥ 90</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126287704081997856" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:11</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">اختراق البنية السحابية للقوات الجوية الأمريكية</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126287682083193271" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:11</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">حماية المستهلك: حظر السلوك المسيء</span>
+  <span class="eng">♥ 2144</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126286191138062797" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:05</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">القاضي لا يجوز أن يكون محكّماً أو ناظر وقف</span>
+  <span class="eng">♥ 118</span>
+</a><a class="row" href="https://x.com/AljawazatKSA/status/2126285661669847376" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:03</span>
+  <span class="who">@AljawazatKSA</span>
+  <span class="txt">القنوات الرسمية للمديرية العامة للجوازات</span>
+  <span class="eng">♥ 9</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126285003025797225" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:00</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">قطر: أمن السعودية جزء من أمن قطر</span>
+  <span class="eng">♥ 517</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126284909018788239" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:00</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">أوبك+ تثبّت مستهدفات النفط للربع الأول 2027</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126284633365233783" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:58</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">قطر تدين اعتداء الحوثي على مصفاة جازان</span>
+  <span class="eng">♥ 361</span>
+</a><a class="row" href="https://x.com/NAWAFMSZ/status/2126277663270879350" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:31</span>
+  <span class="who">@NAWAFMSZ</span>
+  <span class="txt">نصيحة مالية عن الهدف والخطة</span>
+  <span class="eng">♥ 36</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126277357954531341" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:30</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">ادعم الأشقاء في السودان بعد السيول</span>
+  <span class="eng">♥ 103</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126276036170277162" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:24</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">عاجل: اعتراض مسيّرة باتجاه الرياض</span>
+  <span class="eng">♥ 1214</span>
+</a><a class="row" href="https://x.com/CJFCSpox/status/2126275237398430202" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:21</span>
+  <span class="who">@CJFCSpox</span>
+  <span class="txt">التحالف يعلن اعتراض مسيّرة باتجاه الرياض</span>
+  <span class="eng">♥ 7324</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126269813165072651" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:00</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">الكويت تدين اعتداءات الحوثي على السعودية</span>
+  <span class="eng">♥ 161</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126269827664814103" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:00</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">الكويت تدين استهداف مصفاة وميناء جازان</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126269680264360332" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 10:59</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">قمة «بناء المستقبل – مصر 2026» تكشف برنامجها</span>
+  <span class="eng">♥ 5</span>
+</a></div>
+</section>
+<section class="sec" id="s1">
+  <div class="sec-head"><h2>📈 اقتصاد وأسواق</h2><span class="count">99 تغريدة</span></div>
+  <div class="sum"><div class="sum-t">ملخص القسم</div><ul><li>مراجعة MSCI ومزاد الإغلاق يوم الاثنين: تقديرات بتحركات سيولة كبيرة في السوق السعودي.</li><li>العوائد البنكية: الراجحي يرفع عوائد الودائع (5.1% لشهر، و6.1% لستة أشهر)، وصناديق الريت توزّع بعضها أكثر من 10%.</li><li>الأسواق العالمية: الأسهم الأمريكية تنهي الأسبوع مرتفعة بقيادة التكنولوجيا، وسوق دبي يرتفع نحو 14% في نوفمبر، والذهب يصعد إلى 3633 دولاراً.</li><li>النفط: أوبك+ تتجه لتثبيت مستهدفاتها للربع الأول من 2027، وبنك أوف أمريكا يتوقع برنت عند 80 دولاراً في 2027.</li><li>بحسب بلومبرغ، تعد ساب خطة لإلغاء ما لا يقل عن 10 آلاف وظيفة.</li></ul></div>
+  <div class="list"><a class="row" href="https://x.com/ArgaamIM/status/2126598268326998458" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:45</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">بزنس زد سهم يوزع الأرباح</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/MirqabSA/status/2126594443478478908" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:30</span>
+  <span class="who">@MirqabSA</span>
+  <span class="txt">جدول الودائع شريحة 1,000 ريال</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/Rizq20Q/status/2126593483490140550" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:26</span>
+  <span class="who">@Rizq20Q</span>
+  <span class="txt">أفضل وقت للتعلم</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/Rizq20Q/status/2126592557198999814" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:22</span>
+  <span class="who">@Rizq20Q</span>
+  <span class="txt">أسرار مؤشر Stochastic</span>
+  <span class="eng">♥ 5</span>
+</a><a class="row" href="https://x.com/MirqabSA/status/2126590669070475298" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:15</span>
+  <span class="who">@MirqabSA</span>
+  <span class="txt">خذ شريحتك دون قراءة الجداول</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126590058429919488" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:12</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">الله يسامح البنوك</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/mhmd7sn/status/2126589410531787117" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:10</span>
+  <span class="who">@mhmd7sn</span>
+  <span class="txt">أكبر انهيار بنكي في أمريكا منذ 2023</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126578733645783270" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:27</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">شجرة فضية في بحيرة</span>
+  <span class="eng">♥ 5</span>
+</a><a class="row" href="https://x.com/Argaam/status/2126578529621926377" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:26</span>
+  <span class="who">@Argaam</span>
+  <span class="txt">الجريدة الرسمية تنشر سياسة المشاركة</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126566453508026677" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:38</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">عربي سعودي يوزع سبائك ذهب في زفافه</span>
+  <span class="eng">♥ 89</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126564297987784772" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:30</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">أرقام الأصول وقيمة الدولار</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126558588848205857" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:07</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">بنك الشعب الصيني يصدر عملات</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126551024663990314" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 05:37</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">جنسن هوانج يعود إلى قيادة</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/alsebeeh/status/2126548064743649353" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 05:25</span>
+  <span class="who">@alsebeeh</span>
+  <span class="txt">صندوق الراجحي دون تغيير جوهري</span>
+  <span class="eng">♥ 5</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126542901555425466" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 05:05</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">مرسيدس تطرح سيارة رياضية نادرة</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/DividendHunterX/status/2126486538250785278" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 01:21</span>
+  <span class="who">@DividendHunterX</span>
+  <span class="txt">سر ثراء اليهود في تقسيم الثروة</span>
+  <span class="eng">♥ 75</span>
+</a><a class="row" href="https://x.com/Ahmedalsamel1/status/2126462984557937038" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:47</span>
+  <span class="who">@Ahmedalsamel1</span>
+  <span class="txt">تعليق عن إغلاق السوق</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126451001322545647" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:00</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">المغرب واليابان يبحثان تعزيز التعاون</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/to_to_alotaibi/status/2126447291393253543" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:45</span>
+  <span class="who">@to_to_alotaibi</span>
+  <span class="txt">الأسواق الأمريكية تغلق مرتفعة</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126429890308350269" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:36</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">الأسهم الأكثر ارتفاعاً وانخفاضاً في أمريكا</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/ArabicWhales/status/2126428823038374181" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:31</span>
+  <span class="who">@ArabicWhales</span>
+  <span class="txt">نصيحة بشراء العملات</span>
+  <span class="eng">♥ 16</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126428350998523966" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:30</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">الدولار يتجه لمكاسب أسبوعية</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/MR_Stock10/status/2126425602584367359" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:19</span>
+  <span class="who">@MR_Stock10</span>
+  <span class="txt">شرح ارتجالي عن السوق السعودي</span>
+  <span class="eng">♥ 14</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126423399035527174" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:10</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">سبيس إكس ترتفع 4% قبل الافتتاح</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126419643250131084" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:55</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">الاسترداد المبكر للسندات</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126415766329196808" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:40</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">بيرنشتاين: الذهب يستعيد زخمه</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126413394760585703" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:30</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">تراجع النفط عند تسوية الجمعة</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/MR_Stock10/status/2126410332184715374" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:18</span>
+  <span class="who">@MR_Stock10</span>
+  <span class="txt">سهم مارفل: كسر وهمي</span>
+  <span class="eng">♥ 5</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126408216448024739" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:10</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">UBS: الفضة تراجعت 70% من ذروتها</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/MR_Stock10/status/2126407041405346088" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:05</span>
+  <span class="who">@MR_Stock10</span>
+  <span class="txt">عملة PORTALUSDT في منصة التنبيه</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/MR_Stock10/status/2126405529773720000" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 19:59</span>
+  <span class="who">@MR_Stock10</span>
+  <span class="txt">تحليل فني لسهم بلتر</span>
+  <span class="eng">♥ 4</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126396859916632547" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 19:24</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">أوبن إيه آي تصعد نزاعها القانوني مع Apple</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126396227721818538" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 19:22</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">البرلمان التشيكي يقر ضريبة</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/alsebeeh/status/2126388345156595735" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:51</span>
+  <span class="who">@alsebeeh</span>
+  <span class="txt">توضيح حساب العائد السنوي</span>
+  <span class="eng">♥ 15</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126386212738908274" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:42</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">الأسهم الأمريكية تنهي الجمعة على ارتفاع</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126385567302557984" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:40</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">عائد سندات الخزانة لعشر سنوات يرتفع</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126380669077008587" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:20</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">قطاع الصلب البريطاني يطالب بتعديل اتفاق</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126378017585090591" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:10</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">رئيس الوزراء العراقي يوحد التعرفة الجمركية</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/Electronynet/status/2126377624767250857" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:08</span>
+  <span class="who">@Electronynet</span>
+  <span class="txt">تيليجرام يهاجم Apple وGoogle</span>
+  <span class="eng">♥ 171</span>
+</a><a class="row" href="https://x.com/malmuqti/status/2126375620418449637" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:00</span>
+  <span class="who">@malmuqti</span>
+  <span class="txt">الراجحي يرفع العوائد أكثر من 6%</span>
+  <span class="eng">♥ 142</span>
+</a><a class="row" href="https://x.com/Abdullah_A_Q/status/2126374991268827341" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:57</span>
+  <span class="who">@Abdullah_A_Q</span>
+  <span class="txt">أسهم الذاكرة تتحرك اليوم</span>
+  <span class="eng">♥ 11</span>
+</a><a class="row" href="https://x.com/mg_cvv/status/2126371878344528112" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:45</span>
+  <span class="who">@mg_cvv</span>
+  <span class="txt">عقد بعائد متوقع 13.1% وتوزيعات شهرية</span>
+  <span class="eng">♥ 35</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126371254613487995" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:43</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">عوائد سندات الخزانة ترتفع</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126357885164585310" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:50</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">بنك أوف أمريكا: برنت 80 دولاراً في 2027</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126357102561988710" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:46</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">نائب محافظ المركزي الأوروبي عن الفائدة</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/alrajhibank/status/2126356644216897698" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:45</span>
+  <span class="who">@alrajhibank</span>
+  <span class="txt">تحذير من رسائل تحديث البيانات البنكية</span>
+  <span class="eng">♥ 27</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126356372161810821" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:43</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">مايكل بيري: مخاطر الائتمان في طفرة الذكاء</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/IAinvestacademy/status/2126354788052815970" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:37</span>
+  <span class="who">@IAinvestacademy</span>
+  <span class="txt">منهجية تحليل الأسباب</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126353055398461905" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:30</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">سيتي: ارتفاع الدولار بعد موجات البيع</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126352852670955866" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:30</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">الذهب يرتفع 1.9% إلى 3633 دولاراً</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126352286339219717" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:27</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">شركة طيران إسبانية متعثرة تنوي تسريح الموظفين</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/IAinvestacademy/status/2126350821927387573" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:21</span>
+  <span class="who">@IAinvestacademy</span>
+  <span class="txt">شهادة GRCO لتعزيز القيمة المهنية</span>
+  <span class="eng">♥ 4</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126350342166102033" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:20</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">أسهم التكنولوجيا الأمريكية ترتفع</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126349457264398454" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:16</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">مؤسسة محمد بن راشد للإسكان تطلق جواز السكن الذكي</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126347078511079696" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:07</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">سهم سانديسك يرتفع بحدة</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/fahadmutadawul/status/2126328914284814545" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:54</span>
+  <span class="who">@fahadmutadawul</span>
+  <span class="txt">رقائق إنفيديا تصل شنغهاي</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126327685869920533" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:50</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">مؤشر ستار الصيني يقفز 14%</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126326156949340605" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:43</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">شركة نورس أتلانتيك الاقتصادية</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/IAinvestacademy/status/2126323303136596073" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:32</span>
+  <span class="who">@IAinvestacademy</span>
+  <span class="txt">اختبار CME-1 وهل ستجتازه</span>
+  <span class="eng">♥ 4</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126322653111652844" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:30</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">العراق: خسائر تهريب النفط عبر كردستان</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/IAinvestacademy/status/2126320989646561492" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:23</span>
+  <span class="who">@IAinvestacademy</span>
+  <span class="txt">نقص المهارات يحرم من فرصة وظيفية</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/alrajhibank/status/2126317658060501358" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:10</span>
+  <span class="who">@alrajhibank</span>
+  <span class="txt">حساب المسافر لشراء كرفان</span>
+  <span class="eng">♥ 15</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126316173620859328" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:04</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">مزادات البنوك للسيارات المسحوبة</span>
+  <span class="eng">♥ 56</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126315117038182817" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:00</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">العقود الأمريكية تصعد بقيادة التكنولوجيا</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/DividendHunterX/status/2126312441931759939" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:49</span>
+  <span class="who">@DividendHunterX</span>
+  <span class="txt">صناديق الريت: بعضها تجاوز 10% توزيعات</span>
+  <span class="eng">♥ 122</span>
+</a><a class="row" href="https://x.com/fahadmutadawul/status/2126311567314616628" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:45</span>
+  <span class="who">@fahadmutadawul</span>
+  <span class="txt">السوق الأمريكي يغلق مبكراً</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126311381381071318" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:45</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">أزمة شركة نورس أتلانتيك</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126311328507675126" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:45</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">سندات الخزانة تتراجع</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/riyadcapital/status/2126310736615882863" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:42</span>
+  <span class="who">@riyadcapital</span>
+  <span class="txt">برنامج مكافآت الإحالة للاستثمار</span>
+  <span class="eng">♥ 13</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126298796741058574" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:55</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">العقود الأمريكية تصعد قبل جلسة الجمعة</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126297992940621938" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:52</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">مجلس التعاون يدين الاعتداءات على المنشآت</span>
+  <span class="eng">♥ 14</span>
+</a><a class="row" href="https://x.com/muderapp/status/2126297936959267194" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:51</span>
+  <span class="who">@muderapp</span>
+  <span class="txt">عقد منفعة لمول تجاري في الدمام بعائد 25.66%</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/alsebeeh/status/2126293993705156747" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:36</span>
+  <span class="who">@alsebeeh</span>
+  <span class="txt">الصناديق تتمسك بالأسهم الجيدة</span>
+  <span class="eng">♥ 10</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126293819654078801" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:35</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">روسيا تمدد قيود تصدير وقود الطائرات</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/alrajhibank/status/2126292456186458300" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:30</span>
+  <span class="who">@alrajhibank</span>
+  <span class="txt">خصومات نون بالبطاقات الائتمانية للراجحي</span>
+  <span class="eng">♥ 14</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126292454299103386" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:30</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">النحاس يقفز في بورصة لندن</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/Investment_corn/status/2126292289517719963" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:29</span>
+  <span class="who">@Investment_corn</span>
+  <span class="txt">أعلى 20 شركة نمواً في هامش إجمالي الربح</span>
+  <span class="eng">♥ 15</span>
+</a><a class="row" href="https://x.com/Ezzo_Khrais/status/2126292049888440765" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:28</span>
+  <span class="who">@Ezzo_Khrais</span>
+  <span class="txt">عدد الأفراد الذين لديهم محافظ في السوق</span>
+  <span class="eng">♥ 9</span>
+</a><a class="row" href="https://x.com/Investment_corn/status/2126291382528844172" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:25</span>
+  <span class="who">@Investment_corn</span>
+  <span class="txt">شرح هامش إجمالي الربح</span>
+  <span class="eng">♥ 9</span>
+</a><a class="row" href="https://x.com/IAinvestacademy/status/2126289610166677604" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:18</span>
+  <span class="who">@IAinvestacademy</span>
+  <span class="txt">شهادة مهنية لفرص وظيفية</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/Dawoodsa117/status/2126288307684274306" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:13</span>
+  <span class="who">@Dawoodsa117</span>
+  <span class="txt">الأسهم السعودية التي توزع أرباحاً ربع سنوية</span>
+  <span class="eng">♥ 73</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126287479175012609" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:10</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">سبيس إكس ترتفع قبل افتتاح وول ستريت</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126287444689489986" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:10</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">منع الإعلان الترويجي دون إشارة واضحة</span>
+  <span class="eng">♥ 316</span>
+</a><a class="row" href="https://x.com/AlhumudMona/status/2126287250707349850" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:09</span>
+  <span class="who">@AlhumudMona</span>
+  <span class="txt">تقدم السعودية التقني ومؤشراتها</span>
+  <span class="eng">♥ 5</span>
+</a><a class="row" href="https://x.com/Investment_corn/status/2126286672681931256" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:07</span>
+  <span class="who">@Investment_corn</span>
+  <span class="txt">مزاد الإغلاق وتغييرات MSCI</span>
+  <span class="eng">♥ 7</span>
+</a><a class="row" href="https://x.com/DividendHunterX/status/2126286553949294790" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:06</span>
+  <span class="who">@DividendHunterX</span>
+  <span class="txt">بنك دبي الإسلامي يستحوذ على بنك الإمارات الإسلامي</span>
+  <span class="eng">♥ 6</span>
+</a><a class="row" href="https://x.com/Argaam/status/2126286004810101106" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:04</span>
+  <span class="who">@Argaam</span>
+  <span class="txt">ماسك يوزع أسهم SpaceX على أطفال أمريكا</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/Argaam/status/2126285347155836954" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:01</span>
+  <span class="who">@Argaam</span>
+  <span class="txt">رفع الفائدة في ديسمبر: أثره على الذهب والأسهم</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/Abdullahkurdi/status/2126285280160166290" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:01</span>
+  <span class="who">@Abdullahkurdi</span>
+  <span class="txt">أكبر 10 حيازات لصندوق الأهلي للصغيرة والمتوسطة</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/muderapp/status/2126284908104651244" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:00</span>
+  <span class="who">@muderapp</span>
+  <span class="txt">منصة مُدِر: واجهة عقار وتفاصيل العقد</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/Investment_corn/status/2126284231902908879" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:57</span>
+  <span class="who">@Investment_corn</span>
+  <span class="txt">مزاد إغلاق استثنائي مع مراجعة MSCI</span>
+  <span class="eng">♥ 63</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126277411721433106" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:30</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">إير آسيا تؤجل صرف الرواتب في ماليزيا</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/DividendHunterX/status/2126276454837088604" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:26</span>
+  <span class="who">@DividendHunterX</span>
+  <span class="txt">إعلانات توزيعات الأرباح للأسبوع الماضي</span>
+  <span class="eng">♥ 13</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126274838042226845" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:20</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">أرباح الشركات الصناعية في الصين +20.1%</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/Abdullah_A_Q/status/2126274791757750647" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:19</span>
+  <span class="who">@Abdullah_A_Q</span>
+  <span class="txt">توصيات سهم Anthropic قبل الإدراج</span>
+  <span class="eng">♥ 18</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126273631592255885" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:15</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">نوفاك: لا علم لدي بخطط فنزويلا</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/Yazeed_AlRajhi/status/2126271832391286965" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:08</span>
+  <span class="who">@Yazeed_AlRajhi</span>
+  <span class="txt">تكريم علي القرني وسلسلة التقدير</span>
+  <span class="eng">♥ 1276</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126270368075960541" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:02</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">أسعار النفط ترتفع بعد 3 أسابيع خسائر</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ArgaamIM/status/2126269949962231962" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:00</span>
+  <span class="who">@ArgaamIM</span>
+  <span class="txt">ارتفاع العملات المشفرة مع تراجع مخاوف الأسواق</span>
+  <span class="eng">♥ 0</span>
+</a></div>
+</section>
+<section class="sec" id="s2">
+  <div class="sec-head"><h2>🤖 ذكاء اصطناعي وتقنية</h2><span class="count">64 تغريدة</span></div>
+  <div class="sum"><div class="sum-t">ملخص القسم</div><ul><li>أدوات الوكلاء الأذكياء تتوسع: v2video مفتوحة المصدر لتحرير الفيديو بالوكلاء، ومهارات Gemini لكتابة محتوى بشري الأسلوب.</li><li>نقاش حول النماذج: مقارنات بين Claude وNeon وGemini، وd1.3-ultra يتعادل في صدارة مؤشر القرار بتكلفة أقل بنسبة 60%.</li><li>الشركات: مؤسسون يتحدثون عن شركات مستقلة يديرها الذكاء الاصطناعي، وAnthropic تستقطب موظفين من Cloudflare، ومشروع قانون في ديلاوير لوكلاء الذكاء الاصطناعي.</li><li>منصات وسياسات: Google تبدأ عرض أرقام وعناوين مطوري أندرويد من مارس 2027، وتيليجرام يهاجم Apple وGoogle.</li><li>تعليقات على مخاطر النماذج المفتوحة، مثل ما نُقل عن بيل غيتس.</li></ul></div>
+  <div class="list"><a class="row" href="https://x.com/cssdesignawards/status/2126586563736039795" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:58</span>
+  <span class="who">@cssdesignawards</span>
+  <span class="txt">موقع اليوم Snowflake</span>
+  <span class="eng">♥ 6</span>
+</a><a class="row" href="https://x.com/bestcss_in/status/2126572291610087437" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:01</span>
+  <span class="who">@bestcss_in</span>
+  <span class="txt">موقع اليوم</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126567311897461057" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:42</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">السلاح عند القدماء الصينيين</span>
+  <span class="eng">♥ 9</span>
+</a><a class="row" href="https://x.com/tokifyi/status/2126562660074569913" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:23</span>
+  <span class="who">@tokifyi</span>
+  <span class="txt">SaaS انتهى؟</span>
+  <span class="eng">♥ 10</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126559784149414314" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:12</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">فن لف الورق في جنوب فوجيان</span>
+  <span class="eng">♥ 28</span>
+</a><a class="row" href="https://x.com/MattMickiewicz/status/2126548997573882082" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 05:29</span>
+  <span class="who">@MattMickiewicz</span>
+  <span class="txt">استخدام مختبرات AI لنفسها</span>
+  <span class="eng">♥ 7</span>
+</a><a class="row" href="https://x.com/levelsio/status/2126543261309555159" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 05:06</span>
+  <span class="who">@levelsio</span>
+  <span class="txt">هجمات DDOS على المنصة</span>
+  <span class="eng">♥ 247</span>
+</a><a class="row" href="https://x.com/tokifyi/status/2126521161202942381" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 03:38</span>
+  <span class="who">@tokifyi</span>
+  <span class="txt">عشاء وتجربة على الذكاء الاصطناعي</span>
+  <span class="eng">♥ 52</span>
+</a><a class="row" href="https://x.com/tokifyi/status/2126518274649448787" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 03:27</span>
+  <span class="who">@tokifyi</span>
+  <span class="txt">شكر وكيلك الذكي</span>
+  <span class="eng">♥ 11</span>
+</a><a class="row" href="https://x.com/tokifyi/status/2126511902226600187" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 03:02</span>
+  <span class="who">@tokifyi</span>
+  <span class="txt">تشغيل Gemini و Qwen محلياً</span>
+  <span class="eng">♥ 14</span>
+</a><a class="row" href="https://x.com/arvidkahl/status/2126509649335607450" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 02:53</span>
+  <span class="who">@arvidkahl</span>
+  <span class="txt">خبير AI وفرونت إند وML</span>
+  <span class="eng">♥ 26</span>
+</a><a class="row" href="https://x.com/dannypostma/status/2126496383020753128" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 02:00</span>
+  <span class="who">@dannypostma</span>
+  <span class="txt">النماذج مفتوحة المصدر خطيرة؟</span>
+  <span class="eng">♥ 36</span>
+</a><a class="row" href="https://x.com/dannypostma/status/2126488383077941290" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 01:28</span>
+  <span class="who">@dannypostma</span>
+  <span class="txt">العمل على جهاز Het</span>
+  <span class="eng">♥ 309</span>
+</a><a class="row" href="https://x.com/arvidkahl/status/2126480594980786320" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:57</span>
+  <span class="who">@arvidkahl</span>
+  <span class="txt">تحول في النظرة للذكاء الاصطناعي</span>
+  <span class="eng">♥ 14</span>
+</a><a class="row" href="https://x.com/Hesamation/status/2126471462663918057" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:21</span>
+  <span class="who">@Hesamation</span>
+  <span class="txt">بيل غيتس يحذر من الذكاء المفتوح</span>
+  <span class="eng">♥ 63</span>
+</a><a class="row" href="https://x.com/arvidkahl/status/2126470200174186885" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:16</span>
+  <span class="who">@arvidkahl</span>
+  <span class="txt">AI ليس قفزة في الذكاء</span>
+  <span class="eng">♥ 45</span>
+</a><a class="row" href="https://x.com/viktoroddy/status/2126466135470338404" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:00</span>
+  <span class="who">@viktoroddy</span>
+  <span class="txt">متجر ملابس بلا شبكة منتجات</span>
+  <span class="eng">♥ 62</span>
+</a><a class="row" href="https://x.com/secondfret/status/2126460636607692895" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:38</span>
+  <span class="who">@secondfret</span>
+  <span class="txt">ساخر عن ذكاء اصطناعي</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/yoast/status/2126453014818930913" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:08</span>
+  <span class="who">@yoast</span>
+  <span class="txt">أدلة هدايا الأعياد</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/sengineland/status/2126451080321990812" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 23:00</span>
+  <span class="who">@sengineland</span>
+  <span class="txt">توقف عن كتابة نصوص SEO بالذكاء الاصطناعي</span>
+  <span class="eng">♥ 9</span>
+</a><a class="row" href="https://x.com/felixleezd/status/2126450655003058653" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:58</span>
+  <span class="who">@felixleezd</span>
+  <span class="txt">Grokbot تصميم هندسي استثنائي</span>
+  <span class="eng">♥ 21</span>
+</a><a class="row" href="https://x.com/DavidOndrej1/status/2126445292807389256" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:37</span>
+  <span class="who">@DavidOndrej1</span>
+  <span class="txt">نماذج من 1998 لا تزال مستخدمة</span>
+  <span class="eng">♥ 162</span>
+</a><a class="row" href="https://x.com/tokifyi/status/2126441149103743330" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:20</span>
+  <span class="who">@tokifyi</span>
+  <span class="txt">حل لمن ينفد استخدامه للذكاء الاصطناعي</span>
+  <span class="eng">♥ 15</span>
+</a><a class="row" href="https://x.com/tokifyi/status/2126439584842338748" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:14</span>
+  <span class="who">@tokifyi</span>
+  <span class="txt">أكثر من 50 بوت متخصص</span>
+  <span class="eng">♥ 25</span>
+</a><a class="row" href="https://x.com/rileybrown/status/2126431351914233943" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:41</span>
+  <span class="who">@rileybrown</span>
+  <span class="txt">v2video: GitHub لتحرير الفيديو بالوكلاء</span>
+  <span class="eng">♥ 2218</span>
+</a><a class="row" href="https://x.com/ryanseddon/status/2126429457028436338" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:34</span>
+  <span class="who">@ryanseddon</span>
+  <span class="txt">طباعة أداة بنفسك</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/MattMickiewicz/status/2126426707184042182" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:23</span>
+  <span class="who">@MattMickiewicz</span>
+  <span class="txt">Google وإعادة ضبط الذكاء الاصطناعي</span>
+  <span class="eng">♥ 12</span>
+</a><a class="row" href="https://x.com/DavidOndrej1/status/2126425626525761928" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:19</span>
+  <span class="who">@DavidOndrej1</span>
+  <span class="txt">Anthropic تستقطب موظفين من Cloudflare</span>
+  <span class="eng">♥ 423</span>
+</a><a class="row" href="https://x.com/gregisenberg/status/2126425412200964224" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:18</span>
+  <span class="who">@gregisenberg</span>
+  <span class="txt">الحاجة لـ YC للشركات المستقلة بالذكاء</span>
+  <span class="eng">♥ 664</span>
+</a><a class="row" href="https://x.com/tokifyi/status/2126405908318298347" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:00</span>
+  <span class="who">@tokifyi</span>
+  <span class="txt">صفقة تقنية: Google AI Pro بسعر منخفض</span>
+  <span class="eng">♥ 265</span>
+</a><a class="row" href="https://x.com/sengineland/status/2126405818312495174" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:00</span>
+  <span class="who">@sengineland</span>
+  <span class="txt">Google يعيد كتابة الوصف الوصفي</span>
+  <span class="eng">♥ 18</span>
+</a><a class="row" href="https://x.com/AlsagriCapital/status/2126387524205432967" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:47</span>
+  <span class="who">@AlsagriCapital</span>
+  <span class="txt">العثيم تطلق منصتها للتجارة الإلكترونية</span>
+  <span class="eng">♥ 13</span>
+</a><a class="row" href="https://x.com/LuxAlgo/status/2126386610904105356" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:44</span>
+  <span class="who">@LuxAlgo</span>
+  <span class="txt">إطلاق Vela لبناء أدوات التداول</span>
+  <span class="eng">♥ 90</span>
+</a><a class="row" href="https://x.com/ArtificialAnlys/status/2126382006506332456" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:25</span>
+  <span class="who">@ArtificialAnlys</span>
+  <span class="txt">d1.3-ultra يتعادل في صدارة مؤشر القرار</span>
+  <span class="eng">♥ 223</span>
+</a><a class="row" href="https://x.com/alex_prompter/status/2126380521437778243" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:19</span>
+  <span class="who">@alex_prompter</span>
+  <span class="txt">ما تراه من إنجازات الآخرين مجرد جزء</span>
+  <span class="eng">♥ 23</span>
+</a><a class="row" href="https://x.com/alex_prompter/status/2126377322899288319" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:07</span>
+  <span class="who">@alex_prompter</span>
+  <span class="txt">مشروع قانون في ديلاوير لوكلاء الذكاء</span>
+  <span class="eng">♥ 1205</span>
+</a><a class="row" href="https://x.com/vasuman/status/2126376838729703831" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:05</span>
+  <span class="who">@vasuman</span>
+  <span class="txt">مشكلة الذكاء الاصطناعي في غياب الوضوح</span>
+  <span class="eng">♥ 196</span>
+</a><a class="row" href="https://x.com/EXM7777/status/2126375264297083076" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:59</span>
+  <span class="who">@EXM7777</span>
+  <span class="txt">بناء مهارة Gemini لمحتوى بشري الأسلوب</span>
+  <span class="eng">♥ 531</span>
+</a><a class="row" href="https://x.com/CSSLight/status/2126358388762460436" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:52</span>
+  <span class="who">@CSSLight</span>
+  <span class="txt">طباعة كتب بالصين</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/FastCoDesign/status/2126357499485819197" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:48</span>
+  <span class="who">@FastCoDesign</span>
+  <span class="txt">لاجر مدعوم بالمشاهير بتصميم جديد</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/alex_prompter/status/2126356445197480345" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:44</span>
+  <span class="who">@alex_prompter</span>
+  <span class="txt">المهارات أم التوزيع أهم في البرمجة؟</span>
+  <span class="eng">♥ 16</span>
+</a><a class="row" href="https://x.com/gregisenberg/status/2126356350875709581" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:43</span>
+  <span class="who">@gregisenberg</span>
+  <span class="txt">مؤسس يفشل ثم يصبح صانع محتوى بدخل ضخم</span>
+  <span class="eng">♥ 3283</span>
+</a><a class="row" href="https://x.com/MengTo/status/2126352105816621299" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:27</span>
+  <span class="who">@MengTo</span>
+  <span class="txt">دورة three.js لبناء تطبيقات بالذكاء الاصطناعي</span>
+  <span class="eng">♥ 103</span>
+</a><a class="row" href="https://x.com/alex_prompter/status/2126350674439139370" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:21</span>
+  <span class="who">@alex_prompter</span>
+  <span class="txt">إلغاء Granola واستخدام Wispr Flow للإملاء</span>
+  <span class="eng">♥ 601</span>
+</a><a class="row" href="https://x.com/Hesamation/status/2126349179848904743" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:15</span>
+  <span class="who">@Hesamation</span>
+  <span class="txt">شخصية Claude وفكرة الأخلاق</span>
+  <span class="eng">♥ 95</span>
+</a><a class="row" href="https://x.com/rryssf/status/2126348300257538102" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:11</span>
+  <span class="who">@rryssf</span>
+  <span class="txt">المهارات عبر MCP وأهمية التوزيع</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/Electronynet/status/2126347317242384710" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:08</span>
+  <span class="who">@Electronynet</span>
+  <span class="txt">مطورو أندرويد غاضبون من عرض أرقامهم</span>
+  <span class="eng">♥ 299</span>
+</a><a class="row" href="https://x.com/css/status/2126346866698887567" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:06</span>
+  <span class="who">@css</span>
+  <span class="txt">light-dark() وفخ التباين</span>
+  <span class="eng">♥ 27</span>
+</a><a class="row" href="https://x.com/Electronynet/status/2126327686117441800" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:50</span>
+  <span class="who">@Electronynet</span>
+  <span class="txt">مايكروسوفت تحدّث استهلاك الذاكرة</span>
+  <span class="eng">♥ 323</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126326702536286548" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:46</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">الذكاء الاصطناعي يهدد وظائف أوروبا</span>
+  <span class="eng">♥ 52</span>
+</a><a class="row" href="https://x.com/secondfret/status/2126325774059987362" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:42</span>
+  <span class="who">@secondfret</span>
+  <span class="txt">Wender لنظام Mac مجاني</span>
+  <span class="eng">♥ 6</span>
+</a><a class="row" href="https://x.com/iPhoneIslam/status/2126316807799628182" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:06</span>
+  <span class="who">@iPhoneIslam</span>
+  <span class="txt">ميزة الصلاة عند السفر</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/paulund/status/2126313089926590929" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:52</span>
+  <span class="who">@paulund</span>
+  <span class="txt">تنبيه Lookout عند حجب Bing لرابط</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/Hesamation/status/2126310839590236314" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:43</span>
+  <span class="who">@Hesamation</span>
+  <span class="txt">ديو أمودي ومفهوم العمليات الديمقراطية</span>
+  <span class="eng">♥ 69</span>
+</a><a class="row" href="https://x.com/Azo_Abdulah/status/2126298819608609217" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:55</span>
+  <span class="who">@Azo_Abdulah</span>
+  <span class="txt">AI يدير AI</span>
+  <span class="eng">♥ 14</span>
+</a><a class="row" href="https://x.com/Electronynet/status/2126298493840929249" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:54</span>
+  <span class="who">@Electronynet</span>
+  <span class="txt">ناديلا عن مستقبل التوظيف</span>
+  <span class="eng">♥ 34</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126288679643627972" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:15</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">ساب تعد خطة لإلغاء 10 آلاف وظيفة</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/boagworld/status/2126285313374822679" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:01</span>
+  <span class="who">@boagworld</span>
+  <span class="txt">أسئلة يتكرر طرحها على أصحاب الوكالات</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/alex_prompter/status/2126285218655175151" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:01</span>
+  <span class="who">@alex_prompter</span>
+  <span class="txt">حسابات AI يجب متابعتها للتحول الرقمي</span>
+  <span class="eng">♥ 46</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126283695485292571" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:55</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">بيورهيلث و«ووب» تعاون بيانات صحية</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/FastCoDesign/status/2126273380684796124" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:14</span>
+  <span class="who">@FastCoDesign</span>
+  <span class="txt">أفضل أشياء مراسلة الموضة لعام 2026</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/HeyDesigner/status/2126272069528932417" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:09</span>
+  <span class="who">@HeyDesigner</span>
+  <span class="txt">العدد 3824: التصميم ليس مهدداً بالذكاء الاصطناعي</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/DavidOndrej1/status/2126270560640381106" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:03</span>
+  <span class="who">@DavidOndrej1</span>
+  <span class="txt">Neon يزاحم حصة Claude</span>
+  <span class="eng">♥ 393</span>
+</a><a class="row" href="https://x.com/OpenBot_/status/2126269826809368752" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:00</span>
+  <span class="who">@OpenBot_</span>
+  <span class="txt">تعريف بفريق OpenBot ومنتجاته</span>
+  <span class="eng">♥ 309</span>
+</a></div>
+</section>
+<section class="sec" id="s3">
+  <div class="sec-head"><h2>💬 ثقافة ونقاش وأخرى</h2><span class="count">141 تغريدة</span></div>
+  <div class="sum"><div class="sum-t">ملخص القسم</div><ul><li>محتوى صيني كثيف من حساب mog_china عن الصين والتقنية والأخبار المتنوعة.</li><li>ترفيه ومنوعات: أخبار مشاهير وانتقادات لجولات ترويج، ومحتوى عن متاحف وسيارات.</li><li>تطوير الذات والنصائح: الهدف والخطة، والنجاح والاجتهاد، ونصائح للتخصص والمهارات.</li><li>أجواء إيمانية وتذكيرات دينية، وفعاليات ومهرجانات في السعودية.</li><li>تحذير من رسائل احتيالية تطلب تحديث البيانات البنكية عبر روابط مشبوهة.</li></ul></div>
+  <div class="list"><a class="row" href="https://x.com/mubasher/status/2126600626134011976" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:54</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">دول خليجية تدين الاعتداء</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126600604051247220" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:54</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">هل الحديث خطأ؟</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126588970641527187" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:08</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">عاصفة عنيفة لأول مرة منذ قرن</span>
+  <span class="eng">♥ 58</span>
+</a><a class="row" href="https://x.com/aishaalsayed9/status/2126587971725857135" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:04</span>
+  <span class="who">@aishaalsayed9</span>
+  <span class="txt">وصلنا للقاع</span>
+  <span class="eng">♥ 136</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126587430136623193" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:02</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">ماذا يجري في مصر؟</span>
+  <span class="eng">♥ 63</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126586975151067272" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:00</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">أب هندي يأخذ البركة من براز</span>
+  <span class="eng">♥ 12</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126586899414294716" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 08:00</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">قمة فوربس تنطلق غداً</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126585383895048347" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:54</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">الشرطة الهندية تجلد رجالاً</span>
+  <span class="eng">♥ 5</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126584958777200987" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:52</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">السيارات الصينية الطائرة آمنة</span>
+  <span class="eng">♥ 22</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126582523224523148" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:42</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">فاصل</span>
+  <span class="eng">♥ 15</span>
+</a><a class="row" href="https://x.com/thefreechart/status/2126582340805877977" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:41</span>
+  <span class="who">@thefreechart</span>
+  <span class="txt">تعلم التداول بالرسوم</span>
+  <span class="eng">♥ 60</span>
+</a><a class="row" href="https://x.com/codrops/status/2126578077408837829" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:24</span>
+  <span class="who">@codrops</span>
+  <span class="txt">بناء صفحة هبوط</span>
+  <span class="eng">♥ 13</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126575676610551837" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:15</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">أرجوحة تتحرك والأنظار</span>
+  <span class="eng">♥ 39</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126574875758498089" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:12</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">شباب هنود يضربون الشرطة</span>
+  <span class="eng">♥ 24</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126574081525059651" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:09</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">لماذا صنعت الطاولة</span>
+  <span class="eng">♥ 6</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126573722014536092" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:07</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">القوات الهندية تقتحم قرية</span>
+  <span class="eng">♥ 56</span>
+</a><a class="row" href="https://x.com/elmasrw/status/2126573394644861314" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 07:06</span>
+  <span class="who">@elmasrw</span>
+  <span class="txt">ما أكثر ما نملك وما أقل ما نشكر</span>
+  <span class="eng">♥ 184</span>
+</a><a class="row" href="https://x.com/tdinh_me/status/2126569731830550755" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:51</span>
+  <span class="who">@tdinh_me</span>
+  <span class="txt">فكرة ذكية</span>
+  <span class="eng">♥ 23</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126569556567367757" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:51</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">تطور المدن الصينية الثانوية</span>
+  <span class="eng">♥ 10</span>
+</a><a class="row" href="https://x.com/Albasatah2030/status/2126569165343305818" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:49</span>
+  <span class="who">@Albasatah2030</span>
+  <span class="txt">تعشيت في نادي اليخوت</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126568155002843247" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:45</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">طبيب يخدّر الطفل بحيلة</span>
+  <span class="eng">♥ 31</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126566689819246855" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:39</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">فوهة البندقية الصينية</span>
+  <span class="eng">♥ 7</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126565797027844285" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:36</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">أقسى كلام عن الإنسانية</span>
+  <span class="eng">♥ 10</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126564972050186520" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:32</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">شحن محفظة</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/levelsio/status/2126562531678322893" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:23</span>
+  <span class="who">@levelsio</span>
+  <span class="txt">تصميم الفكرة بالكامل</span>
+  <span class="eng">♥ 357</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126561299287196077" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:18</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">زهور لا تذبل في الصين</span>
+  <span class="eng">♥ 25</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126560256431899047" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:14</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">عائلة صينية تخصص مسار للدجاج</span>
+  <span class="eng">♥ 80</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126558229505155197" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:06</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">العمل من المنزل</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/wemadeinchina/status/2126557466359947775" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 06:03</span>
+  <span class="who">@wemadeinchina</span>
+  <span class="txt">هذه السايد هسلز</span>
+  <span class="eng">♥ 5</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126553153554284548" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 05:45</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">الإفطار الفاخر</span>
+  <span class="eng">♥ 12</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126544363593572598" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 05:11</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">تحية من المشاهير</span>
+  <span class="eng">♥ 59</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126539486998003877" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 04:51</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">الحسد يدمر الناس في 2026</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/levelsio/status/2126529485227126943" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 04:11</span>
+  <span class="who">@levelsio</span>
+  <span class="txt">ردّ عن الجميع</span>
+  <span class="eng">♥ 280</span>
+</a><a class="row" href="https://x.com/rileybrown/status/2126527809267134681" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 04:05</span>
+  <span class="who">@rileybrown</span>
+  <span class="txt">تحديث قادم لأداة الفيديو</span>
+  <span class="eng">♥ 69</span>
+</a><a class="row" href="https://x.com/_UrselfUrlife/status/2126525731115303376" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 03:56</span>
+  <span class="who">@_UrselfUrlife</span>
+  <span class="txt">النجاح ليس صدفة</span>
+  <span class="eng">♥ 9</span>
+</a><a class="row" href="https://x.com/secondfret/status/2126520089004687514" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 03:34</span>
+  <span class="who">@secondfret</span>
+  <span class="txt">إعادة لعب Majora&#x27;s Mask</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/_UrselfUrlife/status/2126510444848574702" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 02:56</span>
+  <span class="who">@_UrselfUrlife</span>
+  <span class="txt">لا تكن هذا الشخص</span>
+  <span class="eng">♥ 7</span>
+</a><a class="row" href="https://x.com/elmasrw/status/2126509221365833962" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 02:51</span>
+  <span class="who">@elmasrw</span>
+  <span class="txt">المعصراوي</span>
+  <span class="eng">♥ 143</span>
+</a><a class="row" href="https://x.com/_UrselfUrlife/status/2126508444945359188" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 02:48</span>
+  <span class="who">@_UrselfUrlife</span>
+  <span class="txt">تريد بنت متدينة؟ كن متديناً</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/rryssf/status/2126492772551049339" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 01:45</span>
+  <span class="who">@rryssf</span>
+  <span class="txt">النمو على منصة X</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/_UrselfUrlife/status/2126492441037451290" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 01:44</span>
+  <span class="who">@_UrselfUrlife</span>
+  <span class="txt">إذا تعطل شيء في حياتك ابحث عن ذنب</span>
+  <span class="eng">♥ 7</span>
+</a><a class="row" href="https://x.com/NAWAFMSZ/status/2126484574381474021" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 01:13</span>
+  <span class="who">@NAWAFMSZ</span>
+  <span class="txt">الشيطان يعدكم الفقر</span>
+  <span class="eng">♥ 19</span>
+</a><a class="row" href="https://x.com/boredpanda/status/2126466251685793883" target="_blank" rel="noopener">
+  <span class="time">28 نوفمبر · 00:00</span>
+  <span class="who">@boredpanda</span>
+  <span class="txt">احتفال بعيد الشكر</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/NadyaVoynich/status/2126450638452064417" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:58</span>
+  <span class="who">@NadyaVoynich</span>
+  <span class="txt">مشاهدة The Social Reckoning</span>
+  <span class="eng">♥ 4</span>
+</a><a class="row" href="https://x.com/DavidOndrej1/status/2126450586875031837" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:58</span>
+  <span class="who">@DavidOndrej1</span>
+  <span class="txt">تعليق إعجاب بالفكرة</span>
+  <span class="eng">♥ 390</span>
+</a><a class="row" href="https://x.com/all_hamor/status/2126446709400064113" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:42</span>
+  <span class="who">@all_hamor</span>
+  <span class="txt">موقف من فيصل العيسى</span>
+  <span class="eng">♥ 13</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126445965125337438" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:40</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">العراق يفاوض أوبك لزيادة سقف إنتاجه</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/ADEL7i/status/2126445887819833780" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:39</span>
+  <span class="who">@ADEL7i</span>
+  <span class="txt">سؤال عن فيديو</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/DavidOndrej1/status/2126445478573170886" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:38</span>
+  <span class="who">@DavidOndrej1</span>
+  <span class="txt">اختراق في الرياضيات</span>
+  <span class="eng">♥ 56</span>
+</a><a class="row" href="https://x.com/Albasatah2030/status/2126444625506554122" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:34</span>
+  <span class="who">@Albasatah2030</span>
+  <span class="txt">لقاءات</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/boredpanda/status/2126443572350136403" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:30</span>
+  <span class="who">@boredpanda</span>
+  <span class="txt">تعليقات مثيرة للجدل</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/all_hamor/status/2126443544454070639" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:30</span>
+  <span class="who">@all_hamor</span>
+  <span class="txt">تعليق قصير</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/LuxAlgo/status/2126443332671090751" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:29</span>
+  <span class="who">@LuxAlgo</span>
+  <span class="txt">آخر يوم لشهر مجاني إضافي</span>
+  <span class="eng">♥ 22</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126440932149260605" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:20</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">منصة كلاود تعد ... بحسب رويترز</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126440807918108900" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:19</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">زوال الخطر عن الشرقية</span>
+  <span class="eng">♥ 700</span>
+</a><a class="row" href="https://x.com/boredpanda/status/2126439811296739560" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:15</span>
+  <span class="who">@boredpanda</span>
+  <span class="txt">تكريم كريستن بيل لداكس</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126438893465829550" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:11</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">زوال الخطر عن الخرج</span>
+  <span class="eng">♥ 374</span>
+</a><a class="row" href="https://x.com/DavidOndrej1/status/2126436404724945384" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 22:02</span>
+  <span class="who">@DavidOndrej1</span>
+  <span class="txt">متى يصدر إصدار Jev 1.15</span>
+  <span class="eng">♥ 22</span>
+</a><a class="row" href="https://x.com/all_hamor/status/2126432163545706980" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:45</span>
+  <span class="who">@all_hamor</span>
+  <span class="txt">الأوركسترا السعودية وأغانيها</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/tokifyi/status/2126432049020142072" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:44</span>
+  <span class="who">@tokifyi</span>
+  <span class="txt">تصريح عن نشر الألفا</span>
+  <span class="eng">♥ 11</span>
+</a><a class="row" href="https://x.com/tokifyi/status/2126430085465207080" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 21:36</span>
+  <span class="who">@tokifyi</span>
+  <span class="txt">اكتشاف أداة مفيدة</span>
+  <span class="eng">♥ 35</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126420547651473548" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:59</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">وزارة الإعلام: الغضب لا يصنع مكسباً</span>
+  <span class="eng">♥ 23</span>
+</a><a class="row" href="https://x.com/iPhoneIslam/status/2126418766007259166" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:51</span>
+  <span class="who">@iPhoneIslam</span>
+  <span class="txt">آي باد قابل للطي بسعر 5000 دولار</span>
+  <span class="eng">♥ 4</span>
+</a><a class="row" href="https://x.com/boredpanda/status/2126417165301485875" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:45</span>
+  <span class="who">@boredpanda</span>
+  <span class="txt">انفصال مشهور بعد عام ونصف</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/egeberkina/status/2126415966548455725" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:40</span>
+  <span class="who">@egeberkina</span>
+  <span class="txt">منشورات من إندونيسيا</span>
+  <span class="eng">♥ 18998</span>
+</a><a class="row" href="https://x.com/Ahmedalsamel1/status/2126413025846444266" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:29</span>
+  <span class="who">@Ahmedalsamel1</span>
+  <span class="txt">مقارنة بين صندوق بافيت وكاثي</span>
+  <span class="eng">♥ 22</span>
+</a><a class="row" href="https://x.com/Mohammed_invest/status/2126411931431186870" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:24</span>
+  <span class="who">@Mohammed_invest</span>
+  <span class="txt">مشاريع الرياض القادمة</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126411762618818687" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:24</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">شاحنات صينية تنحني كالثعابين</span>
+  <span class="eng">♥ 209</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126411493897892191" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:23</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">الرصاص في مكملات البروتين يضر الكلى</span>
+  <span class="eng">♥ 1018</span>
+</a><a class="row" href="https://x.com/EmadPhoto/status/2126410316338659636" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:18</span>
+  <span class="who">@EmadPhoto</span>
+  <span class="txt">ذكرى الفتح والنصر</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/boredpanda/status/2126409580611559536" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:15</span>
+  <span class="who">@boredpanda</span>
+  <span class="txt">ليوبارد مشهور يغادر حديقة</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/photomatt/status/2126407662460096583" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:07</span>
+  <span class="who">@photomatt</span>
+  <span class="txt">تعليق بكلمة واحدة</span>
+  <span class="eng">♥ 39</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126405700855439819" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 20:00</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">الشيخ فيصل غزاوي: اشكروا الله</span>
+  <span class="eng">♥ 47</span>
+</a><a class="row" href="https://x.com/sersaudi/status/2126404972958924928" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 19:57</span>
+  <span class="who">@sersaudi</span>
+  <span class="txt">حاسبة برنامج حساب المواطن</span>
+  <span class="eng">♥ 54</span>
+</a><a class="row" href="https://x.com/mg_cvv/status/2126397741433508056" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 19:28</span>
+  <span class="who">@mg_cvv</span>
+  <span class="txt">سفر طويل وترانزيت 23 ساعة</span>
+  <span class="eng">♥ 6</span>
+</a><a class="row" href="https://x.com/AbdulElSayed/status/2126397601323040979" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 19:27</span>
+  <span class="who">@AbdulElSayed</span>
+  <span class="txt">مكونات من ميشيغان وحب لديترويت</span>
+  <span class="eng">♥ 2053</span>
+</a><a class="row" href="https://x.com/tokifyi/status/2126396265856688468" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 19:22</span>
+  <span class="who">@tokifyi</span>
+  <span class="txt">تعليق عن سرد القصة في تغريدة</span>
+  <span class="eng">♥ 20</span>
+</a><a class="row" href="https://x.com/inSaudi/status/2126395582084264432" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 19:19</span>
+  <span class="who">@inSaudi</span>
+  <span class="txt">انطلاق مهرجان كأسي ولي العهد برعاية ولي العهد</span>
+  <span class="eng">♥ 9</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126389147849961721" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:54</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">العراق يرفع الطاقة التصديرية لخط كركوك جيهان</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ADEL7i/status/2126387906973442475" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:49</span>
+  <span class="who">@ADEL7i</span>
+  <span class="txt">القبض على عصابة من أربعة أشخاص</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/_UrselfUrlife/status/2126386787060945205" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:44</span>
+  <span class="who">@_UrselfUrlife</span>
+  <span class="txt">تخلَّ عن حلم الشهرة إن انحدرت قيمك</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/_UrselfUrlife/status/2126386399108637094" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:43</span>
+  <span class="who">@_UrselfUrlife</span>
+  <span class="txt">آية عن الثالوث</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126383860099223559" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:33</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">حديث عن الحسد</span>
+  <span class="eng">♥ 30</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126383052506923258" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:30</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">الزعاق: البرد هذا العام سيكون طويلاً</span>
+  <span class="eng">♥ 167</span>
+</a><a class="row" href="https://x.com/mhmd7sn/status/2126378349475832009" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:11</span>
+  <span class="who">@mhmd7sn</span>
+  <span class="txt">نصيحة عن الفحوصات الطبية</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/AJELNEWS24/status/2126375503191761370" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 18:00</span>
+  <span class="who">@AJELNEWS24</span>
+  <span class="txt">إجازة مطولة للمعلمين والطلاب الأحد</span>
+  <span class="eng">♥ 137</span>
+</a><a class="row" href="https://x.com/sersaudi/status/2126372849766035833" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:49</span>
+  <span class="who">@sersaudi</span>
+  <span class="txt">الأكثر مبيعاً في العالم حتى 2026</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126371360419074150" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:43</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">أمسية دافئة وقشعريرة الحمى</span>
+  <span class="eng">♥ 47</span>
+</a><a class="row" href="https://x.com/Rarst/status/2126371154025975823" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 17:42</span>
+  <span class="who">@Rarst</span>
+  <span class="txt">تعليق ساخر عن الأثرياء في التكنولوجيا</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/DavidOndrej1/status/2126354929828962653" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:38</span>
+  <span class="who">@DavidOndrej1</span>
+  <span class="txt">تعليق: موافق تماماً</span>
+  <span class="eng">♥ 169</span>
+</a><a class="row" href="https://x.com/boredpanda/status/2126352997869347037" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:30</span>
+  <span class="who">@boredpanda</span>
+  <span class="txt">حادث مأساوي في مطار ألاسكا</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/sersaudi/status/2126351770423099597" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:25</span>
+  <span class="who">@sersaudi</span>
+  <span class="txt">حسبة تقريبية لتمويل عقاري 20 سنة</span>
+  <span class="eng">♥ 60</span>
+</a><a class="row" href="https://x.com/iTarek/status/2126351189792965030" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:23</span>
+  <span class="who">@iTarek</span>
+  <span class="txt">تطبيق مواقيت الصلاة لأجهزة Mac</span>
+  <span class="eng">♥ 9</span>
+</a><a class="row" href="https://x.com/Ahmedalsamel1/status/2126351145723371874" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:23</span>
+  <span class="who">@Ahmedalsamel1</span>
+  <span class="txt">خروج المستثمرين من البيتكوين</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126348921010073603" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:14</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">هل ينفع تغيير التخصص؟</span>
+  <span class="eng">♥ 44</span>
+</a><a class="row" href="https://x.com/kitabcaffe/status/2126348727447421289" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:13</span>
+  <span class="who">@kitabcaffe</span>
+  <span class="txt">ناصر العقيل: الكتب غيّرت حياتي</span>
+  <span class="eng">♥ 104</span>
+</a><a class="row" href="https://x.com/egeberkina/status/2126348650217447749" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:13</span>
+  <span class="who">@egeberkina</span>
+  <span class="txt">تجربة Kling Image 4.0</span>
+  <span class="eng">♥ 37</span>
+</a><a class="row" href="https://x.com/Ahmedalsamel1/status/2126348515387252883" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:12</span>
+  <span class="who">@Ahmedalsamel1</span>
+  <span class="txt">إحساس بتسخين في السوق</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/Ahmedalsamel1/status/2126347968601313305" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:10</span>
+  <span class="who">@Ahmedalsamel1</span>
+  <span class="txt">$ANT</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126347818533318845" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:10</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">بيتكوين تحقق أول مكاسب أسبوعية</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126346984135029092" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:06</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">كيف خبأ مقيم يمني 21 ألف قرص</span>
+  <span class="eng">♥ 1397</span>
+</a><a class="row" href="https://x.com/Albasatah2030/status/2126346478524436562" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:04</span>
+  <span class="who">@Albasatah2030</span>
+  <span class="txt">فن سرد القصة</span>
+  <span class="eng">♥ 274</span>
+</a><a class="row" href="https://x.com/revslider/status/2126346005197058301" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 16:02</span>
+  <span class="who">@revslider</span>
+  <span class="txt">موقع 3D لكمبيوتر ألعاب</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/ilovetypography/status/2126328581802614874" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:53</span>
+  <span class="who">@ilovetypography</span>
+  <span class="txt">خطوط بأسعار مناسبة</span>
+  <span class="eng">♥ 10</span>
+</a><a class="row" href="https://x.com/chart_lady/status/2126327714911236164" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:50</span>
+  <span class="who">@chart_lady</span>
+  <span class="txt">شمعة كُسرت وهدف تحقق</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/omarshenety/status/2126326231746429275" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:44</span>
+  <span class="who">@omarshenety</span>
+  <span class="txt">تأسيس قاف ومجالات العمل</span>
+  <span class="eng">♥ 26</span>
+</a><a class="row" href="https://x.com/mog_china/status/2126323534721167505" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:33</span>
+  <span class="who">@mog_china</span>
+  <span class="txt">هجوم سيبراني يضرب وزارة العمل البريطانية</span>
+  <span class="eng">♥ 365</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126321131162312932" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:23</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">وصفة كليجا</span>
+  <span class="eng">♥ 82</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126320962685767792" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:23</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">إيطاليا: حظر النقاب في المدارس</span>
+  <span class="eng">♥ 2573</span>
+</a><a class="row" href="https://x.com/tawfir_ayman/status/2126320640659513830" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:22</span>
+  <span class="who">@tawfir_ayman</span>
+  <span class="txt">زحمة المدينة المنورة</span>
+  <span class="eng">♥ 92</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126317724884242590" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:10</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">أجواء إيمانية في يوم الجمعة</span>
+  <span class="eng">♥ 909</span>
+</a><a class="row" href="https://x.com/mubasher/status/2126317619603202362" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:10</span>
+  <span class="who">@mubasher</span>
+  <span class="txt">77% من موزعي الصناديق في دراسة</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/damienghader/status/2126315390775226807" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:01</span>
+  <span class="who">@damienghader</span>
+  <span class="txt">نقد إنفاق مبالغ على علامة تجارية</span>
+  <span class="eng">♥ 21</span>
+</a><a class="row" href="https://x.com/MohamadAhwaze/status/2126315346311385192" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 14:00</span>
+  <span class="who">@MohamadAhwaze</span>
+  <span class="txt">دعم أمريكي لتحركات الزيدي في كردستان</span>
+  <span class="eng">♥ 537</span>
+</a><a class="row" href="https://x.com/TheMinimalists/status/2126312937862340915" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:51</span>
+  <span class="who">@TheMinimalists</span>
+  <span class="txt">نشرة أسبوعية عن الحياة البسيطة</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/rjs/status/2126312100226011346" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:48</span>
+  <span class="who">@rjs</span>
+  <span class="txt">خلفية فلسفية لشرح الفكرة</span>
+  <span class="eng">♥ 42</span>
+</a><a class="row" href="https://x.com/all_hamor/status/2126311879731827167" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 13:47</span>
+  <span class="who">@all_hamor</span>
+  <span class="txt">مشروع عمل إنساني نبيل</span>
+  <span class="eng">♥ 8</span>
+</a><a class="row" href="https://x.com/ForbesME/status/2126298382066917399" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:53</span>
+  <span class="who">@ForbesME</span>
+  <span class="txt">أبوظبي تطلق منصة لبيع السيارات المستعملة</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/Ahmedalsamel1/status/2126296104564064416" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:44</span>
+  <span class="who">@Ahmedalsamel1</span>
+  <span class="txt">تعليق مختصر عن التداول</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/mohamedameen_io/status/2126294955606049157" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:39</span>
+  <span class="who">@mohamedameen_io</span>
+  <span class="txt">حوار عن جدوى التحليل الفني</span>
+  <span class="eng">♥ 17</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126291237024026650" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:25</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">سيارة للقاضي نائب رئيس محكمة استئناف</span>
+  <span class="eng">♥ 510</span>
+</a><a class="row" href="https://x.com/all_hamor/status/2126290885629595814" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:23</span>
+  <span class="who">@all_hamor</span>
+  <span class="txt">تعليق عن أكاديمي وحقوق النساء</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126289120490295380" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:16</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">شروط تعيين حاصل الدبلوم العالي للقانون</span>
+  <span class="eng">♥ 937</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126289001305010303" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:16</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">إنشاء مؤسسة تطوير جزيرة دارين وتاروت</span>
+  <span class="eng">♥ 455</span>
+</a><a class="row" href="https://x.com/Rarst/status/2126288591831613893" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:14</span>
+  <span class="who">@Rarst</span>
+  <span class="txt">شراء دورات تقنية بخصم</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/King_night90/status/2126287838945702314" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:11</span>
+  <span class="who">@King_night90</span>
+  <span class="txt">دعوة للتبرع في يوم فضيل</span>
+  <span class="eng">♥ 3</span>
+</a><a class="row" href="https://x.com/DavidOndrej1/status/2126287413018333490" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:09</span>
+  <span class="who">@DavidOndrej1</span>
+  <span class="txt">تعليق قصير: الحل بسيط</span>
+  <span class="eng">♥ 94</span>
+</a><a class="row" href="https://x.com/mg_cvv/status/2126286640662348153" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:06</span>
+  <span class="who">@mg_cvv</span>
+  <span class="txt">مديونية البطاقة الائتمانية وطرق السداد</span>
+  <span class="eng">♥ 247</span>
+</a><a class="row" href="https://x.com/kalthmi0/status/2126286062599434511" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:04</span>
+  <span class="who">@kalthmi0</span>
+  <span class="txt">الشيء السهل يبدو سهلاً لأنك لم تجربه</span>
+  <span class="eng">♥ 38</span>
+</a><a class="row" href="https://x.com/ryanseddon/status/2126285947717468655" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:04</span>
+  <span class="who">@ryanseddon</span>
+  <span class="txt">مزحة عن لعبة GTA</span>
+  <span class="eng">♥ 1</span>
+</a><a class="row" href="https://x.com/MeshbakStudio/status/2126284904275095613" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 12:00</span>
+  <span class="who">@MeshbakStudio</span>
+  <span class="txt">نصائح لتنظيم جدول المحتوى</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/Abdullah_A_Q/status/2126277953290158541" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:32</span>
+  <span class="who">@Abdullah_A_Q</span>
+  <span class="txt">رويترز: هجوم سيبراني على القوات الجوية الأمريكية</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/boredpanda/status/2126277502788161826" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:30</span>
+  <span class="who">@boredpanda</span>
+  <span class="txt">Ariana Grande وانتقادات جولة الترويج</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/WP101/status/2126276441889182053" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:26</span>
+  <span class="who">@WP101</span>
+  <span class="txt">حملة Giving Tuesday في 1 ديسمبر</span>
+  <span class="eng">♥ 0</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126275540831076857" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:22</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">الإعلام: لا تمنح المستفزين مكسباً</span>
+  <span class="eng">♥ 575</span>
+</a><a class="row" href="https://x.com/rjs/status/2126275366431981985" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:22</span>
+  <span class="who">@rjs</span>
+  <span class="txt">تعليق عن &quot;process theater&quot;</span>
+  <span class="eng">♥ 66</span>
+</a><a class="row" href="https://x.com/all_hamor/status/2126274704550121878" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:19</span>
+  <span class="who">@all_hamor</span>
+  <span class="txt">رجل أعمال يتجرد من إنجازاته ويبكي أباه</span>
+  <span class="eng">♥ 518</span>
+</a><a class="row" href="https://x.com/SaudiNews50/status/2126271759448162656" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:07</span>
+  <span class="who">@SaudiNews50</span>
+  <span class="txt">الصحة: 8 من كل 10 مصابين بالإنفلونزا غير ملقحين</span>
+  <span class="eng">♥ 162</span>
+</a><a class="row" href="https://x.com/all_hamor/status/2126270725996662916" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:03</span>
+  <span class="who">@all_hamor</span>
+  <span class="txt">نقاش عن حل المشاكل بالتعليقات</span>
+  <span class="eng">♥ 2</span>
+</a><a class="row" href="https://x.com/egeberkina/status/2126270412430426157" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:02</span>
+  <span class="who">@egeberkina</span>
+  <span class="txt">تعليق خفيف عن موسم الآيس كريم</span>
+  <span class="eng">♥ 30</span>
+</a><a class="row" href="https://x.com/levelsio/status/2126270153599951005" target="_blank" rel="noopener">
+  <span class="time">27 نوفمبر · 11:01</span>
+  <span class="who">@levelsio</span>
+  <span class="txt">خريطة Hoodmaps تظهر نيويورك باللون الغني</span>
+  <span class="eng">♥ 962</span>
+</a></div>
+</section>
+</section>
 </main>
-
-<footer>
-  <div class="wrap">
-    أُعدّ هذا التقرير من تغريدات الحسابات المتابَعة ونتائج البحث في X، ولم يُتحقق من الأخبار خارج X. الأرقام تقريبية كما ظهرت في الصفحة وقت الجمع.
-  </div>
-</footer>
-
-</body>
-</html>
+<footer><div class="wrap">أُعدّ هذا التقرير من تغريدات الحسابات المتابَعة ونتائج البحث في X، ولم يُتحقق من الأخبار خارج X. الأرقام كما ظهرت وقت الجمع، والتصنيف تقريبي.</div></footer>
+<script>
+const q=document.getElementById('q');
+q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();
+document.querySelectorAll('.row').forEach(r=>{r.style.display=(!v||r.textContent.toLowerCase().includes(v))?'':'none';});});
+</script>
+</body></html>
