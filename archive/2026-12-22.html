@@ -1,0 +1,1039 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إحاطة X اليومية — 22 ديسمبر 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>:root{--bg:#0b0f17;--s:#131a26;--s2:#1a2333;--line:#243047;--t:#e6ebf5;--m:#8b97ad;--a:#60a5fa;--a2:#a78bfa;--w:#fbbf24;--g:#34d399}
+*{box-sizing:border-box}html{color-scheme:dark;scroll-behavior:smooth}
+body{margin:0;font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;font-size:15px;line-height:1.7;background:var(--bg);color:var(--t)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{background:linear-gradient(135deg,#0f1d3d,#1b1f4b 60%,#2a1a4a);border-bottom:1px solid var(--line);padding:34px 0 42px}
+.eyebrow{color:var(--a);font-size:.85rem;font-weight:600}
+header h1{margin:6px 0;font-size:2rem;font-weight:700;line-height:1.3}
+.sub{color:var(--m);font-size:.92rem;line-height:1.65}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:-24px 0 18px;position:relative;z-index:2}
+.kpi{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:14px 18px;box-shadow:0 10px 26px rgba(0,0,0,.32)}
+.kpi .v{font-size:1.65rem;font-weight:700;line-height:1.2;font-variant-numeric:tabular-nums}.kpi .l{color:var(--m);font-size:.84rem;margin-top:3px}
+@media(max-width:760px){header{padding:26px 0 34px}header h1{font-size:1.55rem}.kpis{grid-template-columns:repeat(2,1fr);gap:10px;margin:-18px 0 14px}.kpi{padding:12px 14px}}
+.qnav{display:flex;gap:8px;overflow-x:auto;padding:4px 0 14px;margin:0 0 8px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}
+.qnav a{flex:0 0 auto;background:var(--s);border:1px solid var(--line);color:#cbd5e1;text-decoration:none;border-radius:999px;padding:6px 13px;font-size:.83rem;font-weight:600;white-space:nowrap;transition:.15s}
+.qnav a:hover{border-color:var(--a);color:#fff;background:var(--s2)}
+.note{background:#201a0b;border:1px solid #5c4a1a;color:#f5d68a;border-radius:14px;padding:12px 16px;font-size:.9rem;margin:16px 0}
+h2{margin:0;font-size:1.22rem;font-weight:700;line-height:1.4}
+.block{margin:28px 0}
+.sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 0 12px;flex-wrap:wrap}
+.count{background:var(--s2);color:var(--m);border:1px solid var(--line);border-radius:999px;padding:3px 12px;font-size:.8rem;font-variant-numeric:tabular-nums}
+.sum,.panel{background:var(--s);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.sum{margin-bottom:12px;border-right:3px solid var(--a2)}
+.sum ul{margin:0;padding-right:18px}.sum li{margin:7px 0;color:#dce4f2}
+.sum-t{color:var(--a2);font-weight:700;margin-bottom:6px;font-size:.94rem}
+.trend-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;list-style:none;margin:0;padding:0}
+@media(max-width:860px){.trend-grid{grid-template-columns:repeat(2,1fr)}}
+.trend-grid li{background:var(--s2);border:1px solid var(--line);border-radius:10px;padding:8px 11px;font-size:.86rem;display:flex;align-items:center;gap:8px;min-width:0}
+.t-idx{flex:0 0 auto;width:22px;height:22px;border-radius:6px;background:rgba(96,165,250,.15);color:var(--a);font-size:.76rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;font-variant-numeric:tabular-nums}
+.t-lbl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:#e6ebf5}
+.search{width:100%;background:var(--s);border:1px solid var(--line);color:var(--t);border-radius:12px;padding:11px 14px;font:inherit;margin:8px 0 14px}
+.search:focus{outline:none;border-color:var(--a)}
+.empty-msg{display:none;background:var(--s);border:1px dashed var(--line);border-radius:12px;padding:20px;text-align:center;color:var(--m);margin:14px 0}
+.list{display:flex;flex-direction:column;gap:8px}
+details.acc{background:var(--s);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .15s ease}
+details.acc:hover{border-color:#344563}
+details.acc[open]{border-color:var(--a)}
+details.acc summary{display:grid;grid-template-columns:18px minmax(136px,auto) minmax(0,1fr) auto;gap:12px;align-items:start;padding:12px 14px;cursor:pointer;list-style:none}
+details.acc summary::-webkit-details-marker{display:none}
+details.acc summary::before{content:"◂";color:var(--a);font-size:.85rem;display:inline-flex;align-items:center;justify-content:center;margin-top:3px;transition:transform .18s ease}
+details.acc[open] summary::before{transform:rotate(-90deg)}
+.tm{color:var(--m);font-size:.81rem;white-space:nowrap;font-variant-numeric:tabular-nums;margin-top:2px}
+.summain{min-width:0;display:flex;flex-direction:column;gap:5px}
+.sumbadges{display:flex;flex-wrap:wrap;gap:5px;align-items:center;direction:rtl}
+.sumtxt{color:#e2e8f4;font-size:.94rem;line-height:1.6;min-width:0;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
+.lk{color:var(--m);font-size:.82rem;text-align:left;white-space:nowrap;font-variant-numeric:tabular-nums;min-width:54px;margin-top:2px;direction:ltr}
+.body{padding:12px 16px 16px;border-top:1px solid var(--line);background:rgba(15,23,42,.4)}
+.meta{color:var(--m);font-size:.87rem;margin:2px 0 10px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}.meta b{color:var(--t)}.meta .h{color:var(--a);direction:ltr;unicode-bidi:isolate}
+.full{white-space:pre-wrap;overflow-wrap:anywhere;margin:6px 0 12px;font-size:.95rem;color:#eef2fa;line-height:1.8}
+.full a{color:var(--a);text-decoration:none;word-break:break-all}.full a:hover{text-decoration:underline}
+.dup{color:var(--m);font-size:.83rem;margin-bottom:10px;background:rgba(30,41,59,.5);padding:6px 10px;border-radius:8px}
+.btn{display:inline-block;background:var(--s2);border:1px solid var(--line);color:var(--a);border-radius:10px;padding:6px 14px;text-decoration:none;font-size:.86rem;font-weight:600}
+.btn:hover{border-color:var(--a);background:rgba(96,165,250,.12)}
+@media(max-width:820px){details.acc summary{grid-template-columns:18px 1fr auto;grid-template-rows:auto auto;gap:6px 10px;align-items:start}details.acc summary::before{grid-column:1;grid-row:1}.tm{grid-column:2;grid-row:1}.lk{grid-column:3;grid-row:1;text-align:left}.summain{grid-column:1 / -1;grid-row:2}.sumtxt{-webkit-line-clamp:3}}
+.badge{display:inline-flex;align-items:center;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:999px;font-variant-numeric:tabular-nums;line-height:1.5;direction:ltr}
+.sc-hi{background:rgba(16,185,129,.18);color:#34d399;border:1px solid rgba(52,211,153,.35)}
+.sc-md{background:rgba(56,189,248,.16);color:#38bdf8;border:1px solid rgba(56,189,248,.35)}
+.sc-ok{background:rgba(148,163,184,.16);color:#cbd5e1;border:1px solid rgba(148,163,184,.3)}
+.tag{display:inline-flex;align-items:center;font-size:.72rem;font-weight:600;padding:1px 8px;border-radius:6px;line-height:1.5}
+.t-news{background:rgba(249,115,22,.16);color:#fb923c;border:1px solid rgba(251,146,60,.35)}
+.t-num{background:rgba(234,179,8,.16);color:#facc15;border:1px solid rgba(250,204,21,.35)}
+.t-ann{background:rgba(56,189,248,.16);color:#38bdf8;border:1px solid rgba(56,189,248,.35)}
+.t-idea{background:rgba(168,85,247,.18);color:#c084fc;border:1px solid rgba(192,132,252,.35)}
+.t-sec{background:rgba(239,68,68,.18);color:#f87171;border:1px solid rgba(248,113,113,.38)}
+.why{background:rgba(56,189,248,.1);color:#93c5fd;border:1px solid rgba(56,189,248,.22);border-radius:8px;padding:2px 9px;font-size:.8rem}
+.pin-block{background:linear-gradient(180deg,rgba(30,41,59,.9),rgba(15,23,42,.95));border:1px solid rgba(56,189,248,.4);border-radius:16px;padding:18px;margin-bottom:24px}
+.pin-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:12px}
+@media(max-width:860px){.pin-grid{grid-template-columns:1fr}}
+.pin-card{background:rgba(15,23,42,.82);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:10px}
+.pin-top h3{margin:6px 0 0;font-size:1.01rem;line-height:1.5;color:#f8fafc}
+.pin-dom{display:inline-block;font-size:.76rem;font-weight:700;color:#38bdf8;background:rgba(56,189,248,.14);border:1px solid rgba(56,189,248,.3);padding:2px 9px;border-radius:999px}
+.pin-ded{margin:0;font-size:.92rem;line-height:1.75;color:#e2e8f0}
+.pin-ded strong{color:#34d399}
+.pin-ev{background:rgba(30,41,59,.55);border-radius:8px;padding:9px 12px;font-size:.84rem;color:#cbd5e1}
+.pin-ev-t{font-weight:700;color:#94a3b8;margin-bottom:5px}
+.pin-ev ul{margin:0;padding-right:18px;display:flex;flex-direction:column;gap:5px}
+.pin-ev li{line-height:1.6}
+.pin-ev a{color:#38bdf8;text-decoration:none;font-weight:600;display:inline-block}
+.pin-ev a:hover{text-decoration:underline}
+.ev-sep{color:#64748b;margin:0 5px}
+.pin-foot{display:flex;flex-direction:column;gap:4px;font-size:.8rem;color:#94a3b8;border-top:1px solid var(--line);padding-top:8px;margin-top:auto}
+.pin-foot strong{color:#cbd5e1}
+.fbar{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 10px}
+.fbtn{background:var(--s);border:1px solid var(--line);color:#cbd5e1;border-radius:999px;padding:6px 13px;font-family:inherit;font-size:.84rem;cursor:pointer;transition:.15s}
+.fbtn:hover{border-color:var(--a);color:#fff}
+.fbtn.active{background:rgba(56,189,248,.2);border-color:var(--a);color:#fff;font-weight:700}
+.radar-block{background:linear-gradient(180deg,rgba(49,46,129,.35),rgba(15,23,42,.96));border:1px solid rgba(168,85,247,.45);border-radius:16px;padding:18px;margin-bottom:24px}
+.radar-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 14px}
+.rtab{background:rgba(15,23,42,.75);border:1px solid var(--line);color:#cbd5e1;border-radius:999px;padding:6px 13px;font-family:inherit;font-size:.82rem;cursor:pointer;transition:.15s}
+.rtab.active,.rtab:hover{background:rgba(168,85,247,.24);border-color:#c084fc;color:#fff;font-weight:700}
+.radar-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+@media(max-width:860px){.radar-grid{grid-template-columns:1fr}}
+.radar-card{background:rgba(15,23,42,.86);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;flex-direction:column;gap:8px}
+.radar-top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.rtrack{font-size:.74rem;font-weight:700;padding:2px 9px;border-radius:999px}
+.tr-mod{background:rgba(56,189,248,.16);color:#38bdf8;border:1px solid rgba(56,189,248,.35)}
+.tr-ag{background:rgba(168,85,247,.18);color:#c084fc;border:1px solid rgba(192,132,252,.38)}
+.tr-gh{background:rgba(245,158,11,.16);color:#fbbf24;border:1px solid rgba(251,191,36,.35)}
+.tr-art{background:rgba(16,185,129,.16);color:#34d399;border:1px solid rgba(52,211,153,.35)}
+.rsrc{font-size:.76rem;color:#94a3b8;display:inline-flex;align-items:center;gap:4px}
+.radar-card h3{margin:0;font-size:.98rem;line-height:1.5;color:#f8fafc}
+.radar-orig{font-size:.79rem;color:#94a3b8;direction:ltr;text-align:right;margin:-2px 0 0;overflow-wrap:anywhere}
+.radar-why{margin:0;font-size:.89rem;line-height:1.72;color:#cbd5e1}
+.radar-foot{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:9px;margin-top:auto}
+.rtags{display:flex;flex-wrap:wrap;gap:5px}
+.rlinks{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font-size:.82rem}
+.rlink{color:#c084fc;text-decoration:none;font-weight:700;background:rgba(168,85,247,.12);border:1px solid rgba(192,132,252,.3);padding:3px 10px;border-radius:8px}
+.rlink:hover{background:rgba(168,85,247,.22)}
+.rlink-sec{color:#38bdf8;text-decoration:none;font-weight:600}
+.rlink-sec:hover{text-decoration:underline}
+footer{color:var(--m);font-size:.82rem;text-align:center;padding:28px 0 44px;border-top:1px solid var(--line);margin-top:36px}
+</style></head><body><!--arch-nav--><div style="background:#0b0f17;border-bottom:1px solid #243047;padding:8px 20px;font:500 .85rem/1.6 'IBM Plex Sans Arabic',system-ui,sans-serif;display:flex;gap:16px;flex-wrap:wrap;align-items:center;direction:rtl"><a href="index.html" style="color:#fff;background:#2563eb;padding:4px 12px;border-radius:99px;text-decoration:none;font-weight:600">📚 سجل الإحاطات</a><a href="../index.html" style="color:#60a5fa;text-decoration:none">أحدث إحاطة</a><a href="2026-12-21.html" style="color:#8b97ad;text-decoration:none">→ اليوم السابق</a></div>
+<header><div class="wrap"><div class="eyebrow">إحاطة X اليومية — تصفية جودة + رادار AI وGitHub + استنباطات مثبّتة</div><h1>إحاطة X اليومية — 22 ديسمبر 2026</h1>
+<div class="sub">نافذة المراجعة الكاملة (24 ساعة / 12 شريحة دون انقطاع): 21 ديسمبر 18:01 إلى 22 ديسمبر 18:01 (UTC)، أي 21:01 مساء أمس حتى 21:01 مساء اليوم بتوقيت الرياض · التوقيت داخل البطاقات بتوقيت الرياض · الترتيب: الأعلى قيمة ثم التفاعل</div></div></header>
+<main class="wrap">
+<div class="kpis">
+ <div class="kpi"><div class="v">383</div><div class="l">تغريدة جُمعت (24 ساعة كاملة)</div></div>
+ <div class="kpi"><div class="v">75</div><div class="l">خبر مُصفّى من متابعاتك (≥7/10)</div></div>
+ <div class="kpi"><div class="v">15</div><div class="l">رادار AI والوكلاء وGitHub</div></div>
+ <div class="kpi"><div class="v">6</div><div class="l">استنباطات عملية مثبّتة</div></div>
+</div>
+
+<nav class="qnav" aria-label="التنقل السريع">
+  <a href="#ai-radar">🧠 رادار الذكاء الاصطناعي (15)</a>
+  <a href="#pinned">📌 الاستنباطات (6)</a>
+  <a href="#trends">🔥 ترند السعودية (34)</a>
+  <a href="#s0">🚨 أمن وسياسة (19)</a>
+  <a href="#s1">📈 اقتصاد وأسواق (26)</a>
+  <a href="#s2">🤖 ذكاء وتقنية (19)</a>
+  <a href="#s3">🧭 أفكار ومعرفة (11)</a>
+</nav>
+
+<section class="radar-block" id="ai-radar">
+  <div class="sec-head"><h2>🧠 رادار الذكاء الاصطناعي والوكلاء والنماذج وGitHub</h2><span class="count">15 مادة من X العام والويب وGitHub وHugging Face وHacker News</span></div>
+  <div class="sub" style="margin-bottom:4px">قسم مثبّت مخصّص لتخصصك: يرصد أبرز النماذج ومستودعات GitHub الصاعدة والوكلاء والمقالات والأبحاث والمواضيع الرائجة في الذكاء الاصطناعي من خارج قائمة متابعاتك خلال آخر 24 ساعة.</div>
+  <div class="radar-tabs" id="rtabs">
+    <button class="rtab active" data-rtrack="ALL">الكل (15)</button>
+    <button class="rtab" data-rtrack="نماذج وإطلاقات">نماذج وإطلاقات (4)</button>
+    <button class="rtab" data-rtrack="مستودعات GitHub">مستودعات GitHub (4)</button>
+    <button class="rtab" data-rtrack="وكلاء وأدوات">وكلاء وأدوات (3)</button>
+    <button class="rtab" data-rtrack="مقالات وأبحاث">مقالات وأبحاث (4)</button>
+  </div>
+  <div class="radar-grid"><article class="radar-card" data-track="نماذج وإطلاقات">
+  <div class="radar-top">
+    <span class="rtrack tr-mod">نماذج وإطلاقات</span>
+    <span class="rsrc"><bdi dir="ltr">Mistral AI · Hacker News · 22 Dec</bdi></span>
+  </div>
+  <h3>Mistral تطلق «Mistral Discovery»: فريق بحث مفتوح للعلوم في الفيزياء والكيمياء والرياضيات</h3>
+  <div class="radar-orig" dir="ltr">Mistral Discovery: Open Science Research Team</div>
+  <p class="radar-why">أعلنت Mistral إطلاق فريق بحثي جديد مخصّص للعلوم يبني نماذج وبيانات وأدوات مفتوحة بالتعاون مع علماء الفيزياء والكيمياء والرياضيات، في خطوة تعزّز المسار المفتوح للذكاء الاصطناعي العلمي في مقابل النماذج البحثية المغلقة (504 نقاط على Hacker News).</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></div>
+    <div class="rlinks"><a class="rlink" href="https://mistral.ai/news/mistral-discovery/" target="_blank" rel="noopener">اقرأ المقال كاملاً ↗</a> <a class="rlink-sec" href="https://news.ycombinator.com/item?id=51003711" target="_blank" rel="noopener">نقاش Hacker News ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="نماذج وإطلاقات">
+  <div class="radar-top">
+    <span class="rtrack tr-mod">نماذج وإطلاقات</span>
+    <span class="rsrc"><bdi dir="ltr">The Decoder · Artificial Analysis · 22 Dec</bdi></span>
+  </div>
+  <h3>Kimi K3.2 Flash يعادل نسخة Pro في الاختبارات بسعر إدخال منخفض لكنه يستهلك 277 ألف رمز مخرج للمهمة</h3>
+  <div class="radar-orig" dir="ltr">Moonshot&#x27;s Kimi K3.2 Flash matches Pro in benchmarks but burns through far more tokens</div>
+  <p class="radar-why">حقق Kimi K3.2 Flash من Moonshot نتيجة 43 نقطة على مؤشر الذكاء معادلاً Kimi K3.1 Pro بسعر 0.30 دولار لمليون رمز إدخال فقط، لكنه يولّد في المتوسط 277 ألف رمز مخرج لكل مهمة (3.4 أضعاف Pro)، ما يلتهم جزءاً كبيراً من ميزة السعر ويثبت ضرورة قياس «تكلفة المهمة» لا «سعر التوكن».</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-num">رقم مهم</span><span class="tag t-idea">تحليل/فكرة</span></div>
+    <div class="rlinks"><a class="rlink" href="https://the-decoder.com/moonshots-kimi-k3-2-flash-matches-pro-in-benchmarks-but-burns-through-far-more-tokens/" target="_blank" rel="noopener">اقرأ المقال كاملاً ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="نماذج وإطلاقات">
+  <div class="radar-top">
+    <span class="rtrack tr-mod">نماذج وإطلاقات</span>
+    <span class="rsrc"><bdi dir="ltr">Hugging Face Trending · 22 Dec</bdi></span>
+  </div>
+  <h3>Mistral NemoChonk-Nano-95B-A7B يتصدر ترند Hugging Face بنموذج مفتوح الأوزان متعدد الوسائط</h3>
+  <div class="radar-orig" dir="ltr">mistralai/NemoChonk-Nano-95B-A7B-Preview</div>
+  <p class="radar-why">يتصدر نموذج Mistral المفتوح (95 مليار معامل إجمالي منها 7 مليارات نشطة فقط، يدعم الصور والنص) قائمة النماذج الرائجة على Hugging Face (نقاط ترند 2,057 و2,346 إعجاباً ونحو 30 ألف تنزيل)، ما يمنح المطورين توازناً عالياً بين القدرة وسرعة الاستدلال.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></div>
+    <div class="rlinks"><a class="rlink" href="https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview" target="_blank" rel="noopener">استعرض النموذج على Hugging Face ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="نماذج وإطلاقات">
+  <div class="radar-top">
+    <span class="rtrack tr-mod">نماذج وإطلاقات</span>
+    <span class="rsrc"><bdi dir="ltr">Hugging Face · X Global (@NielsRogge) · 22 Dec</bdi></span>
+  </div>
+  <h3>Hugging Face تطلق «لوحة صدارة النماذج المحلية» بعد 12 ألف ساعة GPU لاختيار أفضل نموذج لجهازك</h3>
+  <div class="radar-orig" dir="ltr">Introducing the Local LLM Leaderboard — Local AI Intelligence Index</div>
+  <p class="radar-why">مؤشر جديد (50% DeepSWE + 50% Terminal-Bench 2.1) يقارن النسخ الكمّية (Quants) حسب الذاكرة والعتاد وزمن المهمة: يتصدّر الحدود المثلى حالياً Inkling 2 Mini للأحجام الصغيرة، وMuse Glimmer 1.5 NVFP4 (نتيجة 70 في 21 GB فقط لتعمل على كرت 24 GB)، وDeepSeek-V4.1-Flash فوق 300 GB.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></div>
+    <div class="rlinks"><a class="rlink" href="https://x.com/NielsRogge/status/2135395429667750331" target="_blank" rel="noopener">اقرأ إعلان الإطلاق ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="مستودعات GitHub">
+  <div class="radar-top">
+    <span class="rtrack tr-gh">مستودعات GitHub</span>
+    <span class="rsrc"><bdi dir="ltr">GitHub Trending #1 · NVIDIA</bdi></span>
+  </div>
+  <h3>NVIDIA/NOCA: وكيل مفتوح للتحكم بالحاسوب والمتصفح والطرفية على أجهزة معزولة (8,053★، +2,494 اليوم)</h3>
+  <div class="radar-orig" dir="ltr">NVIDIA/NOCA — NVIDIA Open Computer Agent</div>
+  <p class="radar-why">يتصدر GitHub Trending اليوم مشروع إنفيديا المفتوح للـComputer Use عبر واجهة CLI لإدارة تدفقات سطح المكتب والمتصفح والطرفية على بيئات مستهدفة معزولة، ما يجعله خياراً عملياً للفرق التي تريد أتمتة حاسوبية قابلة للتحكم الأمني.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></div>
+    <div class="rlinks"><a class="rlink" href="https://github.com/NVIDIA/NOCA" target="_blank" rel="noopener">تصفح المستودع على GitHub ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="مستودعات GitHub">
+  <div class="radar-top">
+    <span class="rtrack tr-gh">مستودعات GitHub</span>
+    <span class="rsrc"><bdi dir="ltr">GitHub Trending · TypeScript</bdi></span>
+  </div>
+  <h3>cinetic: صناعة أفلام إطلاق سينمائية وموشن غرافيك بالكود بتوجيه وكيل البرمجة (10,181★، +1,932 اليوم)</h3>
+  <div class="radar-orig" dir="ltr">Leonxlnx/cinetic</div>
+  <p class="radar-why">بديل برمجي دقيق لنماذج الفيديو العشوائية: يتيح لوكيل البرمجة إنتاج فيديوهات تعريفية وموشن ديزاين لمنتجاتك مباشرة بالكود بضبط كامل للحركة والنصوص والتوقيت.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-ann">إعلان مهم</span><span class="tag t-idea">تحليل/فكرة</span></div>
+    <div class="rlinks"><a class="rlink" href="https://github.com/Leonxlnx/cinetic" target="_blank" rel="noopener">تصفح المستودع على GitHub ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="مستودعات GitHub">
+  <div class="radar-top">
+    <span class="rtrack tr-gh">مستودعات GitHub</span>
+    <span class="rsrc"><bdi dir="ltr">GitHub Rising #1 · Python</bdi></span>
+  </div>
+  <h3>Bndrwe/bob: محرك نمذجة وإضاءة وتصيير ثلاثي الأبعاد لوكلاء الذكاء الاصطناعي في ملف واحد 1.16 MB (2,995★)</h3>
+  <div class="radar-orig" dir="ltr">Bndrwe/bob</div>
+  <p class="radar-why">محرك 3D كامل بلا أي اعتماديات خارجية (ملف واحد بحجم 1.16 ميغابايت فقط) صُمّم خصيصاً لتمكين وكلاء الذكاء الاصطناعي من بناء المشاهد وإضاءتها وتصييرها بسهولة وسرعة.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></div>
+    <div class="rlinks"><a class="rlink" href="https://github.com/Bndrwe/bob" target="_blank" rel="noopener">تصفح المستودع على GitHub ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="مستودعات GitHub">
+  <div class="radar-top">
+    <span class="rtrack tr-gh">مستودعات GitHub</span>
+    <span class="rsrc"><bdi dir="ltr">GitHub Rising · Go · MCP</bdi></span>
+  </div>
+  <h3>divemakeup: بديل مفتوح بـGo (~30 MB) لـOpenAI Skydive يدعم الصوت الحي والشاشة وMCP (1,330★)</h3>
+  <div class="radar-orig" dir="ltr">web-casa/divemakeup</div>
+  <p class="radar-why">يعمل على macOS وWindows وLinux بوضع «القراءة فقط» افتراضياً للأمان، مع محادثة صوتية فورية وتعليق تفاعلي على الشاشة ودعم مفاتيحك الخاصة (Qwen وGemini Live وOpenAI وOllama) وبروتوكول MCP.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-ann">إعلان مهم</span><span class="tag t-idea">تحليل/فكرة</span></div>
+    <div class="rlinks"><a class="rlink" href="https://github.com/web-casa/divemakeup" target="_blank" rel="noopener">تصفح المستودع على GitHub ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="وكلاء وأدوات">
+  <div class="radar-top">
+    <span class="rtrack tr-ag">وكلاء وأدوات</span>
+    <span class="rsrc"><bdi dir="ltr">The Verge · The Decoder · 22 Dec</bdi></span>
+  </div>
+  <h3>Meta Muse Network: وكلاء الذكاء الاصطناعي يتفاوضون وينسّقون المواعيد والخطط فيما بينهم تلقائياً</h3>
+  <div class="radar-orig" dir="ltr">Meta Muses can now talk to each other</div>
+  <p class="radar-why">أطلقت ميتا شبكة Muse Network التي تربط وكيلك الشخصي بوكلاء العائلة والأصدقاء والزملاء للتنسيق في الخلفية، مع نموذج ثانٍ يفحص الصلاحيات لكل رسالة صادرة — لكن The Decoder يحذّر من اتساع سطح الهجوم الأمني لوكيل شهد عدة ثغرات مؤخراً.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-ann">إعلان مهم</span><span class="tag t-sec">تنبيه أمني</span></div>
+    <div class="rlinks"><a class="rlink" href="https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces" target="_blank" rel="noopener">اقرأ المقال كاملاً ↗</a> <a class="rlink-sec" href="https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/" target="_blank" rel="noopener">تحليل The Decoder ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="وكلاء وأدوات">
+  <div class="radar-top">
+    <span class="rtrack tr-ag">وكلاء وأدوات</span>
+    <span class="rsrc"><bdi dir="ltr">TechCrunch · 22 Dec</bdi></span>
+  </div>
+  <h3>Cognition تطلق وكيل البرمجة Devin على iPhone وiPad لإدارة المهام ومراجعة الكود من الجوال</h3>
+  <div class="radar-orig" dir="ltr">Cognition brings its AI coding agent Devin to iPhone and iPad</div>
+  <p class="radar-why">بات بإمكان المطورين تفويض مهام برمجية ومراجعة طلبات الدمج (Pull Requests) واعتمادها مباشرة من الهاتف أو الآيباد دون الجلوس أمام الحاسوب، ما يعكس انتقال «هندسة البرمجيات» إلى نمط إشرافي متنقّل.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></div>
+    <div class="rlinks"><a class="rlink" href="https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/" target="_blank" rel="noopener">اقرأ المقال كاملاً ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="وكلاء وأدوات">
+  <div class="radar-top">
+    <span class="rtrack tr-ag">وكلاء وأدوات</span>
+    <span class="rsrc"><bdi dir="ltr">CommonTraces · Hacker News · 22 Dec</bdi></span>
+  </div>
+  <h3>CommonTraces: مبادرة مفتوحة لجمع سجلات وكلاء البرمجة بالملك العام (CC0) لتدريب النماذج المفتوحة</h3>
+  <div class="radar-orig" dir="ltr">commontraces: real coding-agent traces in the public domain</div>
+  <p class="radar-why">تتيح للمطورين التبرع بسجلات جلسات حقيقية من Claude Code وCodex تحت رخصة الملك العام (CC0) لتسريع تدريب نماذج الوكلاء المفتوحة ومنافسة المختبرات المغلقة التي تحتكر بيانات الاستخدام اليومي (916 نقطة على Hacker News).</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-ann">إعلان مهم</span><span class="tag t-idea">تحليل/فكرة</span></div>
+    <div class="rlinks"><a class="rlink" href="https://commontraces.org/" target="_blank" rel="noopener">استعرض المبادرة والبيانات ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="مقالات وأبحاث">
+  <div class="radar-top">
+    <span class="rtrack tr-art">مقالات وأبحاث</span>
+    <span class="rsrc"><bdi dir="ltr">Claude Changelog · The Decoder · Simon Willison · 22 Dec</bdi></span>
+  </div>
+  <h3>موجة جدل حول Opus 5.6: احتفاظ افتراضي بالبيانات وتصفية بيانات التدريب وحظر فحوصات أمنية ورياضية</h3>
+  <div class="radar-orig" dir="ltr">Claude Opus 5.6 requires data retention by default &amp; filters select training data</div>
+  <p class="radar-why">كشف سجل تغييرات أنثروبيك أن Opus 5.6 يفرض الاحتفاظ بالبيانات افتراضياً (مؤثراً على عملاء Zero Data Retention)، كما أوضحت بطاقة النظام تصفية بيانات قد «تؤلب كلود ضد أنثروبيك»، بالتوازي مع عاصفة نقاش على Hacker News بعد حظر النموذج فحص XSS ونظرية الأعداد.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-sec">تنبيه أمني</span><span class="tag t-news">خبر مهم</span></div>
+    <div class="rlinks"><a class="rlink" href="https://claude.com/changelog/claude-opus-5-6-data-retention" target="_blank" rel="noopener">اقرأ المقال كاملاً ↗</a> <a class="rlink-sec" href="https://the-decoder.com/anthropic-filters-out-select-training-data-that-could-turn-claude-against-the-company/" target="_blank" rel="noopener">تقرير The Decoder ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="مقالات وأبحاث">
+  <div class="radar-top">
+    <span class="rtrack tr-art">مقالات وأبحاث</span>
+    <span class="rsrc"><bdi dir="ltr">The Verge · 21–22 Dec</bdi></span>
+  </div>
+  <h3>فضيحة إنفيديا تدفع الكونغرس لإقرار 3 قوانين لتشديد تصدير الرقائق بإجماع 331–0 وإحالتها لترامب</h3>
+  <div class="radar-orig" dir="ltr">Nvidia scandal propels Congress to crack down on chip exports</div>
+  <p class="radar-why">مرّر مجلس النواب الأمريكي بإجماع نادر (331 مقابل 0) حزمة تشمل قوانين AI OVERWATCH وMATCH وتشريع أمن الرقائق، في تصعيد تشريعي قد يعيد رسم خريطة صادرات الحوسبة المتقدمة والرقائق العالمية خلال 2027.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-news">خبر مهم</span><span class="tag t-num">رقم مهم</span></div>
+    <div class="rlinks"><a class="rlink" href="https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia" target="_blank" rel="noopener">اقرأ المقال كاملاً ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="مقالات وأبحاث">
+  <div class="radar-top">
+    <span class="rtrack tr-art">مقالات وأبحاث</span>
+    <span class="rsrc"><bdi dir="ltr">The Decoder · 22 Dec</bdi></span>
+  </div>
+  <h3>مبتكر Claude Code بوريس تشيرني: وصلنا «التفرّد البرمجي» والذكاء الاصطناعي يكتب نحو 100% من كود أنثروبيك</h3>
+  <div class="radar-orig" dir="ltr">Claude Code creator Boris Cherny says the &quot;software singularity&quot; has arrived</div>
+  <p class="radar-why">يكشف تشيرني أن أنثروبيك ألغت خرائط المنتجات طويلة الأجل لأن مهندس منتج واحد بات ينجز عمل 10 إلى 100 مهندس سابقاً، مؤكداً أن عنق الزجاجة لم يعد كتابة الكود بل «الخيال وجودة الفكرة».</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-idea">تحليل/فكرة</span><span class="tag t-news">خبر مهم</span></div>
+    <div class="rlinks"><a class="rlink" href="https://the-decoder.com/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived/" target="_blank" rel="noopener">اقرأ المقال كاملاً ↗</a></div>
+  </div>
+</article><article class="radar-card" data-track="مقالات وأبحاث">
+  <div class="radar-top">
+    <span class="rtrack tr-art">مقالات وأبحاث</span>
+    <span class="rsrc"><bdi dir="ltr">Hugging Face Daily Papers · 22 Dec</bdi></span>
+  </div>
+  <h3>ورقتان بحثيتان لافتتان: نموذج الوكلاء المفتوح Intellect-4 (284B MoE) واختبار ProgramBench Pro لبناء تطبيقات GUI كاملة</h3>
+  <div class="radar-orig" dir="ltr">Intellect-4 (284B MoE) &amp; ProgramBench Pro: Can Coding Agents Rebuild Real-World GUI Applications?</div>
+  <p class="radar-why">تقدّم ورقة INTELLECT-4 نموذجاً مفتوح الأوزان بـ284 مليار معامل مدرَّباً بالتعلم المعزّز غير المتزامن (1,130 خطوة على 456 معالج B200) للمهام الوكيلية الطويلة، بينما تقيس ورقة ProgramBench Pro قدرة وكلاء البرمجة على إعادة بناء تطبيقات واجهات حقيقية كاملة من الصفر.</p>
+  <div class="radar-foot">
+    <div class="rtags"><span class="tag t-num">رقم مهم</span><span class="tag t-idea">تحليل/فكرة</span></div>
+    <div class="rlinks"><a class="rlink" href="https://huggingface.co/papers/2612.35428" target="_blank" rel="noopener">اقرأ الورقة البحثية ↗</a> <a class="rlink-sec" href="https://huggingface.co/papers/2612.33947" target="_blank" rel="noopener">ورقة ProgramBench Pro ↗</a></div>
+  </div>
+</article></div>
+</section>
+
+<section class="pin-block" id="pinned">
+  <div class="sec-head"><h2>📌 تغريدات ذات أهمية واستنباطات عملية</h2><span class="count">6 استنباطات مثبّتة</span></div>
+  <div class="sub" style="margin-bottom:6px">قراءة تربط أهم تغريدات اليوم لتخرج بفائدة واضحة أو إشارة عملية (ليست توصيات استثمارية، وكل استنباط مربوط بأدلته).</div>
+  <div class="pin-grid"><article class="pin-card">
+  <div class="pin-top"><span class="pin-dom">أمن وسلامة وملاحة</span><h3>التصعيد الصاروخي بالمنطقة يرفع تكلفة الشحن البحري ويغذّي الشائعات الرقمية بالتوازي</h3></div>
+  <p class="pin-ded"><strong>الاستنباط العملي:</strong> استمرار التوترات الإقليمية يعني ضغطاً ممتداً على تكاليف الشحن والطاقة وموجة متكررة من المقاطع القديمة المُعاد تدويرها؛ اعتمد القنوات الرسمية و«يقين» قبل تداول أي خبر ميداني، وتابع أثر الشحن على سلاسل الإمداد.</p>
+  <div class="pin-ev"><div class="pin-ev-t">التغريدات المستنبط منها:</div><ul><li><a href="https://x.com/i/status/2135140303388753965" target="_blank" rel="noopener"><bdi dir="ltr">@CJFCSpox</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">اعتراض صاروخ باليستي باتجاه شرق المملكة ومسيّرتين باتجاه الرياض</span></li><li><a href="https://x.com/i/status/2135363785208520787" target="_blank" rel="noopener"><bdi dir="ltr">@AJELNEWS24</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">إدانة سعودية شديدة لتكرار الاعتداءات الإيرانية على الكويت</span></li><li><a href="https://x.com/i/status/2135435495769243875" target="_blank" rel="noopener"><bdi dir="ltr">@ArgaamIM</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">استقرار تكلفة شحن الناقلات العملاقة بمستويات قياسية مع استهداف السفن في هرمز</span></li><li><a href="https://x.com/i/status/2135401225650602210" target="_blank" rel="noopener"><bdi dir="ltr">@AJELNEWS24</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">نفي «يقين» شائعة حريق ميناء جدة وتأكيد أن المقطع من 2013</span></li></ul></div>
+  <div class="pin-foot"><span><strong>الثقة:</strong> عالية (بيانات رسمية من التحالف والخارجية ومنصة يقين).</span><span><strong>الخطوة التالية:</strong> فعّل تنبيهات المصادر الرسمية فقط وتحقّق من تاريخ أي مقطع متداول قبل إعادة نشره.</span></div>
+</article><article class="pin-card">
+  <div class="pin-top"><span class="pin-dom">أمن سيبراني ومالي</span><h3>تحذير المركزي الأوروبي وهجوم 25 بنكاً ببنغلاديش والتحذير من حسابات «إسقاط الغرامات» تؤكد تصاعد المخاطر المالية</h3></div>
+  <p class="pin-ded"><strong>الاستنباط العملي:</strong> المخاطر السيبرانية المدعومة بالذكاء الاصطناعي لم تعد نظرية: احفظ دائماً وسيلة دفع احتياطية أو سيولة طوارئ محدودة عند السفر، ولا تتعامل إطلاقاً مع أي وسيط يزعم شطب الغرامات أو نقل السجل التجاري خارج «منصة الأعمال» و«نفاذ».</p>
+  <div class="pin-ev"><div class="pin-ev-t">التغريدات المستنبط منها:</div><ul><li><a href="https://x.com/i/status/2135342631240532226" target="_blank" rel="noopener"><bdi dir="ltr">@ForbesME</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">مسؤولة بالمركزي الأوروبي تدعو للاحتفاظ بنقد طوارئ بسبب الهجمات المدعومة بـAI</span></li><li><a href="https://x.com/i/status/2135204146684862500" target="_blank" rel="noopener"><bdi dir="ltr">@SAMI_ALKHAMMASH</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">تعطّل الخدمات الإلكترونية في نحو 25 بنكاً ببنغلاديش إثر هجوم سيبراني</span></li><li><a href="https://x.com/i/status/2135344929324888239" target="_blank" rel="noopener"><bdi dir="ltr">@SaudiNews50</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">تحذير رسمي من مكاتب وهمية تدّعي إسقاط الغرامات عبر نقل السجلات التجارية</span></li></ul></div>
+  <div class="pin-foot"><span><strong>الثقة:</strong> عالية للتحذير الرسمي السعودي وتصريح المركزي الأوروبي، ومتوسطة لأرقام بنغلاديش لكونها من تغطية صحفية غير حكومية.</span><span><strong>الخطوة التالية:</strong> راجع صلاحيات سجلك التجاري في «منصة الأعمال» وتأكد من خطة وصولك لحساباتك البنكية أثناء السفر.</span></div>
+</article><article class="pin-card">
+  <div class="pin-top"><span class="pin-dom">استراتيجية AI وخصوصية</span><h3>قفزة Opus 5.6 في الأداء والتكلفة يقابلها تشديد في القيود واحتفاظ افتراضي بالبيانات وهبوط سهم أنثروبيك</h3></div>
+  <p class="pin-ded"><strong>الاستنباط العملي:</strong> لا تعتمد على مزوّد مغلق واحد مهما كان تفوقه بالاختبارات: قيود المحتوى أو إلغاء «عدم الاحتفاظ بالبيانات» (ZDR) قد تعطل مشاريعك البحثية أو الأمنية فجأة. احتفظ بمسار بديل مفتوح الأوزان أو محلي (مثل Muse Glimmer 1.5 أو DeepSeek) للبيانات الحساسة.</p>
+  <div class="pin-ev"><div class="pin-ev-t">التغريدات المستنبط منها:</div><ul><li><a href="https://x.com/i/status/2135097185549070631" target="_blank" rel="noopener"><bdi dir="ltr">@claudeai</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">إطلاق Claude Opus 5.6 وSonnet 5.6 بصدارة Artificial Analysis وتكلفة مهمة أقل بـ90% من Fable 5.2</span></li><li><a href="https://x.com/i/status/2135374817075351562" target="_blank" rel="noopener"><bdi dir="ltr">@AI_Arabic1</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">حظر أو تحويل لنسخة أقدم في التشفير ونظرية الأعداد والتدريب المسبق</span></li><li><a href="https://x.com/i/status/2135241976543129623" target="_blank" rel="noopener"><bdi dir="ltr">@ForbesME</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">تراجع سهم أنثروبيك بأكثر من 7% في أول يوم له ضمن ناسداك 100</span></li><li><a href="https://x.com/i/status/2135205780882104521" target="_blank" rel="noopener"><bdi dir="ltr">@ArtificialAnlys</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">نموذج Meta المفتوح Muse Glimmer 1.5 (30B) يسجّل 36 نقطة بمؤشر وكلاء البرمجة</span></li></ul></div>
+  <div class="pin-foot"><span><strong>الثقة:</strong> عالية (إعلان أنثروبيك الرسمي وسجل تغييرات ZDR وقياسات Artificial Analysis المستقلة).</span><span><strong>الخطوة التالية:</strong> راجع إعدادات الاحتفاظ بالبيانات في حسابك قبل الترقية لـOpus 5.6، واختبر بديلاً مفتوحاً لمهامك الحساسة.</span></div>
+</article><article class="pin-card">
+  <div class="pin-top"><span class="pin-dom">هندسة الوكلاء والأمن</span><h3>هيكل الوكيل (Harness) يغيّر أداء نفس النموذج حتى 50%، وأسراب الوكلاء السحابية تفرض ضوابط أمنية صارمة</h3></div>
+  <p class="pin-ded"><strong>الاستنباط العملي:</strong> في 2027، الاستثمار الأعلى عائداً للفرق التقنية هو تحسين «هيكل الوكيل» وعزل بيئته وأدواته (مع فحص أي مهارة أو حزمة قبل تشغيلها عبر أدوات مثل RepoBeagle)، وليس ملاحقة تبديل النموذج كل أسبوع.</p>
+  <div class="pin-ev"><div class="pin-ev-t">التغريدات المستنبط منها:</div><ul><li><a href="https://x.com/i/status/2135222634321178729" target="_blank" rel="noopener"><bdi dir="ltr">@ArtificialAnlys</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">تفاوت أداء GPT-6 Luna بين 17 و26 نقطة بحسب الـharness وحده</span></li><li><a href="https://x.com/i/status/2135142326679019936" target="_blank" rel="noopener"><bdi dir="ltr">@build</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">تشغيل وكلاء سحابيين متوازين من الطرفية في Grok Build CLI</span></li><li><a href="https://x.com/i/status/2135149337051111846" target="_blank" rel="noopener"><bdi dir="ltr">@SimonHoiberg</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">إطلاق Meta Muse Network لتواصل الوكلاء وتنسيقهم في الخلفية</span></li><li><a href="https://x.com/i/status/2135314594876834026" target="_blank" rel="noopener"><bdi dir="ltr">@javierbits</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">فحص مستودعات Hugging Face وحزم npx بـRepoBeagle وفحص PR بالـLLM</span></li></ul></div>
+  <div class="pin-foot"><span><strong>الثقة:</strong> عالية لقياسات Artificial Analysis وإعلانات Grok Build وMuse، ومتوسطة لأداة RepoBeagle كونها توصية مطوّر.</span><span><strong>الخطوة التالية:</strong> أضف فحصاً أمنياً آلياً للـPull Requests وافحص الحزم والمهارات الخارجية قبل منحها صلاحيات طرفية.</span></div>
+</article><article class="pin-card">
+  <div class="pin-top"><span class="pin-dom">السوق السعودي والعقار</span><h3>نشاط عقاري ومشاريع بمئات الملايين في الرياض وجدة مقابل صعود عوائد الودائع فوق 7% وانكشاف أتعاب «الريت»</h3></div>
+  <p class="pin-ded"><strong>الاستنباط العملي:</strong> مع توفر عوائد ودائع تتجاوز 6%–7%، تصبح المقارنة العادلة لأي أصل مدرّ للدخل (مثل صناديق الريت أو الأسهم المتراجعة) مبنية على «صافي التوزيع بعد الأتعاب وتآكل رأس المال»، لا على الاسم أو العائد التاريخي فقط (تحليل معرفي وليس توصية استثمارية).</p>
+  <div class="pin-ev"><div class="pin-ev-t">التغريدات المستنبط منها:</div><ul><li><a href="https://x.com/i/status/2135372052303679675" target="_blank" rel="noopener"><bdi dir="ltr">@SaudiProject</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">اتفاقيات العقارية وروشن في مرافي جدة بـ264.1 مليون ريال</span></li><li><a href="https://x.com/i/status/2135244603733209238" target="_blank" rel="noopener"><bdi dir="ltr">@Argaam</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">شراء سكن الأندلس أراضي بحي الندى بالرياض بـ167.5 مليون ريال</span></li><li><a href="https://x.com/i/status/2135435611611762798" target="_blank" rel="noopener"><bdi dir="ltr">@MirqabSA</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">كسر عوائد ودائع معفاة من الزكاة حاجز 7% ووصول «ودائع» إلى 8.10%</span></li><li><a href="https://x.com/i/status/2135278331419320531" target="_blank" rel="noopener"><bdi dir="ltr">@DividendHunterX</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">أتعاب مديري صناديق الريت بلغت 22.1% من التوزيعات في 2025 وتجاوزت 50% في 3 صناديق</span></li></ul></div>
+  <div class="pin-foot"><span><strong>الثقة:</strong> عالية لإفصاحات تداول، ومتوسطة لأرقام الودائع المعلنة لحين التحقق المباشر من شروط كل بنك أو منصة.</span><span><strong>الخطوة التالية:</strong> افحص نسبة «أتعاب الإدارة إلى التوزيعات النقدية» في القوائم المالية قبل تقييم أي صندوق مدرّ للدخل.</span></div>
+</article><article class="pin-card">
+  <div class="pin-top"><span class="pin-dom">صحة وحقوق يومية</span><h3>تحذير صحي حاسم حول لقاح الإنفلونزا وحقوق جديدة لمشتركي النوادي وتشديد الرقابة على الإجازات</h3></div>
+  <p class="pin-ded"><strong>الاستنباط العملي:</strong> أربع خطوات مباشرة تمس حياتك اليومية: احجز لقاح الإنفلونزا عبر «صحتي» خاصة لكبار السن والأطفال، وتجنّب أي قنوات غير نظامية للإجازات المرضية (الرصد الآن مؤتمت بالبيانات)، واستفد من حقك الجديد بتجميد اشتراك النادي الرياضي، وفعّل الرقابة الأبوية لأطفالك.</p>
+  <div class="pin-ev"><div class="pin-ev-t">التغريدات المستنبط منها:</div><ul><li><a href="https://x.com/i/status/2135370829890191505" target="_blank" rel="noopener"><bdi dir="ltr">@SaudiNews50</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">وزارة الصحة: 9 من كل 10 حالات عناية مركزة للإنفلونزا لم يتلقوا اللقاح</span></li><li><a href="https://x.com/i/status/2135103290132033673" target="_blank" rel="noopener"><bdi dir="ltr">@Abdullahkurdi</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">إحالة 40,222 مستفيداً و18 ممارساً للجهات المختصة بسبب إجازات مرضية مخالفة</span></li><li><a href="https://x.com/i/status/2135314404921192691" target="_blank" rel="noopener"><bdi dir="ltr">@AJELNEWS24</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">ضوابط جديدة تمنح مشترك النادي الرياضي حق التجميد لربع المدة على الأقل</span></li><li><a href="https://x.com/i/status/2135337057262424355" target="_blank" rel="noopener"><bdi dir="ltr">@AJELNEWS24</bdi> ↗</a><span class="ev-sep">—</span><span class="ev-desc">موافقة الشورى على تعديل حماية الأطفال من مخاطر منصات التواصل</span></li></ul></div>
+  <div class="pin-foot"><span><strong>الثقة:</strong> عالية (بيانات رسمية من وزارة الصحة ومجلس الشورى والجهات المختصة).</span><span><strong>الخطوة التالية:</strong> احجز موعد اللقاح عبر تطبيق «صحتي» وراجع شروط عقد ناديك الرياضي وفق الضوابط المحدثة.</span></div>
+</article></div>
+</section>
+
+<section class="block" id="trends"><div class="sec-head"><h2>🔥 الترند اليوم في السعودية</h2><span class="count">34 موضوعاً من تبويب Explore</span></div>
+<div class="panel"><ol class="trend-grid"><li><span class="t-idx">1</span><span class="t-lbl" title="#الاتحاد_يحتاج_صفقات_الشتويه">#الاتحاد_يحتاج_صفقات_الشتويه</span></li><li><span class="t-idx">2</span><span class="t-lbl" title="#الهلال_الرياض">#الهلال_الرياض</span></li><li><span class="t-idx">3</span><span class="t-lbl" title="بن دفنا">بن دفنا</span></li><li><span class="t-idx">4</span><span class="t-lbl" title="#اطول_ليله_في_السنه">#اطول_ليله_في_السنه</span></li><li><span class="t-idx">5</span><span class="t-lbl" title="#النصر_الاهلي">#النصر_الاهلي</span></li><li><span class="t-idx">6</span><span class="t-lbl" title="#مسلسل_غريق6">#مسلسل_غريق6</span></li><li><span class="t-idx">7</span><span class="t-lbl" title="الحكم البرتغالي">الحكم البرتغالي</span></li><li><span class="t-idx">8</span><span class="t-lbl" title="كاراسكو">كاراسكو</span></li><li><span class="t-idx">9</span><span class="t-lbl" title="الحكم الهولندي">الحكم الهولندي</span></li><li><span class="t-idx">10</span><span class="t-lbl" title="ذات السنام">ذات السنام</span></li><li><span class="t-idx">11</span><span class="t-lbl" title="الكويت">الكويت</span></li><li><span class="t-idx">12</span><span class="t-lbl" title="جواو بينهيرو">جواو بينهيرو</span></li><li><span class="t-idx">13</span><span class="t-lbl" title="الحنفوش">الحنفوش</span></li><li><span class="t-idx">14</span><span class="t-lbl" title="اليوم الثلاثاء">اليوم الثلاثاء</span></li><li><span class="t-idx">15</span><span class="t-lbl" title="كومان">كومان</span></li><li><span class="t-idx">16</span><span class="t-lbl" title="الطيران الميهول">الطيران الميهول</span></li><li><span class="t-idx">17</span><span class="t-lbl" title="فارس عوض">فارس عوض</span></li><li><span class="t-idx">18</span><span class="t-lbl" title="احمد الغامدي">احمد الغامدي</span></li><li><span class="t-idx">19</span><span class="t-lbl" title="عوض الناشري">عوض الناشري</span></li><li><span class="t-idx">20</span><span class="t-lbl" title="الاقمار الصناعيه">الاقمار الصناعيه</span></li><li><span class="t-idx">21</span><span class="t-lbl" title="نايف حمدان">نايف حمدان</span></li><li><span class="t-idx">22</span><span class="t-lbl" title="تصميم الكاميرات">تصميم الكاميرات</span></li><li><span class="t-idx">23</span><span class="t-lbl" title="ديل ماركت">ديل ماركت</span></li><li><span class="t-idx">24</span><span class="t-lbl" title="الخيبري">الخيبري</span></li><li><span class="t-idx">25</span><span class="t-lbl" title="صالح الشهري">صالح الشهري</span></li><li><span class="t-idx">26</span><span class="t-lbl" title="العويس">العويس</span></li><li><span class="t-idx">27</span><span class="t-lbl" title="22 ديسمبر">22 ديسمبر</span></li><li><span class="t-idx">28</span><span class="t-lbl" title="الصواريخ الباليستيه">الصواريخ الباليستيه</span></li><li><span class="t-idx">29</span><span class="t-lbl" title="محمد بن عبدالله الشايع">محمد بن عبدالله الشايع</span></li><li><span class="t-idx">30</span><span class="t-lbl" title="الكره السعوديه">الكره السعوديه</span></li><li><span class="t-idx">31</span><span class="t-lbl" title="التعويض العادل">التعويض العادل</span></li><li><span class="t-idx">32</span><span class="t-lbl" title="حقوق الملاك">حقوق الملاك</span></li><li><span class="t-idx">33</span><span class="t-lbl" title="جند الوطن">جند الوطن</span></li><li><span class="t-idx">34</span><span class="t-lbl" title="الانفلونزا الموسميه">الانفلونزا الموسميه</span></li></ol></div></section>
+
+<section class="block" id="feed">
+<div class="fbar" id="fbar"><button class="fbtn active" data-filter="ALL">الكل (75)</button><button class="fbtn" data-filter="خبر مهم">خبر مهم (35)</button><button class="fbtn" data-filter="رقم مهم">رقم مهم (40)</button><button class="fbtn" data-filter="إعلان مهم">إعلان مهم (36)</button><button class="fbtn" data-filter="تحليل/فكرة">تحليل/فكرة (14)</button><button class="fbtn" data-filter="تنبيه أمني">تنبيه أمني (18)</button></div>
+<input class="search" id="q" type="search" placeholder="ابحث في الأخبار المُصفّاة: حساب، كلمة، أو وسم...">
+<div class="empty-msg" id="empty-msg">لا توجد تغريدات مطابقة لهذا البحث أو الوسم حالياً.</div>
+<section class="block cat-sec" id="s0" data-total="19">
+  <div class="sec-head"><h2>🚨 أمن وسياسة وأنظمة</h2><span class="count sec-cnt">19 خبر مُصفّى</span></div>
+  <div class="sum"><div class="sum-t">ماذا يحدث ولماذا يهم؟ (ملخص توضيحي للقسم)</div><ul><li>الأمن الإقليمي والملاحة (ماذا يحدث؟): اعتراض الدفاع الجوي السعودي صاروخاً باليستياً باتجاه شرق المملكة ومسيّرتين باتجاه الرياض، بالتزامن مع ضربات للتحالف في تعز وإدانة سعودية شديدة للاعتداءات الإيرانية على الكويت ونشر الناتو معدات مضادة للمسيّرات في رومانيا. لماذا يهم؟ استمرار التوتر العسكري يضغط على الملاحة والشحن ويرافق ذلك شائعات مصورة (مثل نفي «يقين» لحريق ميناء جدة القديم) تتطلب متابعة القنوات الرسمية حصراً.</li><li>التشريعات والخدمات السعودية (ماذا يحدث؟): موافقة مجلس الشورى على تعديل نظام حماية الطفل لتقييد استخدام الأطفال لمنصات التواصل، وإحالة 40 ألف مستفيد للجهات المختصة بسبب 69 ألف إجازة مرضية مخالفة، وتحذير رسمي من حسابات «إسقاط الغرامات» الوهمية، وإقرار حق تجميد اشتراكات المراكز الرياضية لربع المدة. لماذا يهم؟ أنظمة مباشرة تحمي أسرتك وحقوقك التعاقدية وتحذّرك من الاحتيال الرقمي.</li><li>السياسة التقنية وسلامة المستهلك (ماذا يحدث؟): الكونغرس الأمريكي يقر بالإجماع تشديد ضوابط تصدير رقائق الذكاء الاصطناعي وسط تهديد صيني بالرد، واليابان تستعد لضبط وصول الأجانب لحوسبة مراكز بياناتها، واستدعاء 25.3 ألف سيارة «ماكسترو» بالصين لخلل مكابح، ودعوى أمريكية ضد «روبلوكس». لماذا يهم؟ القيود على الرقائق والحوسبة السحابية تتوسع عالمياً بالتوازي مع تشدد الرقابة على المنصات والمركبات.</li></ul></div>
+  <div class="list"><details class="acc" data-tags="تنبيه أمني|خبر مهم">
+  <summary><span class="tm">02:16</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">10/10</span><span class="tag t-sec">تنبيه أمني</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">قوات التحالف الجوية تنفذ ضربات جوية مركزة على مواقع لإمدادات وتحشيدات عناصر الميليشيا الحوثية الإرهابية في تعز.</span></span><span class="lk">♥ 11840</span></summary>
+  <div class="body">
+    <div class="meta"><b>المتحدث الرسمي باسم قوات التحالف</b> <bdi class="h" dir="ltr">@CJFCSpox</bdi> <span class="why">سبب القبول: قوات التحالف الجوية تنفّذ ضربات جوية مركزة على مواقع إمدادات وتحشيدات للميليشيا الحوثية في تعز وتنشر مشاهد الاستهداف</span></div>
+    <p class="full" dir="auto">قوات التحالف الجوية تنفذ ضربات جوية مركزة على مواقع لإمدادات وتحشيدات عناصر الميليشيا الحوثية الإرهابية في تعز.</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@SaudiNews50</bdi> · <bdi dir="ltr">@AJELNEWS24</bdi>)</div>
+    <a class="btn" href="https://x.com/CJFCSpox/status/2135152416169369887" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تنبيه أمني|خبر مهم">
+  <summary><span class="tm">01:28</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">10/10</span><span class="tag t-sec">تنبيه أمني</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">التحالف: الدفاعات الجوية اعترضت ودمرت مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض.</span></span><span class="lk">♥ 6578</span></summary>
+  <div class="body">
+    <div class="meta"><b>المتحدث الرسمي باسم قوات التحالف</b> <bdi class="h" dir="ltr">@CJFCSpox</bdi> <span class="why">سبب القبول: التحالف: الدفاعات الجوية السعودية اعترضت ودمرت صاروخاً باليستياً باتجاه شرق المملكة ومسيّرتين أطلقتهما الميليشيا الحوثية باتجاه منطقة الرياض</span></div>
+    <p class="full" dir="auto">التحالف: الدفاعات الجوية اعترضت ودمرت مسيرتين أطلقتهما الميليشيا الحوثية الإرهابية باتجاه منطقة الرياض.</p>
+    <div class="dup">دُمجت 5 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@AJELNEWS24</bdi> · <bdi dir="ltr">@SaudiNews50</bdi>)</div>
+    <a class="btn" href="https://x.com/CJFCSpox/status/2135140303388753965" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|إعلان مهم">
+  <summary><span class="tm">22:41</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-ann">إعلان مهم</span></span><span class="sumtxt" dir="auto">السعودية تدافع عن وحدة السودان أمام مجلس الأمن.. &quot;يجب وقف التدخلات الخارجية في السودان&quot;: • نتابع بقلق استمرار التصعيد العسكري وتدهور الأوضاع الإن…</span></span><span class="lk">♥ 1498</span></summary>
+  <div class="body">
+    <div class="meta"><b>أخبار السعودية</b> <bdi class="h" dir="ltr">@SaudiNews50</bdi> <span class="why">سبب القبول: السعودية أمام مجلس الأمن: نرفض تشكيل أي كيانات موازية في السودان، وندعو لوقف التدخلات الخارجية والالتزام بإعلان جدة مع الترحيب بتمديد العقوبات الأممية</span></div>
+    <p class="full" dir="auto">السعودية تدافع عن وحدة السودان أمام مجلس الأمن.. &quot;يجب وقف التدخلات الخارجية في السودان&quot;: • نتابع بقلق استمرار التصعيد العسكري وتدهور الأوضاع الإنسانية. • ندعو المجتمع الدولي إلى تكثيف الجهود لإنهاء معاناة الشعب السوداني. • نؤكد دعمنا الثابت لسيادة السودان ووحدته واستقلاله وسلامة أراضيه. • نرفض تشكيل أي كيانات موازية تهدد مؤسسات الدولة الشرعية ووحدة السودان. • نعرب عن بالغ القلق إزاء الحشود العسكرية على الحدود الشرقية للسودان. • ندعو إلى وقف التدخلات الخارجية التي تؤجج الصراع وتطيل أمده. • أمن السودان واستقراره ركيزة أساسية لأمن المنطقة والبحر الأحمر. • نؤكد أهمية البناء على ما تحقق في منبر جدة. • ندعو طرفي النزاع إلى الالتزام بإعلان جدة تمهيدًا لوقف دائم لإطلاق النار. • نرحب بتمديد نظام العقوبات الأممية بشأن السودان، ونؤكد أهمية تنفيذ قرارات مجلس الأمن ذات الصلة. -</p>
+    
+    <a class="btn" href="https://x.com/SaudiNews50/status/2135098453697216633" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تنبيه أمني|إعلان مهم">
+  <summary><span class="tm">15:01</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-sec">تنبيه أمني</span><span class="tag t-ann">إعلان مهم</span></span><span class="sumtxt" dir="auto">تحذير هام ورسمي من حسابات وهمية: • رصد مكاتب وحسابات وهمية تدّعي إسقاط الغرامات والمخالفات والمديونيات المالية. • تزعم هذه المكاتب إسقاط الالتزام…</span></span><span class="lk">♥ 300</span></summary>
+  <div class="body">
+    <div class="meta"><b>أخبار السعودية</b> <bdi class="h" dir="ltr">@SaudiNews50</bdi> <span class="why">سبب القبول: تحذير رسمي من مكاتب وحسابات وهمية (أغلبها خارج المملكة) تدّعي إسقاط الغرامات والمديونيات عبر نقل السجلات التجارية، مع التأكيد أن النقل محصور بـ«منصة الأعمال» وتوثيق «نفاذ»</span></div>
+    <p class="full" dir="auto">تحذير هام ورسمي من حسابات وهمية: • رصد مكاتب وحسابات وهمية تدّعي إسقاط الغرامات والمخالفات والمديونيات المالية. • تزعم هذه المكاتب إسقاط الالتزامات المالية عبر نقل ملكية السجلات التجارية أو شطبها مقابل مبالغ مالية. • استخدام تقنيات الذكاء الاصطناعي المتقدمة لكشف هذه الحسابات وتحليل نشاطها. • ثبوت ممارسة هذه الحسابات للنصب والاحتيال، وغالبيتها تنشط خارج المملكة. • تدّعي تقديم خدمات حكومية وإنجاز معاملات بشكل استثنائي. • نقل ملكية السجلات التجارية يتم عبر القنوات الرسمية فقط من خلال «منصة الأعمال». • توثيق إجراءات نقل الملكية إلكترونيًا عبر تطبيق «نفاذ» لجميع الأطراف. -</p>
+    
+    <a class="btn" href="https://x.com/SaudiNews50/status/2135344929324888239" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|رقم مهم">
+  <summary><span class="tm">16:59</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">الحوثيون يتكبدون خسائر فادحة في 7 محافظات يمنية: • تنفيذ 1061 عملية استهداف ضد الحوثيين. • تحييد 473 من قيادات وعناصر المليشيا. • تدمير وإعطاب 89…</span></span><span class="lk">♥ 228</span></summary>
+  <div class="body">
+    <div class="meta"><b>أخبار السعودية</b> <bdi class="h" dir="ltr">@SaudiNews50</bdi> <span class="why">سبب القبول: القوات المسلحة اليمنية تعلن تنفيذ 1,061 عملية استهداف ضد الحوثيين في 7 محافظات وتحييد 473 عنصراً وقيادياً وتدمير 89 معدة قتالية مع توثيق استهداف سيارة إسعاف بمسيرة (بيانات طرف واحد)</span></div>
+    <p class="full" dir="auto">الحوثيون يتكبدون خسائر فادحة في 7 محافظات يمنية: • تنفيذ 1061 عملية استهداف ضد الحوثيين. • تحييد 473 من قيادات وعناصر المليشيا. • تدمير وإعطاب 89 معدة ووسيلة قتالية. • تنفيذ 96 غارة جوية بمختلف الجبهات. • تنفيذ 908 استهدافات بالمدفعية. • تنفيذ 33 استهدافًا بالطيران المسيّر. • تنفيذ 24 استهدافًا بالراجمات. • تحييد 379 من عناصر الحوثيين وقياداتهم في تعز. • تنفيذ 85 غارة جوية في تعز. • إفشال هجمات حوثية متتالية في جبهات صبر. • شن هجوم مضاد ودحر عناصر المليشيا. • إحباط محاولات تسلل حوثية وإسقاط طائرة مسيّرة. • تدمير غرفة قيادة وسيطرة حوثية في الضالع. • مواصلة العمليات العسكرية ضد الحوثيين في 7 محافظات يمنية. • استهداف الحوثيين سيارة إسعاف بطائرة مسيّرة. • قصف حوثي لمنازل المواطنين والأحياء السكنية. • التأكيد على مواصلة المعركة حتى استعادة الدولة وعاصمتها صنعاء. -</p>
+    <div class="dup">دُمجت 9 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/SaudiNews50/status/2135374625437552708" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تنبيه أمني|خبر مهم">
+  <summary><span class="tm">16:16</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-sec">تنبيه أمني</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">عاجل 🔴 أعربت وزارة الخارجية عن إدانة المملكة واستنكارها بأشد العبارات تكرار الاعتداءات الإيرانية الآثمة على دولة الكويت الشقيقة باستخدام صواريخ و…</span></span><span class="lk">♥ 23</span></summary>
+  <div class="body">
+    <div class="meta"><b>خبر عاجل</b> <bdi class="h" dir="ltr">@AJELNEWS24</bdi> <span class="why">سبب القبول: الخارجية السعودية تدين بأشد العبارات تكرار الاعتداءات الإيرانية على دولة الكويت بصواريخ وطائرات مسيّرة وتؤكد تضامنها الكامل مع سيادة الكويت وأمنها</span></div>
+    <p class="full" dir="auto">عاجل 🔴 أعربت وزارة الخارجية عن إدانة المملكة واستنكارها بأشد العبارات تكرار الاعتداءات الإيرانية الآثمة على دولة الكويت الشقيقة باستخدام صواريخ وطائرات مسيّرة. وقالت الوزارة في بيان &quot;المملكة تجدد رفضها التام لهذه الاعتداءات التي تعد انتهاكًا لسيادة دولة الكويت، وتهديدًا لأمنها واستقرارها، وخرقًا لقواعد القانون الدولي وميثاق الأمم المتحدة، وتؤكد تضامنها مع دولة الكويت الشقيقة فيما تتخذه من إجراءات للحفاظ على سيادتها وأمنها&quot;.</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@MohamadAhwaze</bdi>)</div>
+    <a class="btn" href="https://x.com/AJELNEWS24/status/2135363785208520787" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|تنبيه أمني">
+  <summary><span class="tm">14:30</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-sec">تنبيه أمني</span></span><span class="sumtxt" dir="auto">تحرك تشريعي لحماية الأطفال من مخاطر العالم الرقمي.. وافق مجلس الشورى على مقترح لتعديل نظام حماية الطفل، يتضمن حظر السماح للأطفال باستخدام منصات ا…</span></span><span class="lk">♥ 11</span></summary>
+  <div class="body">
+    <div class="meta"><b>خبر عاجل</b> <bdi class="h" dir="ltr">@AJELNEWS24</bdi> <span class="why">سبب القبول: مجلس الشورى السعودي يوافق على مقترح تعديل نظام حماية الطفل لحظر استخدام الأطفال منصات التواصل التي تربطهم ببيئات غير معروفة وحظر المحتوى المحرّض على الانحراف السلوكي والفكري</span></div>
+    <p class="full" dir="auto">تحرك تشريعي لحماية الأطفال من مخاطر العالم الرقمي.. وافق مجلس الشورى على مقترح لتعديل نظام حماية الطفل، يتضمن حظر السماح للأطفال باستخدام منصات التواصل الاجتماعي التي تربطهم ببيئات اجتماعية غير معروفة، بهدف تعزيز حمايتهم من المخاطر الرقمية.</p>
+    <div class="dup">دُمجت 1 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/AJELNEWS24/status/2135337057262424355" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|إعلان مهم">
+  <summary><span class="tm">23:01</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-ann">إعلان مهم</span></span><span class="sumtxt" dir="auto">🚨 وزارة الصحة تحيل أكثر من 40 ألف مستفيد إلى الجهات المختصة بسبب إجازات مرضية غير نظامية. أبرز الأرقام خلال الفترة من يناير إلى أكتوبر 2026: - 16…</span></span><span class="lk">♥ 3</span></summary>
+  <div class="body">
+    <div class="meta"><b>Abdullah Kurdi | عبدالله كردي</b> <bdi class="h" dir="ltr">@Abdullahkurdi</bdi> <span class="why">سبب القبول: وزارة الصحة السعودية ترصد 69,462 إجازة مرضية مخالفة (0.4% من 16.86 مليون إجازة خلال 10 أشهر) وتحيل 40,222 مستفيداً و18 ممارساً و6 منشآت صحية للجهات المختصة عبر تحليل البيانات</span></div>
+    <p class="full" dir="auto">🚨 وزارة الصحة تحيل أكثر من 40 ألف مستفيد إلى الجهات المختصة بسبب إجازات مرضية غير نظامية. أبرز الأرقام خلال الفترة من يناير إلى أكتوبر 2026: - 16.86 مليون إجازة مرضية صادرة. - 116,131 إجازة خضعت للتحقق. - 69,462 إجازة ثبتت مخالفتها. - 40,222 مستفيداً تمت إحالتهم. - 6 منشآت صحية و18 ممارساً صحياً شملتهم الإجراءات. الوزارة تستخدم تحليل البيانات والرقابة لرصد التلاعب بالإجازات المرضية.</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@AJELNEWS24</bdi> · <bdi dir="ltr">@SaudiNews50</bdi>)</div>
+    <a class="btn" href="https://x.com/Abdullahkurdi/status/2135103290132033673" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|خبر مهم">
+  <summary><span class="tm">01:09</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">أقر مجلس النواب الأمريكي بالإجماع مشروع قانون واسع النطاق لتحديث ضوابط تصدير الرقائق، في تحرك حزبي مشترك يهدف إلى الحد من وصول دول أجنبية، وخاصة …</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>أرقام العالمية</b> <bdi class="h" dir="ltr">@ArgaamIM</bdi> <span class="why">سبب القبول: مجلس النواب الأمريكي يقر بالإجماع مشروع قانون لتشديد ضوابط تصدير رقائق الذكاء الاصطناعي المتقدمة إلى الصين، وبكين تصف القيود بالتعسفية وتهدد بإجراءات مضادة</span></div>
+    <p class="full" dir="auto">أقر مجلس النواب الأمريكي بالإجماع مشروع قانون واسع النطاق لتحديث ضوابط تصدير الرقائق، في تحرك حزبي مشترك يهدف إلى الحد من وصول دول أجنبية، وخاصة الصين، إلى أحدث تقنيات الذكاء الاصطناعي. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962720" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962720</bdi></a></p>
+    <div class="dup">دُمجت 3 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/ArgaamIM/status/2135135609198899221" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|خبر مهم">
+  <summary><span class="tm">14:52</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">المال مقابل الخروج من السجن.. الإمارات تعتمد نظامًا يتيح الإفراج عن المحكوم عليهم بالسجن لمدة لا تتجاوز 3 سنوات مقابل دفع مبلغ مالي، وفق شروط محد…</span></span><span class="lk">♥ 1490</span></summary>
+  <div class="body">
+    <div class="meta"><b>أخبار السعودية</b> <bdi class="h" dir="ltr">@SaudiNews50</bdi> <span class="why">سبب القبول: الإمارات تعتمد نظاماً يتيح الإفراج عن المحكوم عليهم بالسجن لمدة لا تتجاوز 3 سنوات مقابل دفع مبلغ مالي وفق شروط محددة واستثناءات لبعض الجرائم</span></div>
+    <p class="full" dir="auto">المال مقابل الخروج من السجن.. الإمارات تعتمد نظامًا يتيح الإفراج عن المحكوم عليهم بالسجن لمدة لا تتجاوز 3 سنوات مقابل دفع مبلغ مالي، وفق شروط محددة، مع استثناء عدد من الجرائم.</p>
+    
+    <a class="btn" href="https://x.com/SaudiNews50/status/2135342646755213330" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|رقم مهم">
+  <summary><span class="tm">14:29</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">أطفال غزة يدفعون حياتهم ثمنًا لقسوة الشتاء.. الصحة بغزة تعلن وفاة 3 أطفال بسبب البرد الشديد خلال 3 أيام.</span></span><span class="lk">♥ 1377</span></summary>
+  <div class="body">
+    <div class="meta"><b>أخبار السعودية</b> <bdi class="h" dir="ltr">@SaudiNews50</bdi> <span class="why">سبب القبول: وزارة الصحة في غزة تعلن وفاة 3 أطفال خلال 3 أيام بسبب البرد الشديد وموجة الشتاء القاسية</span></div>
+    <p class="full" dir="auto">أطفال غزة يدفعون حياتهم ثمنًا لقسوة الشتاء.. الصحة بغزة تعلن وفاة 3 أطفال بسبب البرد الشديد خلال 3 أيام.</p>
+    
+    <a class="btn" href="https://x.com/SaudiNews50/status/2135336900160520239" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تنبيه أمني|رقم مهم">
+  <summary><span class="tm">09:00</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-sec">تنبيه أمني</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">🔴 استدعاء أكثر من 25 ألف مركبة من علامة &quot;ماكسترو&quot; (Maextro) في الصين بسبب خلل في المكابح أعلنت شركة صناعة السيارات الصينية &quot;جاك موتورز&quot; (JAC Moto…</span></span><span class="lk">♥ 56</span></summary>
+  <div class="body">
+    <div class="meta"><b>الصين بالعربية</b> <bdi class="h" dir="ltr">@mog_china</bdi> <span class="why">سبب القبول: استدعاء 25,300 مركبة من علامة «ماكسترو» (مشروع مشترك بين جاك موتورز وهواوي) في الصين بسبب عيب تصميمي في دعامات دواسة المكابح قد تنكسر تحت الكبح الاضطراري</span></div>
+    <p class="full" dir="auto">🔴 استدعاء أكثر من 25 ألف مركبة من علامة &quot;ماكسترو&quot; (Maextro) في الصين بسبب خلل في المكابح أعلنت شركة صناعة السيارات الصينية &quot;جاك موتورز&quot; (JAC Motors) عن استدعاء 25,300 مركبة تابعة لعلامتها التجارية الفاخرة &quot;ماكسترو&quot; (Maextro) -وهي مشروع مشترك مع شركة &quot;هواوي&quot;- وذلك بسبب عيب تصميمي في دعامات دواسة المكابح، التي قد تتعرض للكسر تحت الضغط الشديد. ويشمل الاستدعاء ثلاثة طرازات هي: S800 وV800 وV680. وستقوم الشركة باستبدال المكونات المتضررة في نظام المكابح بأخرى مُحسّنة، وذلك دون أي تكلفة على المالكين. وقد تم الكشف عن هذه المشكلة عقب اختبارات أجرتها منصة تقييم السيارات الصينية &quot;دونغتشيدي&quot; (Dongchedi)؛ حيث تعرضت دعامات دواسة المكابح للكسر في ثلاث مركبات أثناء اختبارات الكبح الاضطراري من سرعة 100 كم/ساعة. وأظهر تحقيق أجرته الجهات التنظيمية الصينية أن السبب الجذري يعود إلى عيب في التصميم، وليس إلى مشكلات في عمليات الإنتاج أو التجميع.</p>
+    
+    <a class="btn" href="https://x.com/mog_china/status/2135254208492310711" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">13:00</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">حقوق جديدة لمشتركي المراكز الرياضية في المملكة.. تتضمن ضوابط اشتراكات المراكز الرياضية منح المشترك الحق في تجميد اشتراكه لمدة لا تقل عن ربع مدته،…</span></span><span class="lk">♥ 32</span></summary>
+  <div class="body">
+    <div class="meta"><b>خبر عاجل</b> <bdi class="h" dir="ltr">@AJELNEWS24</bdi> <span class="why">سبب القبول: ضوابط جديدة لحقوق مشتركي المراكز الرياضية بالسعودية: حق تجميد الاشتراك لربع مدته على الأقل (مرة لشهر، مرتان لـ3 أشهر، 3 لـ6 أشهر، 4 لسنة فأكثر)</span></div>
+    <p class="full" dir="auto">حقوق جديدة لمشتركي المراكز الرياضية في المملكة.. تتضمن ضوابط اشتراكات المراكز الرياضية منح المشترك الحق في تجميد اشتراكه لمدة لا تقل عن ربع مدته، وبعدد مرات لا يقل عن الآتي: ▪️ اشتراك شهر: مرة واحدة. ▪️ اشتراك 3 أشهر: مرتان. ▪️ اشتراك 6 أشهر: 3 مرات. ▪️ اشتراك سنة فأكثر: 4 مرات. وتهدف هذه الضوابط إلى تعزيز حقوق المشتركين وتنظيم العلاقة التعاقدية مع المراكز الرياضية.</p>
+    
+    <a class="btn" href="https://x.com/AJELNEWS24/status/2135314404921192691" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تنبيه أمني">
+  <summary><span class="tm">18:45</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-sec">تنبيه أمني</span></span><span class="sumtxt" dir="auto">يقين : لا صحة لما يتداول عن حريق حالي في ميناء جدة، والمقطع المتداول يعود إلى حريق في موقع آخر عام 2013. Claims of an ongoing fire at Jeddah Port…</span></span><span class="lk">♥ 23</span></summary>
+  <div class="body">
+    <div class="meta"><b>خبر عاجل</b> <bdi class="h" dir="ltr">@AJELNEWS24</bdi> <span class="why">سبب القبول: منصة «يقين» تنفي صحة الشائعات المتداولة حول حريق حالي في ميناء جدة، مؤكدة أن المقطع قديم ويعود لحريق مستودع سكر عام 2013</span></div>
+    <p class="full" dir="auto">يقين : لا صحة لما يتداول عن حريق حالي في ميناء جدة، والمقطع المتداول يعود إلى حريق في موقع آخر عام 2013. Claims of an ongoing fire at Jeddah Port are false.</p>
+    <div class="dup">دُمجت 1 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@SaudiNews50</bdi>)</div>
+    <a class="btn" href="https://x.com/AJELNEWS24/status/2135401225650602210" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|تنبيه أمني">
+  <summary><span class="tm">17:00</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-sec">تنبيه أمني</span></span><span class="sumtxt" dir="auto">خرجت لاستعادة جثمان ابنها ففقدت حياتها.. مأساة عائلة يمنية في تعز .. أدانت السفارة الأمريكية لدى اليمن مقتل المواطنة اليمنية خوزران الجرادي، البا…</span></span><span class="lk">♥ 22</span></summary>
+  <div class="body">
+    <div class="meta"><b>خبر عاجل</b> <bdi class="h" dir="ltr">@AJELNEWS24</bdi> <span class="why">سبب القبول: السفارة الأمريكية لدى اليمن تدين مقتل المسنّة خوزران الجرادي (65 عاماً) وابنها و3 أطفال على يد الحوثيين في تعز أثناء محاولتها استعادة جثمان ابنها</span></div>
+    <p class="full" dir="auto">خرجت لاستعادة جثمان ابنها ففقدت حياتها.. مأساة عائلة يمنية في تعز .. أدانت السفارة الأمريكية لدى اليمن مقتل المواطنة اليمنية خوزران الجرادي، البالغة من العمر 65 عامًا، في قرية دُبّة بمحافظة تعز، أثناء محاولتها استعادة جثمان ابنها. وقالت السفارة إن مسلحي جماعة الحوثي قتلوا المسنة اليمنية، كما قتلوا ابنها الآخر وثلاثة أطفال من أفراد عائلتها، مؤكدة ضرورة محاسبة المسؤولين عن هذه الانتهاكات. -</p>
+    
+    <a class="btn" href="https://x.com/AJELNEWS24/status/2135374812440936523" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تنبيه أمني|خبر مهم">
+  <summary><span class="tm">22:52</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-sec">تنبيه أمني</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">نشر حلف شمال الأطلسي، الناتو، معدات للتشويش على الطائرات المسيرة واعتراضها في رومانيا خلال الأسابيع الأخيرة، على خلفية سلسلة هجمات استهدفت سفناً …</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>أرقام العالمية</b> <bdi class="h" dir="ltr">@ArgaamIM</bdi> <span class="why">سبب القبول: حلف «الناتو» ينشر معدات للتشويش واعتراض الطائرات المسيّرة في رومانيا بعد سلسلة هجمات استهدفت سفناً تجارية في البحر الأسود (رويترز)</span></div>
+    <p class="full" dir="auto">نشر حلف شمال الأطلسي، الناتو، معدات للتشويش على الطائرات المسيرة واعتراضها في رومانيا خلال الأسابيع الأخيرة، على خلفية سلسلة هجمات استهدفت سفناً تجارية في البحر الأسود أو بالقرب من المياه الإقليمية الرومانية، وفقاً لوكالة &quot;رويترز&quot;. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962701" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962701</bdi></a></p>
+    
+    <a class="btn" href="https://x.com/ArgaamIM/status/2135101093017194963" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|تنبيه أمني">
+  <summary><span class="tm">00:57</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-sec">تنبيه أمني</span></span><span class="sumtxt" dir="auto">رفعت لجنة التجارة الفيدرالية الأمريكية دعوى قضائية ضد شركة &quot;روبلوكس&quot;، متهمة إياها بتضليل أولياء الأمور بشأن سلامة الأطفال عبر منصتها للألعاب. لمز…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>أرقام العالمية</b> <bdi class="h" dir="ltr">@ArgaamIM</bdi> <span class="why">سبب القبول: لجنة التجارة الفيدرالية الأمريكية (FTC) ترفع دعوى قضائية ضد «روبلوكس» متهمة إياها بتضليل أولياء الأمور بشأن سلامة الأطفال عبر منصتها</span></div>
+    <p class="full" dir="auto">رفعت لجنة التجارة الفيدرالية الأمريكية دعوى قضائية ضد شركة &quot;روبلوكس&quot;، متهمة إياها بتضليل أولياء الأمور بشأن سلامة الأطفال عبر منصتها للألعاب. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962718" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962718</bdi></a></p>
+    
+    <a class="btn" href="https://x.com/ArgaamIM/status/2135132630626509120" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|تنبيه أمني">
+  <summary><span class="tm">14:43</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-sec">تنبيه أمني</span></span><span class="sumtxt" dir="auto">تعتزم اليابان فرض ضوابط جديدة على إتاحة قدرات الحوسبة المتقدمة في مراكز البيانات المحلية للمستخدمين بالخارج، بهدف منع استخدامها في تطبيقات عسكرية…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>أرقام العالمية</b> <bdi class="h" dir="ltr">@ArgaamIM</bdi> <span class="why">سبب القبول: اليابان تعتزم فرض ضوابط جديدة على إتاحة قدرات الحوسبة المتقدمة بمراكز البيانات المحلية للمستخدمين بالخارج لمنع استخدامها عسكرياً وسد الثغرات التنظيمية</span></div>
+    <p class="full" dir="auto">تعتزم اليابان فرض ضوابط جديدة على إتاحة قدرات الحوسبة المتقدمة في مراكز البيانات المحلية للمستخدمين بالخارج، بهدف منع استخدامها في تطبيقات عسكرية، وسد ثغرة تنظيمية تتيح للشركات الأجنبية الاستفادة من قدراتها الحوسبية. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962869" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962869</bdi></a></p>
+    
+    <a class="btn" href="https://x.com/ArgaamIM/status/2135340444091297831" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|رقم مهم">
+  <summary><span class="tm">12:47</span><span class="summain"><span class="sumbadges"><span class="badge sc-ok">7/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">أعلنت السلطات الصينية إعدام المسؤول السابق يانغ يولين، بعد إدانته بالاستيلاء غير القانوني على أموال وممتلكات تجاوزت قيمتها 330 مليون دولار. وكانت…</span></span><span class="lk">♥ 105</span></summary>
+  <div class="body">
+    <div class="meta"><b>عائشة السيد - Aisha AlSayed</b> <bdi class="h" dir="ltr">@aishaalsayed9</bdi> <span class="why">سبب القبول: السلطات الصينية تنفّذ حكم الإعدام بحق المسؤول السابق يانغ يولين بعد إدانته بالاستيلاء غير القانوني على أكثر من 330 مليون دولار في قضايا فساد امتدت 3 عقود</span></div>
+    <p class="full" dir="auto">أعلنت السلطات الصينية إعدام المسؤول السابق يانغ يولين، بعد إدانته بالاستيلاء غير القانوني على أموال وممتلكات تجاوزت قيمتها 330 مليون دولار. وكانت محكمة صينية قد أصدرت بحقه حكمًا بالإعدام في يوليو الماضي، بعدما كشفت التحقيقات تورطه في جرائم فساد امتدت على مدار ثلاثة عقود، بين عامي 1993 و2023. ولم تقتصر الإدانة على تلقي الرشاوى، بل شملت أيضًا اختلاس الأموال العامة، وإساءة استخدام السلطة، وغسل الأموال، وتقديم الرشاوى. ورغم استئنافه الحكم، رُفض طعنه في سبتمبر، قبل أن تصادق المحكمة الشعبية العليا على تنفيذ العقوبة.</p>
+    
+    <a class="btn" href="https://x.com/aishaalsayed9/status/2135311199109517438" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details></div>
+</section><section class="block cat-sec" id="s1" data-total="26">
+  <div class="sec-head"><h2>📈 اقتصاد وأسواق</h2><span class="count sec-cnt">26 خبر مُصفّى</span></div>
+  <div class="sum"><div class="sum-t">ماذا يحدث ولماذا يهم؟ (ملخص توضيحي للقسم)</div><ul><li>السوق السعودي والعقار (ماذا يحدث؟): «تاسي» أغلق شبه مستقر عند 9,890 نقطة مع هبوط «رعاية» 10% وتسجيل «عطاء» قاعاً تاريخياً (-59% منذ بداية العام)، في مقابل صفقات عقارية وصناعية ضخمة لـ«العقارية» مع «روشن» (264 مليوناً) و«الأندلس» (167.5 مليوناً) و«هوية» (205 ملايين) و«الأنابيب» مع أرامكو (133 مليوناً) وتوسع «برق» لسوريا. لماذا يهم؟ نشاط الصفقات والتطوير قوي، لكن الشركات المثقلة بتكاليف التشغيل أو تراجع الطلب تواجه تصحيحاً حاداً.</li><li>الودائع والريت والمستثمرون (ماذا يحدث؟): كسرت بعض عوائد الودائع المعفاة من الزكاة حاجز 7% ووصلت 8.10% ببعض المنصات، بينما كشف رصد 2025 أن أتعاب مديري «الريت» التهمت 22.1% من التوزيعات (وفوق 50% في 3 صناديق)، وتراجعت القيمة السوقية لملكية الأجانب غير المؤسسين بنحو 9.9 مليار ريال بأسبوع. لماذا يهم؟ ارتفاع العائد الخالي نسبياً من المخاطر يرفع سقف المحاسبة لأتعاب الصناديق وكفاءة توزيعات الأسهم.</li><li>الأسواق العالمية والطاقة والسيبراني (ماذا يحدث؟): سهم «أنثروبيك» تراجع بأكثر من 7% في يومه الأول بناسداك 100، وسوني تبيع مقرها الرئيسي بطوكيو بربح تقديري 1.6 مليار دولار، وأسعار شحن النفط عند قمم تاريخية، ومسؤولة بالمركزي الأوروبي تدعو للاحتفاظ بنقد طوارئ بسبب الهجمات السيبرانية المدعومة بـAI. لماذا يهم؟ ضغوط الفائدة العالمية والمخاطر السيبرانية واللوجستية تعيد تسعير الأصول التقنية والصناعية.</li></ul></div>
+  <div class="list"><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">16:49</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">الشركة العقارية السعودية توقّع اتفاقيات مع مجموعة روشن لشراء 4 قطع أراضٍ ضمن وجهة #مرافي شمال جدة، بقيمة 264.1 مليون ريال، على مساحة إجمالية تبلغ…</span></span><span class="lk">♥ 135</span></summary>
+  <div class="body">
+    <div class="meta"><b>مشاريع السعودية</b> <bdi class="h" dir="ltr">@SaudiProject</bdi> <span class="why">سبب القبول: «العقارية السعودية» توقّع اتفاقيات مع «روشن» لشراء 4 قطع أراضٍ في وجهة «مرافي» شمال جدة بقيمة 264.1 مليون ريال (35.3 ألف م²) لتطوير نحو 1,150 وحدة سكنية ومساحات تجارية خلال 48 شهراً</span></div>
+    <p class="full" dir="auto">الشركة العقارية السعودية توقّع اتفاقيات مع مجموعة روشن لشراء 4 قطع أراضٍ ضمن وجهة #مرافي شمال جدة، بقيمة 264.1 مليون ريال، على مساحة إجمالية تبلغ 35.3 ألف متر مربع، لتطوير نحو 1150 وحدة سكنية ومساحات تجارية بمسطحات بناء تبلغ 176.5 ألف متر مربع، ومدة تطوير متوقعة تصل إلى 48 شهرًا</p>
+    <div class="dup">دُمجت 1 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@Dawoodsa117</bdi>)</div>
+    <a class="btn" href="https://x.com/SaudiProject/status/2135372052303679675" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|رقم مهم">
+  <summary><span class="tm">14:58</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">🚨 مفاجأة مدوية تهز اليابان❕ سوني تقرر بيع مقرها الرئيسي الأيقوني Sony City في قلب طوكيو في صفقة تاريخية🏢 وش هالخطوة المُفاجئة؟ ♦️ المبنى الزجاجي …</span></span><span class="lk">♥ 45</span></summary>
+  <div class="body">
+    <div class="meta"><b>إلكتروني</b> <bdi class="h" dir="ltr">@Electronynet</bdi> <span class="why">سبب القبول: «سوني» تقرر بيع مقرها الرئيسي الأيقوني Sony City في طوكيو (+167 ألف م²) بصافي ربح تقديري 270 مليار ين (+1.6 مليار دولار) لتعزيز المركز المالي وسط ارتفاع الفائدة مع استمرار عملها داخله</span></div>
+    <p class="full" dir="auto">🚨 مفاجأة مدوية تهز اليابان❕ سوني تقرر بيع مقرها الرئيسي الأيقوني Sony City في قلب طوكيو في صفقة تاريخية🏢 وش هالخطوة المُفاجئة؟ ♦️ المبنى الزجاجي الشهير اللي افتتحته سوني عام 2006 وصار مقرها العالمي منذ 2007، واللي أُديرت من داخله أعظم حقب بلايستيشن وكاميرات Alpha وشاشات Bravia، سيحصل على مالك جديد بعد قرار منح حقوق التفاوض لمشتري خارجي! تفاصيل: 1️⃣ مجموعة Sony Group ستستمر في العمل داخل المبنى بشكل طبيعي حتى بعد البيع في الفترة الجاية. 2️⃣ يقع المبنى في حي ميناتو بجانب محطة شيناغاوا بمساحة بناء تتجاوز 167 ألف متر مربع، ولم يُعلن عن سعر البيع النهائي، لكن صافي الربح التقديري يصل إلى 270 مليار ين! (أكثر من 1.6 مليار دولار) 3️⃣ ليش البيع في هذا التوقيت؟ قرار مالي استراتيجي لتعزيز المركز المالي وسط ارتفاع أسعار الفائدة، وإعادة هيكلة محفظة السندات والاستثمارات، على أن تكتمل الصفقة بين فبراير ومارس 2027. تحسّون بيع مقر تاريخي بحجم Sony City يوجع القلب لعشاق سوني القدامى، ولا تشوفونها خطوة استثمارية ذكية في عالم الأعمال ما فيها مجال للعاطفة؟</p>
+    
+    <a class="btn" href="https://x.com/Electronynet/status/2135344337630195715" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">08:36</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">وقعت شركة أنابيب عقداً مع شركة أرامكو السعودية لتصنيع وتغليف وتوريد أنابيب الصلب، بقيمة بلغت 133 مليون ريال. وتوقعت الشركة أن ينعكس الأثر المالي …</span></span><span class="lk">♥ 7</span></summary>
+  <div class="body">
+    <div class="meta"><b>بوابة أرقام المالية</b> <bdi class="h" dir="ltr">@Argaam</bdi> <span class="why">سبب القبول: «العربية للأنابيب» توقّع عقداً مع «أرامكو السعودية» لتصنيع وتغليف وتوريد أنابيب الصلب بقيمة 133 مليون ريال ينعكس مالياً طوال عام 2027</span></div>
+    <p class="full" dir="auto">وقعت شركة أنابيب عقداً مع شركة أرامكو السعودية لتصنيع وتغليف وتوريد أنابيب الصلب، بقيمة بلغت 133 مليون ريال. وتوقعت الشركة أن ينعكس الأثر المالي للعقد على النتائج المالية خلال الربع الأول من عام 2027 وحتى الربع الرابع من عام 2027. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962744" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962744</bdi></a></p>
+    <div class="dup">دُمجت 1 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@TadawulFeed</bdi>)</div>
+    <a class="btn" href="https://x.com/Argaam/status/2135248006752391605" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">08:22</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">اشترت شركة سكن الأندلس، التابعة والمملوكة بالكامل للأندلس العقارية، 41 قطعة أرض مقامًا عليها مجمع سكني بحي الندى في الرياض، بمساحة إجمالية تبلغ 3…</span></span><span class="lk">♥ 4</span></summary>
+  <div class="body">
+    <div class="meta"><b>بوابة أرقام المالية</b> <bdi class="h" dir="ltr">@Argaam</bdi> <span class="why">سبب القبول: «سكن الأندلس» (التابعة للأندلس العقارية) تشتري 41 قطعة أرض بمجمع سكني بحي الندى في الرياض مقابل 167.5 مليون ريال لإعادة التطوير السكني</span></div>
+    <p class="full" dir="auto">اشترت شركة سكن الأندلس، التابعة والمملوكة بالكامل للأندلس العقارية، 41 قطعة أرض مقامًا عليها مجمع سكني بحي الندى في الرياض، بمساحة إجمالية تبلغ 31.04 ألف متر مربع، مقابل 167.5 مليون ريال. وتهدف الصفقة إلى هدم المجمع القائم وإعادة تطوير الأراضي لإنشاء مشروع سكني جديد، ضمن استراتيجية الشركة للتوسع في القطاع السكني، مع توقع ظهور الأثر المالي خلال الربع الرابع من 2026. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962743" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962743</bdi></a></p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@TadawulFeed</bdi>)</div>
+    <a class="btn" href="https://x.com/Argaam/status/2135244603733209238" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|رقم مهم">
+  <summary><span class="tm">08:12</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">سهم أنثروبيك يتراجع بأكثر من 7% في أول يوم له ضمن مؤشر ناسداك 100، لينهي سلسلة مكاسب استمرت 6 جلسات متتالية، وسط عمليات جني أرباح وتقارير عن انهي…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>فوربس الشرق الأوسط</b> <bdi class="h" dir="ltr">@ForbesME</bdi> <span class="why">سبب القبول: سهم «أنثروبيك» يتراجع بأكثر من 7% في أول يوم له ضمن ناسداك 100 وسط جني أرباح وتقارير عن انهيار جزئي بموقع مركز بيانات بفرجينيا الغربية، بالتزامن مع تراجع أسهم الرقائق الأمريكية والعقود الآجلة لناسداك (-1%)</span></div>
+    <p class="full" dir="auto">سهم أنثروبيك يتراجع بأكثر من 7% في أول يوم له ضمن مؤشر ناسداك 100، لينهي سلسلة مكاسب استمرت 6 جلسات متتالية، وسط عمليات جني أرباح وتقارير عن انهيار جزئي في موقع مركز بيانات بولاية فرجينيا الغربية الأميركية. #فوربس للمزيد: <a href="https://on.forbesmiddleeast.com/69d9bf" target="_blank" rel="noopener"><bdi dir="ltr">https://on.forbesmiddleeast.com/69d9bf</bdi></a></p>
+    <div class="dup">دُمجت 3 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@ArgaamIM</bdi> · <bdi dir="ltr">@mubasher</bdi>)</div>
+    <a class="btn" href="https://x.com/ForbesME/status/2135241976543129623" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تنبيه أمني|خبر مهم">
+  <summary><span class="tm">14:52</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-sec">تنبيه أمني</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">مسؤولة في البنك المركزي الأوروبي تدعو إلى الاحتفاظ بمبالغ نقدية في المنازل تحسبا لحالات الطوارئ، في ظل تصاعد الهجمات الإلكترونية المدعومة بالذكاء…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>فوربس الشرق الأوسط</b> <bdi class="h" dir="ltr">@ForbesME</bdi> <span class="why">سبب القبول: مسؤولة في البنك المركزي الأوروبي تدعو للاحتفاظ بمبالغ نقدية بالمنازل تحسباً لهجمات سيبرانية مدعومة بالذكاء الاصطناعي؛ بالتزامن مع تعطّل الخدمات الإلكترونية في نحو 25 بنكاً ببنغلاديش ورصد 509 حوادث سيبرانية عالمية في 90 يوماً (تقارير غير مستقلة للأرقام الأخيرة)</span></div>
+    <p class="full" dir="auto">مسؤولة في البنك المركزي الأوروبي تدعو إلى الاحتفاظ بمبالغ نقدية في المنازل تحسبا لحالات الطوارئ، في ظل تصاعد الهجمات الإلكترونية المدعومة بالذكاء الاصطناعي. وتأتي هذه التوصية وسط تزايد المخاوف بشأن قدرة القطاع المصرفي على مواجهة التهديدات السيبرانية وضمان استمرارية خدماته #فوربس</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@SAMI_ALKHAMMASH</bdi>)</div>
+    <a class="btn" href="https://x.com/ForbesME/status/2135342631240532226" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|رقم مهم">
+  <summary><span class="tm">19:00</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">#تاسي يغلق شبه مستقر عند 9,889.85 نقطة، متراجعًا 0.15 نقطة. وتصدر سهم رعاية الخسائر بانخفاض 9.97%، تلاه سهم الأسماك بـ9.24%. #معلومات_مباشر</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>معلومات مباشر</b> <bdi class="h" dir="ltr">@mubasher</bdi> <span class="why">سبب القبول: السوق السعودي «تاسي» يغلق شبه مستقر عند 9,889.85 نقطة (-0.15 نقطة)، فيما تصدّر سهم «رعاية» الخسائر بالنسبـة الدنيا (-9.97%) تلاه «الأسماك» (-9.24%)</span></div>
+    <p class="full" dir="auto">#تاسي يغلق شبه مستقر عند 9,889.85 نقطة، متراجعًا 0.15 نقطة. وتصدر سهم رعاية الخسائر بانخفاض 9.97%، تلاه سهم الأسماك بـ9.24%. #معلومات_مباشر</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@Argaam</bdi>)</div>
+    <a class="btn" href="https://x.com/mubasher/status/2135405011731636678" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|خبر مهم">
+  <summary><span class="tm">21:01</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">استقرت تكلفة شحن النفط على الناقلات العملاقة عند مستويات مرتفعة تاريخياً في ديسمبر، بعد وصولها إلى مستويات قياسية في أكتوبر، ومن المرجح أن تظل أع…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>أرقام العالمية</b> <bdi class="h" dir="ltr">@ArgaamIM</bdi> <span class="why">سبب القبول: تكاليف شحن النفط على الناقلات العملاقة تستقر عند مستويات مرتفعة تاريخياً مع توقع استمرارها في 2027، بالتزامن مع صعود النفط الثلاثاء لاستمرار استهداف السفن في مضيق هرمز</span></div>
+    <p class="full" dir="auto">استقرت تكلفة شحن النفط على الناقلات العملاقة عند مستويات مرتفعة تاريخياً في ديسمبر، بعد وصولها إلى مستويات قياسية في أكتوبر، ومن المرجح أن تظل أعلى من مستويات ما قبل الحرب الأمريكية الإيرانية خلال عام 2027. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962974" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962974</bdi></a></p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@mubasher</bdi>)</div>
+    <a class="btn" href="https://x.com/ArgaamIM/status/2135435495769243875" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|تحليل/فكرة">
+  <summary><span class="tm">14:29</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">عطاء .. يا انهم دقوها دق 🤦‍♂️🚑 سجل سهم (عطاء التعليمية) قاع تاريخي جديد عند مستويات 23.99 ريال ، خاسراً -59% منذ بداية العام 🩸 🏫 🔴الشركة كان لديه…</span></span><span class="lk">♥ 23</span></summary>
+  <div class="body">
+    <div class="meta"><b>عبدالعزيز خريص</b> <bdi class="h" dir="ltr">@Ezzo_Khrais</bdi> <span class="why">سبب القبول: سهم «عطاء التعليمية» يسجّل قاعاً تاريخياً عند 23.99 ريال (-59% منذ بداية العام)، والإدارة تعزو تراجع الطلاب لتوقف بدل التعليم وتتوقع صعود تكاليف الكهرباء والمياه حتى 10.3% من الأرباح التشغيلية في 2029 مع 33% طاقة غير مستغلة</span></div>
+    <p class="full" dir="auto">عطاء .. يا انهم دقوها دق 🤦‍♂️🚑 سجل سهم (عطاء التعليمية) قاع تاريخي جديد عند مستويات 23.99 ريال ، خاسراً -59% منذ بداية العام 🩸 🏫 🔴الشركة كان لديها امس مكالمة مستثمرين بخصوص نتائجها للربع الأول 2027 من سنتها المالية ، والسهم الآن يهبط -4.7% .. *أبرز ما ذكرته الشركة: - عدد الطلاب انخفضت بسبب توقف بدل التعليم ونقل بعض الأبناء إلى المدارس الحكومية، والتعليم عن بُعد أضعف التسجيل الجديد، مع خصومات قيد الدراسة. - سيكون هناك ارتفاع تدريجي لتكاليف الكهرباء والمياه وقد تصل 10.3% من الارباح التشغيلية في عام 2029 اي بأكثر من 25 مليون ريال - في المقابل: تتوقع الإدارة أن يخف أثر توقف البدل العام الدراسي المقبل، ولديها طاقة استيعابية غير مستغلة بنحو 33%. *رسم بياني للسهم منذ بداية العام 🔻</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@TadawulFeed</bdi>)</div>
+    <a class="btn" href="https://x.com/Ezzo_Khrais/status/2135336871957872695" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|تحليل/فكرة">
+  <summary><span class="tm">10:36</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">في صندوقين ريت اخذوا اتعاب إدارة، وما وزعوا ولا حتى ريال واحد في 2025م 🤕 اتعاب الإدارة والرسوم الإضافية لمديري الصناديق الريت في تاسي وصلت الى 22…</span></span><span class="lk">♥ 18</span></summary>
+  <div class="body">
+    <div class="meta"><b>Dividend Hunter 🕵🏻‍♂️ | صياد التوزيعات 💸</b> <bdi class="h" dir="ltr">@DividendHunterX</bdi> <span class="why">سبب القبول: رصد أتعاب مديري صناديق «الريت» في تاسي (2025): وصلت 22.1% من التوزيعات وتجاوزت 50% في 3 صناديق، مع استمرار اقتطاع أتعاب دون توزيعات في صندوقين (ميفك ريت 1.80 مليوناً والعزيزية ريت 493 ألفاً) لارتباطها بحجم الأصول</span></div>
+    <p class="full" dir="auto">في صندوقين ريت اخذوا اتعاب إدارة، وما وزعوا ولا حتى ريال واحد في 2025م 🤕 اتعاب الإدارة والرسوم الإضافية لمديري الصناديق الريت في تاسي وصلت الى 22.1% من التوزيعات الي دفعتها خلال 2025م وفي 3 صناديق النسبة لهم تجاوزت 50%، يعني المدير اخذ اكثر من نص الي استلمه المستثمرين ! كذلك فيه صندوقين استمرت فيهم اتعاب الإدارة بدون اي توزيعات خلال السنة وهم : - ميفك ريت : 1.80 مليون ريال اتعاب إدارة - العزيزية ريت : 493 الف ريال اتعاب إدارة المشكلة الاساسية هي ان اتعاب المدير مرتبطة بحجم الاصول و مو بالتوزيعات او العائد..</p>
+    <div class="dup">دُمجت 1 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/DividendHunterX/status/2135278331419320531" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">09:00</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">بلوم إنفست وإرم للتطوير العقاري تُتمّان التخارج الكامل من صندوق دار إرم العقاري بعائد تجاوز 40% خلال ثلاث سنوات #بلوم_إنفست #صناديق</span></span><span class="lk">♥ 13</span></summary>
+  <div class="body">
+    <div class="meta"><b>بوابة أرقام المالية</b> <bdi class="h" dir="ltr">@Argaam</bdi> <span class="why">سبب القبول: «بلوم إنفست» و«إرم للتطوير العقاري» تتخرّجان بالكامل من صندوق «دار إرم العقاري» بعائد تجاوز 40% خلال ثلاث سنوات</span></div>
+    <p class="full" dir="auto">بلوم إنفست وإرم للتطوير العقاري تُتمّان التخارج الكامل من صندوق دار إرم العقاري بعائد تجاوز 40% خلال ثلاث سنوات <a href="https://www.argaam.com/ar/article/articledetail/id/1962739" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962739</bdi></a> #بلوم_إنفست #صناديق</p>
+    
+    <a class="btn" href="https://x.com/Argaam/status/2135254079509070334" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|خبر مهم">
+  <summary><span class="tm">08:42</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">تلقت الشركة العربية للتعهدات الفنية خطابًا من شركة مطارات الرياض بإيقاف احتساب الحد الأدنى المضمون لأجرة اللوحات الإعلانية بمطار الملك خالد الدول…</span></span><span class="lk">♥ 9</span></summary>
+  <div class="body">
+    <div class="meta"><b>بوابة أرقام المالية</b> <bdi class="h" dir="ltr">@Argaam</bdi> <span class="why">سبب القبول: «العربية للتعهدات الفنية» تتلقى خطاباً من مطارات الرياض بإيقاف الحد الأدنى المضمون لأجرة اللوحات بمطار الملك خالد مؤقتاً والاكتفاء بنسبة المشاركة منذ 10 أكتوبر 2026</span></div>
+    <p class="full" dir="auto">تلقت الشركة العربية للتعهدات الفنية خطابًا من شركة مطارات الرياض بإيقاف احتساب الحد الأدنى المضمون لأجرة اللوحات الإعلانية بمطار الملك خالد الدولي مؤقتًا، والاكتفاء بنسبة المشاركة المتفق عليها اعتبارًا من 10 أكتوبر 2026 وحتى إشعار آخر. وأوضحت الشركة أنه يتعذر تحديد الأثر المالي حاليًا، متوقعة انعكاسه، إن وجد، على القوائم المالية للفترة المنتهية في 31 ديسمبر 2026. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962751" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962751</bdi></a></p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@TadawulFeed</bdi>)</div>
+    <a class="btn" href="https://x.com/Argaam/status/2135249537157439851" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">08:28</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">أعلنت شركة حلواني إخوان صدور حكم قضائي ابتدائي لصالحها، أمس، من الدائرة السادسة عشرة بالمحكمة العامة بمحافظة جدة، في الدعوى المقامة ضد بعض ورثة أ…</span></span><span class="lk">♥ 8</span></summary>
+  <div class="body">
+    <div class="meta"><b>بوابة أرقام المالية</b> <bdi class="h" dir="ltr">@Argaam</bdi> <span class="why">سبب القبول: «حلواني إخوان» تحصل على حكم قضائي ابتدائي لصالحها في جدة بإلزام مدعى عليهم برد نحو 7.81 مليون ريال من تعويضات عقار منزوع بحي الثعالبة</span></div>
+    <p class="full" dir="auto">أعلنت شركة حلواني إخوان صدور حكم قضائي ابتدائي لصالحها، أمس، من الدائرة السادسة عشرة بالمحكمة العامة بمحافظة جدة، في الدعوى المقامة ضد بعض ورثة أبناء عبد الحميد بن محمود حلواني. وقالت الشركة إن الحكم قضى بإلزام المدعى عليهم برد المبالغ التي تسلموها من تعويضات عن العقار المنزوع ملكيته للمنفعة العامة لصالح أملاك الدولة، والكائن في حي الثعالبة بمدينة جدة، والبالغة نحو 7.81 مليون ريال. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962745" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962745</bdi></a></p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@TadawulFeed</bdi>)</div>
+    <a class="btn" href="https://x.com/Argaam/status/2135245969683837018" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">16:20</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">قال سليمان التويجري، الرئيس التنفيذي للشركة الوطنية للتنمية الزراعية – نادك، إن الشركة ستعلن قريباً عن مذكرة تفاهم مع شركة الصافي لزراعة الأعلاف …</span></span><span class="lk">♥ 6</span></summary>
+  <div class="body">
+    <div class="meta"><b>بوابة أرقام المالية</b> <bdi class="h" dir="ltr">@Argaam</bdi> <span class="why">سبب القبول: الرئيس التنفيذي لـ«نادك»: مذكرة تفاهم قريبة مع «الصافي» لزراعة الأعلاف بالمياه منخفضة الملوحة لخفض فاتورة الأعلاف البالغة 800 مليون ريال سنوياً (دون «ندى»)</span></div>
+    <p class="full" dir="auto">قال سليمان التويجري، الرئيس التنفيذي للشركة الوطنية للتنمية الزراعية – نادك، إن الشركة ستعلن قريباً عن مذكرة تفاهم مع شركة الصافي لزراعة الأعلاف باستخدام المياه منخفضة الملوحة التي توفرها الدولة بأسعار تتناسب مع الزراعة. وأوضح أن إجمالي تكلفة الأعلاف لدى الشركة يبلغ حالياً 800 مليون ريال سنوياً، دون احتساب ندى، متوقعاً أن تتأثر التكلفة مع بدء المشروع والاستثمارات الرأسمالية، إلا أنها ستنخفض بمرور الوقت. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962905" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962905</bdi></a></p>
+    
+    <a class="btn" href="https://x.com/Argaam/status/2135364872070217852" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم">
+  <summary><span class="tm">10:43</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">تراجعت ملكية الأجانب غير المؤسسين في تاسي، دون احتساب أرامكو، إلى 10.92% خلال الأسبوع المنتهي في 17 ديسمبر 2026، مقابل 10.93% في الأسبوع السابق، …</span></span><span class="lk">♥ 4</span></summary>
+  <div class="body">
+    <div class="meta"><b>بوابة أرقام المالية</b> <bdi class="h" dir="ltr">@Argaam</bdi> <span class="why">سبب القبول: ملكية الأجانب غير المؤسسين في «تاسي» (دون أرامكو) تنخفض قيمتها بـ9.92 مليار ريال إلى 307.73 ملياراً (10.92%) بأسبوع 17 ديسمبر مقابل ارتفاع الخليجيين إلى 2.44%، وتصدّر «شاكر» ارتفاع ملكية الأجانب الأحد (+0.56%)</span></div>
+    <p class="full" dir="auto">تراجعت ملكية الأجانب غير المؤسسين في تاسي، دون احتساب أرامكو، إلى 10.92% خلال الأسبوع المنتهي في 17 ديسمبر 2026، مقابل 10.93% في الأسبوع السابق، لتنخفض قيمتها السوقية بنحو 9.92 مليار ريال إلى 307.73 مليار ريال. كما تراجعت ملكية الأجانب الإجمالية إلى 12.52%، فيما ارتفعت ملكية المستثمرين الخليجيين إلى 2.44%. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962787" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962787</bdi></a></p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@Ezzo_Khrais</bdi>)</div>
+    <a class="btn" href="https://x.com/Argaam/status/2135279944531845515" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|خبر مهم">
+  <summary><span class="tm">21:00</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">أول شركة مالية رقمية تحصل على هذا الترخيص في سوريا 🇸🇦🇸🇾 برق السعودية تتوسع إلى سوريا! @barq أعلنت مجموعة «برق» (اتحاد التقنيات القابضة)، الشركة ا…</span></span><span class="lk">♥ 4</span></summary>
+  <div class="body">
+    <div class="meta"><b>محمد القضيب 💳✈️</b> <bdi class="h" dir="ltr">@mg_cvv</bdi> <span class="why">سبب القبول: مجموعة «برق» السعودية تحصل على ترخيص للعمل في سوريا كأول شركة تقنية مالية رقمية أجنبية تحصل على هذا الترخيص، بالتوازي مع توسعها في بطاقات الأعمال مع Visa</span></div>
+    <p class="full" dir="auto">أول شركة مالية رقمية تحصل على هذا الترخيص في سوريا 🇸🇦🇸🇾 برق السعودية تتوسع إلى سوريا! @barq أعلنت مجموعة «برق» (اتحاد التقنيات القابضة)، الشركة الأم لمحفظة برق الرقمية، عن حصولها على ترخيص للعمل في السوق السوري، لتصبح أول شركة تقنية مالية رقمية أجنبية تحصل على هذا الترخيص. خطوة جديدة في مسيرة التوسع الإقليمي لشركات التقنية المالية السعودية، وتعكس قدرتها على المنافسة خارج المملكة. جميل جدًا أن نشوف شركات الفنتك السعودية تتوسع في الأسواق العربية، وتنقل تجربتها الرقمية إلى دول أخرى. 💚 بالتوفيق لبرق، وعقبال المزيد من الأسواق! ⚡️</p>
+    
+    <a class="btn" href="https://x.com/mg_cvv/status/2135435343558033683" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">08:21</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">أعلنت شركة هوية للمزادات إتمام تنفيذ مزاد &quot;شرفات&quot; في مدينة الرياض بتاريخ 21 ديسمبر 2026، بإجمالي مبيعات بلغ 204.9 مليون ريال، غير شامل الضريبة وا…</span></span><span class="lk">♥ 3</span></summary>
+  <div class="body">
+    <div class="meta"><b>بوابة أرقام المالية</b> <bdi class="h" dir="ltr">@Argaam</bdi> <span class="why">سبب القبول: «هوية للمزادات» تُتم تنفيذ مزاد «شرفات» بالرياض بإجمالي مبيعات 204.9 مليون ريال (دون الضريبة والسعي) بأثر مالي إيجابي متوقع على نتائج 2026</span></div>
+    <p class="full" dir="auto">أعلنت شركة هوية للمزادات إتمام تنفيذ مزاد &quot;شرفات&quot; في مدينة الرياض بتاريخ 21 ديسمبر 2026، بإجمالي مبيعات بلغ 204.9 مليون ريال، غير شامل الضريبة والسعي. ومن المتوقع أن يكون تأثير ذلك إيجابياً على نتائجها في القوائم المالية للسنة المنتهية في 31 ديسمبر 2026. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962746" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962746</bdi></a></p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@TadawulFeed</bdi>)</div>
+    <a class="btn" href="https://x.com/Argaam/status/2135244230859673708" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">22:40</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">قال المتحدث باسم الخطوط الحديدية السعودية «#سار» إن القطارات الجديدة ستصل إلى #المملكة في 2030 وتدخل الخدمة تدريجياً، مشيراً إلى أن القطارات العش…</span></span><span class="lk">♥ 2</span></summary>
+  <div class="body">
+    <div class="meta"><b>معلومات مباشر</b> <bdi class="h" dir="ltr">@mubasher</bdi> <span class="why">سبب القبول: «سار» (الخطوط الحديدية السعودية): 10 قطارات جديدة لخطوط الشمال تصل في 2030 لرفع الطاقة الاستيعابية 3 أضعاف من 900 ألف إلى 2.7 مليون مقعد سنوياً</span></div>
+    <p class="full" dir="auto">قال المتحدث باسم الخطوط الحديدية السعودية «#سار» إن القطارات الجديدة ستصل إلى #المملكة في 2030 وتدخل الخدمة تدريجياً، مشيراً إلى أن القطارات العشرة المخصصة لخطوط الشمال سترفع الطاقة الاستيعابية من 900 ألف إلى 2.7 مليون مقعد سنوياً. #معلومات_مباشر</p>
+    
+    <a class="btn" href="https://x.com/mubasher/status/2135097975416254811" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم">
+  <summary><span class="tm">21:01</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">📊 تقرير اعلى اسعار الودائع | 22 ديسمبر 2026 بنوك تنزل وبنوك تكسر الـ 7% معفى من الزكاه في نفس اليوم 🔻البلاد والاول خفضا المدد القصيره و6 و9 اشهر …</span></span><span class="lk">♥ 2</span></summary>
+  <div class="body">
+    <div class="meta"><b>مرقاب</b> <bdi class="h" dir="ltr">@MirqabSA</bdi> <span class="why">سبب القبول: تحديث عوائد الودائع السعودية (22 ديسمبر): «الإنماء» و«عز» يكسران 7% معفاة من الزكاة و«ودائع» تصل إلى 8.10%، مقابل خفض «البلاد» و«الأول» للمدد القصيرة ورفع مدة 12 شهراً (بحسب المعلن، يُتحقق من شروط الجهة)</span></div>
+    <p class="full" dir="auto">📊 تقرير اعلى اسعار الودائع | 22 ديسمبر 2026 بنوك تنزل وبنوك تكسر الـ 7% معفى من الزكاه في نفس اليوم 🔻البلاد والاول خفضا المدد القصيره و6 و9 اشهر ورفعا مده 12 شهر في نفس التحديث 🟢الانماء وعز كسرا الـ 7% مع صعود STC Bank ودينار ودخول منصه عوائد 🏆 واللافت ان &quot;ودائع&quot; في الصداره منذ اسابيع وتصل اليوم الى 8.10% قارن في <a href="https://mirqab.sa" target="_blank" rel="noopener"><bdi dir="ltr">https://mirqab.sa</bdi></a> ظهر لك سعر مختلف؟ الخاص مفتوح 💬 ℹ️ معلومه حسب المعلن وليست توصيه</p>
+    <div class="dup">دُمجت 1 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/MirqabSA/status/2135435611611762798" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|تنبيه أمني">
+  <summary><span class="tm">08:20</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-sec">تنبيه أمني</span></span><span class="sumtxt" dir="auto">اعلان شركة جازان للتنمية والاستثمار عن آخر التطورات لتلقيها خطاب مطالبة من صندوق التنمية الصناعية السعودي بخصوص قرض شركة الريف لتكرير السكر</span></span><span class="lk">♥ 1</span></summary>
+  <div class="body">
+    <div class="meta"><b>Tadawul News</b> <bdi class="h" dir="ltr">@TadawulFeed</bdi> <span class="why">سبب القبول: «جازادكو» و«أرتيكس» تفصحان عن آخر تطورات خطاب المطالبة من صندوق التنمية الصناعية السعودي بخصوص قرض «شركة الريف لتكرير السكر»</span></div>
+    <p class="full" dir="auto">اعلان شركة جازان للتنمية والاستثمار عن آخر التطورات لتلقيها خطاب مطالبة من صندوق التنمية الصناعية السعودي بخصوص قرض شركة الريف لتكرير السكر <a href="https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anId=99863&amp;anCat=1&amp;cs=6090&amp;locale=ar" target="_blank" rel="noopener"><bdi dir="ltr">https://www.saudiexchange.sa/wps/portal/saudiexchange/newsandreports/issuer-news/issuer-announcements/issuer-announcements-details/?anId=99863&amp;anCat=1&amp;cs=6090&amp;locale=ar</bdi></a></p>
+    <div class="dup">دُمجت 3 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/TadawulFeed/status/2135243937807741280" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">16:35</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">أعلنت شركة العرض المتقن للخدمات التجارية - توبي زيادة اتفاقية تسهيلات بنكية متوافقة مع أحكام الشريعة الإسلامية مع البنك العربي الوطني، بقيمة 135 …</span></span><span class="lk">♥ 1</span></summary>
+  <div class="body">
+    <div class="meta"><b>بوابة أرقام المالية</b> <bdi class="h" dir="ltr">@Argaam</bdi> <span class="why">سبب القبول: «توبي» (العرض المتقن) ترفع تسهيلاتها البنكية الإسلامية مع البنك العربي الوطني إلى 135 مليون ريال حتى ديسمبر 2027 لتمويل عقود المشاريع الجديدة</span></div>
+    <p class="full" dir="auto">أعلنت شركة العرض المتقن للخدمات التجارية - توبي زيادة اتفاقية تسهيلات بنكية متوافقة مع أحكام الشريعة الإسلامية مع البنك العربي الوطني، بقيمة 135 مليون ريال. ويمتد التمويل حتى 22 ديسمبر 2027، فيما تم تقديم سند لأمر بقيمة التسهيلات كضمان مقابل التمويل. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962897" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962897</bdi></a></p>
+    <div class="dup">دُمجت 4 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@Investment_corn</bdi> · <bdi dir="ltr">@mubasher</bdi> · <bdi dir="ltr">@TadawulFeed</bdi>)</div>
+    <a class="btn" href="https://x.com/Argaam/status/2135368516161118423" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|خبر مهم">
+  <summary><span class="tm">12:55</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">أظهرت مؤشرات جديدة لبنك اليابان تسارع التضخم الأساسي إلى أعلى مستوياته في أكثر من ثلاث سنوات، ما يعزز مبررات مواصلة رفع أسعار الفائدة، بعد أن رفع…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>أرقام العالمية</b> <bdi class="h" dir="ltr">@ArgaamIM</bdi> <span class="why">سبب القبول: ضغوط الفائدة والديون عالمياً: تضخم اليابان الأساسي بأعلى مستوى في 3 سنوات، والشركات الأمريكية متدنية التصنيف تواجه إعادة تمويل 2.1 تريليون دولار حتى 2030، وسندات الأسواق الناشئة تتجه لأول تراجع سنوي في 4 أعوام، وادخار الأسر البريطانية بأدنى مستوى في 3 سنوات</span></div>
+    <p class="full" dir="auto">أظهرت مؤشرات جديدة لبنك اليابان تسارع التضخم الأساسي إلى أعلى مستوياته في أكثر من ثلاث سنوات، ما يعزز مبررات مواصلة رفع أسعار الفائدة، بعد أن رفع البنك المركزي تكاليف الاقتراض الأسبوع الماضي إلى أعلى مستوى في ثلاثة عقود، وسط استمرار الضغوط الناجمة عن ضعف الين وارتفاع أسعار الواردات. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962842" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962842</bdi></a></p>
+    <div class="dup">دُمجت 4 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@ForbesME</bdi>)</div>
+    <a class="btn" href="https://x.com/ArgaamIM/status/2135313197926146403" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|رقم مهم">
+  <summary><span class="tm">14:55</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">تتجه مجموعة &quot;ستيلانتس&quot; إلى تعزيز سيولتها النقدية والتركيز على نشاطها الأساسي في صناعة السيارات، عبر بيع حصتها في مشروع لتعدين النحاس بالأرجنتين إ…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>أرقام العالمية</b> <bdi class="h" dir="ltr">@ArgaamIM</bdi> <span class="why">سبب القبول: «ستيلانتس» تبيع حصتها بمشروع نحاس بالأرجنتين لـ«ريو تينتو» مقابل 228 مليون دولار وتمدّد توقف مصانعها الفرنسية لتعزيز السيولة وخفض المخزون المتراكم</span></div>
+    <p class="full" dir="auto">تتجه مجموعة &quot;ستيلانتس&quot; إلى تعزيز سيولتها النقدية والتركيز على نشاطها الأساسي في صناعة السيارات، عبر بيع حصتها في مشروع لتعدين النحاس بالأرجنتين إلى مجموعة &quot;ريو تينتو&quot; مقابل 228 مليون دولار، في خطوة تأتي وسط ضغوط تراجع المبيعات وتراكم المخزونات واستنزاف النقدية، بالتزامن مع تنفيذ خطة لإعادة الشركة إلى الربحية. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962872" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962872</bdi></a></p>
+    <div class="dup">دُمجت 1 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/ArgaamIM/status/2135343386286604711" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|خبر مهم">
+  <summary><span class="tm">19:01</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">قد تصل قيمة تبرع الملياردير الأمريكي &quot;إيلون ماسك&quot; وشركته &quot;سبيس إكس&quot; لصالح حسابات الاستثمار الفيدرالية للأطفال الأمريكيين إلى 21.2 مليار دولار، وف…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>أرقام العالمية</b> <bdi class="h" dir="ltr">@ArgaamIM</bdi> <span class="why">سبب القبول: تبرع إيلون ماسك و«سبيس إكس» لحسابات الاستثمار الفيدرالية للأطفال الأمريكيين قد يصل إلى 21.2 مليار دولار بالتقييم الحالي للأسهم، ليصبح ثاني أكبر تبرع خيري في التاريخ حال اكتماله</span></div>
+    <p class="full" dir="auto">قد تصل قيمة تبرع الملياردير الأمريكي &quot;إيلون ماسك&quot; وشركته &quot;سبيس إكس&quot; لصالح حسابات الاستثمار الفيدرالية للأطفال الأمريكيين إلى 21.2 مليار دولار، وفقاً للتقييم الحالي لأسهم الشركة، ليصبح ثاني أكبر تبرع خيري في التاريخ حال اكتماله. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962945" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962945</bdi></a></p>
+    
+    <a class="btn" href="https://x.com/ArgaamIM/status/2135405269051932828" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم">
+  <summary><span class="tm">16:20</span><span class="summain"><span class="sumbadges"><span class="badge sc-ok">7/10</span><span class="tag t-ann">إعلان مهم</span></span><span class="sumtxt" dir="auto">«#البحري» تقرر عدم إعلان النتائج المالية الأولية للربع الرابع، والاكتفاء بالنتائج السنوية لعام 2026، والمتوقع إعلانها خلال مارس 2027. #معلومات_مب…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>معلومات مباشر</b> <bdi class="h" dir="ltr">@mubasher</bdi> <span class="why">سبب القبول: إفصاحات محلية متفرقة: «البحري» تكتفي بالنتائج السنوية 2026 دون أولية الربع الرابع، و«إم بي سي» تفتح الترشح لمجلس إدارتها حتى 28 يناير 2027، وصفقة خاصة على «الراجحي» بـ17.7 مليون ريال (58.95 ريال للسهم)</span></div>
+    <p class="full" dir="auto">«#البحري» تقرر عدم إعلان النتائج المالية الأولية للربع الرابع، والاكتفاء بالنتائج السنوية لعام 2026، والمتوقع إعلانها خلال مارس 2027. #معلومات_مباشر</p>
+    <div class="dup">دُمجت 3 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@DividendHunterX</bdi> · <bdi dir="ltr">@Argaam</bdi>)</div>
+    <a class="btn" href="https://x.com/mubasher/status/2135364733381558589" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|خبر مهم">
+  <summary><span class="tm">16:57</span><span class="summain"><span class="sumbadges"><span class="badge sc-ok">7/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">«#بيتكوين» تستقر قرب 45 ألف دولار، مرتفعة بنسبة 0.5% إلى 45,370 دولارًا، وسط تراجع السيولة واستمرار السحب من الصناديق الاستثمارية. #معلومات_مباشر</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>معلومات مباشر</b> <bdi class="h" dir="ltr">@mubasher</bdi> <span class="why">سبب القبول: الأصول العالمية: بيتكوين تستقر قرب 45,370 دولاراً (+0.5%) وسط تراجع السيولة، والدولار يثبت قرب قمة 21 شهراً، فيما تراجع الذهب والفضة مع صعود عوائد السندات الأمريكية</span></div>
+    <p class="full" dir="auto">«#بيتكوين» تستقر قرب 45 ألف دولار، مرتفعة بنسبة 0.5% إلى 45,370 دولارًا، وسط تراجع السيولة واستمرار السحب من الصناديق الاستثمارية. #معلومات_مباشر</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@ArgaamIM</bdi>)</div>
+    <a class="btn" href="https://x.com/mubasher/status/2135374196767183264" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details></div>
+</section><section class="block cat-sec" id="s2" data-total="19">
+  <div class="sec-head"><h2>🤖 ذكاء اصطناعي وتقنية</h2><span class="count sec-cnt">19 خبر مُصفّى</span></div>
+  <div class="sum"><div class="sum-t">ماذا يحدث ولماذا يهم؟ (ملخص توضيحي للقسم)</div><ul><li>سباق النماذج والقيود (ماذا يحدث؟): أطلقت أنثروبيك Claude Opus 5.6 (المتصدر عالمياً بـ65 نقطة وبتكلفة مهمة أقل) لكن قيود التشفير والأبحاث وتغيير سياسة الاحتفاظ بالبيانات أشعلا موجة انتقادات؛ وبالتوازي برز Kimi K3.2 Flash (بأداء قوي لكن باستهلاك رموز ضخم) وتألق Meta Muse Glimmer 1.5 (30B فقط). لماذا يهم؟ اختيار النموذج في 2027 لم يعد «من الأذكى؟» فقط بل «من الأوفر لكل مهمة؟ ومن لا يقيد شغلك أو بياناتك؟».</li><li>ثورة الوكلاء والهياكل (ماذا يحدث؟): أطلقت ميتا «Muse Network» لتواصل الوكلاء، ووفّر Grok Build وكلاء سحابيين متوازيين من الطرفية، وأثبتت اختبارات Artificial Analysis أن تغيير الـharness وحده يقفز بنتيجة نفس النموذج من 17 إلى 26 نقطة، بينما فازت إنتل بصفقة محتملة بـ20 مليار دولار بالصين ونجحت سبيس إكس بالتقاط معزّز الجيل الثالث لستارشيب. لماذا يهم؟ البنية التحتية للوكلاء وتصميم الـharness هما ساحة التنافس الحقيقية الآن.</li><li>أرقام السوق والأمن البرمجي (ماذا يحدث؟): أظهرت بيانات DataFast (15 ألف موقع) قفزة 135% في زيارات الذكاء الاصطناعي و821 ألف دولار مبيعات من ChatGPT، بالتزامن مع أدوات جديدة لبناء تطبيقات كاملة بلا كود (Luma Build) ودعوات لفحص كل حزمة ومستودع وPull Request آلياً قبل التنزيل والدمج. لماذا يهم؟ سرعة البناء بالـAI تفتح فرصاً وتهدد تطبيقات «الميزة الواحدة»، وتجعل الفحص الأمني الآلي إلزامياً.</li></ul></div>
+  <div class="list"><details class="acc" data-tags="إعلان مهم|خبر مهم">
+  <summary><span class="tm">22:36</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">10/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in h…</span></span><span class="lk">♥ 99154</span></summary>
+  <div class="body">
+    <div class="meta"><b>Claude</b> <bdi class="h" dir="ltr">@claudeai</bdi> <span class="why">سبب القبول: أنثروبيك تطلق Claude Opus 5.6 وSonnet 5.6 (افتراضي للمجانيين): Opus 5.6 يتصدر Artificial Analysis بـ65 نقطة (+10 عن 5.5) وبـ10% فقط من تكلفة مهمة Fable 5.2 (3.35$ مقابل 32.63$) وبنفس سعر التوكن، مع تفوق بالمحاكاة والتصميم ثلاثي الأبعاد وتراجع طفيف في AA-Briefcase</span></div>
+    <p class="full" dir="auto">Introducing Claude Opus 5.6 and Claude Sonnet 5.6, two much more intelligent models for coding, analysis, and design, with strong safeguards in high-risk areas.</p>
+    <div class="dup">دُمجت 10 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@alex_prompter</bdi> · <bdi dir="ltr">@Hesamation</bdi> · <bdi dir="ltr">@rryssf</bdi> · <bdi dir="ltr">@ArtificialAnlys</bdi> · <bdi dir="ltr">@javierbits</bdi> · <bdi dir="ltr">@viktoroddy</bdi>)</div>
+    <a class="btn" href="https://x.com/claudeai/status/2135097185549070631" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|رقم مهم">
+  <summary><span class="tm">14:37</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">10/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">🚨 إنتل تستغل أزمة إنفيديا وتخطف صفقة تاريخية في الصين! 🧐 عمالقة التقنية الصينيون يتعهدون بشراء أكثر من 2 مليون شريحة ذكاء اصطناعي بقيمة تتجاوز 20…</span></span><span class="lk">♥ 68</span></summary>
+  <div class="body">
+    <div class="meta"><b>إلكتروني</b> <bdi class="h" dir="ltr">@Electronynet</bdi> <span class="why">سبب القبول: إنتل تخطف صفقة ضخمة محتملة بالصين (16–22 مليار دولار): التزام ByteDance وعلي بابا وتينسنت بشراء أكثر من مليوني شريحة AI «Crescent Island» (إنتاج ضخم Q2 2027) بعد تعثّر شحنات إنفيديا، لكن قانون التصدير الأمريكي الجديد يهدد مصيرها (بحسب تغطية إلكتروني)</span></div>
+    <p class="full" dir="auto">🚨 إنتل تستغل أزمة إنفيديا وتخطف صفقة تاريخية في الصين! 🧐 عمالقة التقنية الصينيون يتعهدون بشراء أكثر من 2 مليون شريحة ذكاء اصطناعي بقيمة تتجاوز 20 مليار دولار! 🤯 ♦️ السالفة إن ByteDance و Alibaba و Tencent التزموا بشراء أكثر من 2 مليون شريحة من معالج إنتل الجديد Crescent Island ، بعد توقف شحنات إنفيديا RTX Pro 5500 للصين وسط فضيحة التهريب والتدقيق الأمريكي! وش تفاصيل هالضربة القوية من إنتل؟ 1️⃣ تسعّر إنتل الشريحة بين 8,000 و 11,000 دولار (أقل من سعر شريحة إنفيديا البالغ 11,400 دولار)، مما يرفع قيمة الصفقة المتوقعة إلى 16–22 مليار دولار! 2️⃣ تتميز الشريحة بسعة ذاكرة كبيرة وتكامل قوي مع معالجات إنتل المركزية، ويبدأ إنتاجها الضخم في الربع الثاني من 2027 بقدرة تصل إلى مليون شريحة سنوياً! 3️⃣ فرحة إنتل قد لا تكتمل بسهولة؛ لأن الكونغرس الأمريكي أقرّ الاثنين قانوناً جديداً وصارماً لقيود تصدير الرقاقات، ولا يُعرف بعد كيف سيؤثر على شحنات Crescent Island! .بعد سنوات من المعاناة قدام إنفيديا في سوق الذكاء الاصطناعي، أزمة منافستها في الصين فتحت لـ إنتل باب عودة بـ 20 مليار دولار ⚡ تتوقعون إنتل تقدر فعلاً تستغل هالفرصة وتكسر احتكار إنفيديا؟</p>
+    
+    <a class="btn" href="https://x.com/Electronynet/status/2135338812892938527" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|خبر مهم">
+  <summary><span class="tm">01:36</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">You can now kick off cloud agents on macOS, Windows, or Linux VMs, right from your terminal. In the Grok Build CLI, start a prompt with &amp; to run …</span></span><span class="lk">♥ 1670</span></summary>
+  <div class="body">
+    <div class="meta"><b>Grok Build</b> <bdi class="h" dir="ltr">@build</bdi> <span class="why">سبب القبول: إطلاق الوكلاء السحابيين في Grok Build CLI: تشغيل وكلاء على أجهزة macOS أو Windows أو Linux من الطرفية بعلامة &amp; أو فريق متوازٍ بـ/project يستمر بالعمل بعد إغلاق الطرفية</span></div>
+    <p class="full" dir="auto">You can now kick off cloud agents on macOS, Windows, or Linux VMs, right from your terminal. In the Grok Build CLI, start a prompt with &amp; to run it in the cloud, or type /project to run a team of cloud agents in parallel. They keep working even if you close the terminal.</p>
+    
+    <a class="btn" href="https://x.com/build/status/2135142326679019936" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|خبر مهم">
+  <summary><span class="tm">05:42</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">Kimi K3.2 Flash matches Kimi K3.1 Pro’s score of 43 on the Artificial Analysis Intelligence Index @Kimi_Moonshot &#x27;s Kimi K3.2 Flash is similar in…</span></span><span class="lk">♥ 1485</span></summary>
+  <div class="body">
+    <div class="meta"><b>Artificial Analysis</b> <bdi class="h" dir="ltr">@ArtificialAnlys</bdi> <span class="why">سبب القبول: قياس مستقل لـKimi K3.2 Flash (المخطط فتح مصدره): يعادل Kimi K3.1 Pro بـ43 نقطة على Intelligence Index ويتقدم بـ5 نقاط على DeepSeek V4.1 Flash، لكنه يستهلك 277 ألف رمز مخرج للمهمة (3.4 أضعاف Pro)</span></div>
+    <p class="full" dir="auto">Kimi K3.2 Flash matches Kimi K3.1 Pro’s score of 43 on the Artificial Analysis Intelligence Index @Kimi_Moonshot &#x27;s Kimi K3.2 Flash is similar in Intelligence level as MiniMax-M4 (max, 43) and 5 points ahead of DeepSeek V4.1 Flash 1214 (max, 38). Key results: ➤ Strong on agentic knowledge work: 1,747 Elo on AA-Briefcase, approximately level with GPT-6.3 Astra (1,750) ➤ Gains in physics and coding over Kimi K3.1 Pro: FrontierPhysics doubles to 10% and FrontierCode-AA 2.0 rises by 5 points to 30% ➤ High token usage: 277K output tokens per Intelligence Index task, 3.4x Kimi K3.1 Pro and among the highest of any model evaluated on Intelligence Index v5.1 Additional model details: ➤ Context window: 1M tokens ➤ Modalities: Text, image and video input, with text output ➤ Weights and license: Weights not yet published. Moonshot plans to release them in the coming weeks, with the license announced then</p>
+    <div class="dup">دُمجت 1 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@MrAhmadAwais</bdi>)</div>
+    <a class="btn" href="https://x.com/ArtificialAnlys/status/2135204301094150176" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|خبر مهم">
+  <summary><span class="tm">05:48</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">Meta&#x27;s Muse Glimmer 1.5 (xhigh) scores 36 on the Artificial Analysis Coding Agent Index, a point behind GLM-5.3-Flash (max) with less than a tent…</span></span><span class="lk">♥ 874</span></summary>
+  <div class="body">
+    <div class="meta"><b>Artificial Analysis</b> <bdi class="h" dir="ltr">@ArtificialAnlys</bdi> <span class="why">سبب القبول: نموذج Meta مفتوح الأوزان Muse Glimmer 1.5 (30B فقط — الأصغر بمؤشر وكلاء البرمجة Coding Agent Index) يحصد 36 نقطة متقدماً على Mistral 5 Nano (95B) وبفارق نقطة واحدة فقط عن GLM-5.3-Flash وبعدد رموز أقل</span></div>
+    <p class="full" dir="auto">Meta&#x27;s Muse Glimmer 1.5 (xhigh) scores 36 on the Artificial Analysis Coding Agent Index, a point behind GLM-5.3-Flash (max) with less than a tenth of its total parameters At 30B total parameters, Muse Glimmer 1.5 is the smallest open weights model on the Coding Agent Index Key results: ➤ Ahead of a model with 3 times its total parameters: 36 vs 31 for Mistral 5 Nano (max, 95B total, 7B active) ➤ Uneven across benchmarks: ahead of GLM-5.3-Flash (max) on FrontierCode-AA 2.0 (25% vs 18%), but behind on Terminal-Bench 4.1 (28% vs 38%) ➤ Fewer tokens: Running in Muse Code, Muse Glimmer 1.5 used 11.8M per task vs 15.2M for GLM-5.3-Flash (max) Congratulations to @AIatMeta on the release! 🧵</p>
+    
+    <a class="btn" href="https://x.com/ArtificialAnlys/status/2135205780882104521" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|خبر مهم">
+  <summary><span class="tm">02:04</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">Muse is getting REALLY good. It might be one of the best general-purpose AI agents out there right now. - It runs on its own computer in the clou…</span></span><span class="lk">♥ 25</span></summary>
+  <div class="body">
+    <div class="meta"><b>Simon Høiberg</b> <bdi class="h" dir="ltr">@SimonHoiberg</bdi> <span class="why">سبب القبول: ميتا تطلق «Muse Network»: وكيلك الشخصي Muse يتواصل وينسّق مباشرة مع وكلاء عائلتك وفريقك في الخلفية عبر حاسوب سحابي خاص به مع استئذانك قبل أي عملية شراء</span></div>
+    <p class="full" dir="auto">Muse is getting REALLY good. It might be one of the best general-purpose AI agents out there right now. - It runs on its own computer in the cloud - It builds its own tools when it needs one - It checks with me before it buys anything And today, @muse launched Muse Network. My Muse can now talk to my wife&#x27;s Muse. They coordinate things between us in the background - and only share what we allow them to. We&#x27;re hosting Christmas this year, so we put them to work: → The menu → Who cooks what → One shopping list They split it all up between them and filled the cart. We just approved it ✅ Such a cool experience. I&#x27;ve had AI agents working together in my company for months. Now it&#x27;s happening at home too. We&#x27;re getting there 💪 #MusePartner</p>
+    
+    <a class="btn" href="https://x.com/SimonHoiberg/status/2135149337051111846" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تنبيه أمني|إعلان مهم">
+  <summary><span class="tm">17:00</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-sec">تنبيه أمني</span><span class="tag t-ann">إعلان مهم</span></span><span class="sumtxt" dir="auto">الاستخدامات المسموح بها في Claude Opus 5.6 الجديد: أبحاث الأحياء المتقدمة 🟠 أبحاث الفيروسات والسموم 🟠 أبحاث التدريب المسبق للنماذج اللغوية ❌ معظم…</span></span><span class="lk">♥ 7</span></summary>
+  <div class="body">
+    <div class="meta"><b>الذكاء الاصطناعي بالعربية</b> <bdi class="h" dir="ltr">@AI_Arabic1</bdi> <span class="why">سبب القبول: خريطة القيود في Claude Opus 5.6 تشعل الجدل وملاحظة مجتمعية على منشور الإطلاق: حظر أو تحويل لنسخة أقدم في أبحاث التدريب المسبق والتشفير ونظرية الأعداد والخوارزميات الكمية، مقابل إتاحة البرمجة والرياضيات التطبيقية وقيود جزئية على الأمن السيبراني</span></div>
+    <p class="full" dir="auto">الاستخدامات المسموح بها في Claude Opus 5.6 الجديد: أبحاث الأحياء المتقدمة 🟠 أبحاث الفيروسات والسموم 🟠 أبحاث التدريب المسبق للنماذج اللغوية ❌ معظم أبحاث التشفير ❌ معظم أبحاث نظرية الأعداد ❌ معظم أبحاث الخوارزميات الكمية ❌ معظم أبحاث التعقيد الحسابي ❌ تحليل البرمجيات الخبيثة 🟠 الهندسة العكسية 🟠 اختبار الاختراق 🟠 تطوير البرمجيات ✅ الرياضيات التطبيقية ✅ 🟠 قيود جزئية ❌ محظور أو يحولك لنموذج قديم ✅ مسموح</p>
+    <div class="dup">دُمجت 1 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@Hesamation</bdi>)</div>
+    <a class="btn" href="https://x.com/AI_Arabic1/status/2135374817075351562" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|إعلان مهم">
+  <summary><span class="tm">12:50</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-ann">إعلان مهم</span></span><span class="sumtxt" dir="auto">نجحت سبيس إكس في إطلاق واستعادة معزز الصاروخ «سوبر هيفي» من الجيل الثالث للمرة الأولى، باستخدام الأذرع الميكانيكية لبرج الإطلاق في ولاية تكساس ال…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>فوربس الشرق الأوسط</b> <bdi class="h" dir="ltr">@ForbesME</bdi> <span class="why">سبب القبول: سبيس إكس تنجح للمرة الأولى في إطلاق واستعادة معزّز «سوبر هيفي» من الجيل الثالث بالأذرع الميكانيكية لبرج الإطلاق في تكساس خلال الرحلة التجريبية الـ16 لستارشيب</span></div>
+    <p class="full" dir="auto">نجحت سبيس إكس في إطلاق واستعادة معزز الصاروخ «سوبر هيفي» من الجيل الثالث للمرة الأولى، باستخدام الأذرع الميكانيكية لبرج الإطلاق في ولاية تكساس الأميركية، خلال الرحلة التجريبية الـ16 لمركبة «ستارشيب». ويمثل الإنجاز خطوة نحو تحقيق هدف الشركة المتمثل في استعادة مرحلتي الصاروخ خلال المهمة نفسها، وإعادة استخدامهما بالكامل لخفض تكاليف الرحلات الفضائية. #فوربس</p>
+    
+    <a class="btn" href="https://x.com/ForbesME/status/2135312102810104062" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">22:45</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️ You get it automatically if you’re on an eligible Pro, Max, Ultra or Team …</span></span><span class="lk">♥ 46131</span></summary>
+  <div class="body">
+    <div class="meta"><b>ClaudeDevs</b> <bdi class="h" dir="ltr">@ClaudeDevs</bdi> <span class="why">سبب القبول: تحديثات أنثروبيك للمستخدمين والمطورين: مضاعفة حدود الاستخدام (2x) للخطط المدفوعة حتى 3 يناير، وتغيير سلوك API في Opus/Sonnet 5.6 لإرسال ملخص التفكير بعد كل كتلة بدلاً من البث اللحظي</span></div>
+    <p class="full" dir="auto">Happy holidays! We’re giving you up to 2x usage until Jan 3, 4pm PT ❄️ You get it automatically if you’re on an eligible Pro, Max, Ultra or Team plan and your account was created before Dec 21, 10am PT. Have fun with Opus 5.6! Terms apply <a href="https://support.claude.com/en/articles/19096155" target="_blank" rel="noopener"><bdi dir="ltr">https://support.claude.com/en/articles/19096155</bdi></a></p>
+    <div class="dup">دُمجت 1 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/ClaudeDevs/status/2135099285721289000" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="خبر مهم|تنبيه أمني">
+  <summary><span class="tm">04:02</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-news">خبر مهم</span><span class="tag t-sec">تنبيه أمني</span></span><span class="sumtxt" dir="auto">AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:</span></span><span class="lk">♥ 5617</span></summary>
+  <div class="body">
+    <div class="meta"><b>Sam Altman</b> <bdi class="h" dir="ltr">@sama</bdi> <span class="why">سبب القبول: سام ألتمان يعلن رغبة OpenAI بالتعاون مع مجتمع التشفير لتعزيز أمن الإنترنت بالذكاء الاصطناعي، وسط دعوات لدعم النماذج المفتوحة منخفضة التكلفة في الدفاع السيبراني</span></div>
+    <p class="full" dir="auto">AI can help make the internet much more secure than it is today, and we want to work with the cryptography community to do that:</p>
+    <div class="dup">دُمجت 1 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@Hesamation</bdi>)</div>
+    <a class="btn" href="https://x.com/sama/status/2135179055028662577" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تحليل/فكرة|إعلان مهم">
+  <summary><span class="tm">07:53</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-idea">تحليل/فكرة</span><span class="tag t-ann">إعلان مهم</span></span><span class="sumtxt" dir="auto">Incredible open source projects for creating and animating 3D characters 1. - Humanoit, sculpt faces and fit clothes right in your browser 2. - c…</span></span><span class="lk">♥ 906</span></summary>
+  <div class="body">
+    <div class="meta"><b>Meng To</b> <bdi class="h" dir="ltr">@MengTo</bdi> <span class="why">سبب القبول: أدوات مفتوحة المصدر وسوق 3D والفيديو: 4 مشاريع مفتوحة لتصميم وتحريك الشخصيات (Humanoit وcharbaby وMesh2Hair وHandcraft)، وتحديث v2video بالفروع للوكلاء، وخفض أسعار Seedance 2.6 Flash حتى 70%</span></div>
+    <p class="full" dir="auto">Incredible open source projects for creating and animating 3D characters 1. <a href="https://github.com/azakhary/humanoit" target="_blank" rel="noopener"><bdi dir="ltr">https://github.com/azakhary/humanoit</bdi></a> - Humanoit, sculpt faces and fit clothes right in your browser 2. <a href="https://github.com/directed-games/charbaby" target="_blank" rel="noopener"><bdi dir="ltr">https://github.com/directed-games/charbaby</bdi></a> - charbaby, an experimental tool for turning reference photos into a rigged character 3. <a href="https://github.com/vibegameengine/mesh-2-hair" target="_blank" rel="noopener"><bdi dir="ltr">https://github.com/vibegameengine/mesh-2-hair</bdi></a> - Mesh2Hair, turn sculpted hair into individual strands 4. <a href="https://github.com/kevintngo/handcraft" target="_blank" rel="noopener"><bdi dir="ltr">https://github.com/kevintngo/handcraft</bdi></a> - Handcraft, 64 hand animations like catching a rope or drawing with a stylus</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@rileybrown</bdi> · <bdi dir="ltr">@OpenDesignHQ</bdi>)</div>
+    <a class="btn" href="https://x.com/MengTo/status/2135237208529666233" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|تحليل/فكرة">
+  <summary><span class="tm">06:55</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">IBM&#x27;s Bob Shell lands level with GitHub Copilot on the Artificial Analysis Coding Agent Index, scoring 21 with GPT-6 Luna We ran Bob Shell 2.1.0 …</span></span><span class="lk">♥ 625</span></summary>
+  <div class="body">
+    <div class="meta"><b>Artificial Analysis</b> <bdi class="h" dir="ltr">@ArtificialAnlys</bdi> <span class="why">سبب القبول: مقارنة هياكل الوكلاء (Harnesses) في Artificial Analysis: نفس النموذج GPT-6 Luna تتراوح نتيجته بين 17 و26 نقطة بحسب الـharness وحده (وIBM Bob Shell 2.1.0 يحقق 21 متعادلاً مع GitHub Copilot)، مع إتاحة تبديل الـharness وسط المحادثة في Orca</span></div>
+    <p class="full" dir="auto">IBM&#x27;s Bob Shell lands level with GitHub Copilot on the Artificial Analysis Coding Agent Index, scoring 21 with GPT-6 Luna We ran Bob Shell 2.1.0 from @IBM in our harness comparison, where every harness runs the same model. GPT-6 Luna scores anywhere from 17 to 26 depending on the harness. Key results: ➤ GPT-6 Luna (Max): 21, 10th, level with GitHub Copilot and ZCode ➤ Stops when images pile up: past its image limits, it ends the task ➤ Bobcoins: we couldn&#x27;t buy any, as we had issues with new account creation 🧵</p>
+    <div class="dup">دُمجت 3 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@orca_build</bdi> · <bdi dir="ltr">@MiniMax_Code</bdi>)</div>
+    <a class="btn" href="https://x.com/ArtificialAnlys/status/2135222634321178729" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|تحليل/فكرة">
+  <summary><span class="tm">02:58</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">Swarms just achieved escape velocity.</span></span><span class="lk">♥ 566</span></summary>
+  <div class="body">
+    <div class="meta"><b>Amjad Masad</b> <bdi class="h" dir="ltr">@amasad</bdi> <span class="why">سبب القبول: صعود «أسراب الوكلاء» ومنصات العمل الوكيلية: Replit Missions يفعّل أسراب وكلاء متعاونة بـOpus 5.6، وShopify تكشف معاينة shell.app كـharness وكيلي فوق Sidekick لبناء برمجيات مخصّصة للأعمال</span></div>
+    <p class="full" dir="auto">Swarms just achieved escape velocity.</p>
+    <div class="dup">دُمجت 1 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@tokifyi</bdi>)</div>
+    <a class="btn" href="https://x.com/amasad/status/2135163067411640469" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|خبر مهم">
+  <summary><span class="tm">16:30</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">Now your agent can joins the Google Meet. Give your OpenBot agent a seat at your next meeting, keeps track of the discussion, and gets work done …</span></span><span class="lk">♥ 429</span></summary>
+  <div class="body">
+    <div class="meta"><b>OpenBot</b> <bdi class="h" dir="ltr">@OpenBot_</bdi> <span class="why">سبب القبول: تحديث OpenBot: إتاحة انضمام وكيلك الذكي مباشرة إلى اجتماعات Google Meet لمتابعة النقاش وإنجاز المهام بالتوازي أثناء الاجتماع</span></div>
+    <p class="full" dir="auto">Now your agent can joins the Google Meet. Give your OpenBot agent a seat at your next meeting, keeps track of the discussion, and gets work done while you talk. Here’s how it works.</p>
+    
+    <a class="btn" href="https://x.com/OpenBot_/status/2135367254673871200" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|تحليل/فكرة">
+  <summary><span class="tm">14:45</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">I just shipped a little Wrapped feature for DataFast users and got curious what my own startup’s Wrapped would look like. So... DataFast Wrapped …</span></span><span class="lk">♥ 82</span></summary>
+  <div class="body">
+    <div class="meta"><b>Marc Lou</b> <bdi class="h" dir="ltr">@marclou</bdi> <span class="why">سبب القبول: بيانات تتبع 15 ألف موقع (DataFast 2026، مليار دولار مدفوعات): زيارات الذكاء الاصطناعي نمت 135% مقابل 8% للزيارات العامة، وجلب ChatGPT مبيعات بـ821 ألف دولار، فيما يرى 56% من خبراء البحث أن فرق SEO ستتولى الظهور في AI عام 2027</span></div>
+    <p class="full" dir="auto">I just shipped a little Wrapped feature for DataFast users and got curious what my own startup’s Wrapped would look like. So... DataFast Wrapped 2026: - 1,137 customers - 15,043 websites - 2.38 billion pageviews - 15.1 million payments - $1,018,518,124 in tracked payments Some things I found interesting digging into the data: 📱 Mobile accounted for 72% of traffic 🤖 ChatGPT sent $821K worth of paying customers to DataFast users 🛒 Black Friday generated 2.9× more money than Cyber Monday 📈 AI traffic grew 135% while overall traffic grew just 8% across the same websites. 🕷️ Meta made more verified bot requests than OpenAI, Google, Microsoft and Anthropic combined 🤖 robots.txt was requested 85× more often than llms.txt 🇦🇺 Australia ranked 16th for traffic but 2nd for revenue 💰 $9.99 was paid 119x more often than $10 🐧 398 pageviews came from Antarctica</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@sengineland</bdi>)</div>
+    <a class="btn" href="https://x.com/marclou/status/2135340869092053340" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|تحليل/فكرة">
+  <summary><span class="tm">22:39</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">Imagine spending 6 months building a $29/month AI startup just for some dude to recreate it in Luma on his lunch break. And then share it for fre…</span></span><span class="lk">♥ 28</span></summary>
+  <div class="body">
+    <div class="meta"><b>Alex Prompter</b> <bdi class="h" dir="ltr">@alex_prompter</bdi> <span class="why">سبب القبول: Luma تطلق «Luma Build» لبناء ومشاركة أدوات إبداعية بالذكاء الاصطناعي دون برمجة، ومطوّرون يستعرضون استنساخ Calendly في 20 دقيقة وإصلاح 7 شكاوى مستخدمين بمهارة Claude — تهديد مباشر لتطبيقات «الميزة الواحدة»</span></div>
+    <p class="full" dir="auto">Imagine spending 6 months building a $29/month AI startup just for some dude to recreate it in Luma on his lunch break. And then share it for free. Luma Build lets you describe a creative tool in plain English, build it, remix other people’s tools and chain them together. A disturbing number of AI startups are about to find out their entire business was a feature.</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@SimonHoiberg</bdi> · <bdi dir="ltr">@levelsio</bdi>)</div>
+    <a class="btn" href="https://x.com/alex_prompter/status/2135097805886902533" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تنبيه أمني|تحليل/فكرة">
+  <summary><span class="tm">13:00</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-sec">تنبيه أمني</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">Almost 1,000 people bookmarked this over the weekend 🤯 If you only have 5 minutes instead of a whole weekend, do this instead: ・install @RepoBeag…</span></span><span class="lk">♥ 20</span></summary>
+  <div class="body">
+    <div class="meta"><b>Javier Bits • priv/acc</b> <bdi class="h" dir="ltr">@javierbits</bdi> <span class="why">سبب القبول: قاعدتان لأمن المطورين مع الوكلاء في 2027: فحص مستودعات Hugging Face وحزم npx بأداة RepoBeagle قبل التنزيل، وإدراج فحص أمني آلي بالـLLM لكل Pull Request قبل الدمج</span></div>
+    <p class="full" dir="auto">Almost 1,000 people bookmarked this over the weekend 🤯 If you only have 5 minutes instead of a whole weekend, do this instead: ・install @RepoBeagle ・install the skill into your harness ・gate `hf download` and `npx`, that catches 90% of the dumb ways people get burned Happy Tuesday!</p>
+    <div class="dup">دُمجت 1 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@arvidkahl</bdi>)</div>
+    <a class="btn" href="https://x.com/javierbits/status/2135314594876834026" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|تحليل/فكرة">
+  <summary><span class="tm">16:21</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">يتوقع غالبية المستثمرين بلوغ طفرة الإنفاق على البنية التحتية للذكاء الاصطناعي ذروتها بحلول عام 2028، وسط تزايد الشكوك بشأن قدرة شركات التكنولوجيا…</span></span><span class="lk">♥ 0</span></summary>
+  <div class="body">
+    <div class="meta"><b>أرقام العالمية</b> <bdi class="h" dir="ltr">@ArgaamIM</bdi> <span class="why">سبب القبول: مسح للمستثمرين يتوقع بلوغ طفرة الإنفاق على البنية التحتية للذكاء الاصطناعي ذروتها بحلول 2028 وسط تساؤلات عن استدامة ضخ الأموال بمراكز البيانات والرقائق بالمعدلات الحالية</span></div>
+    <p class="full" dir="auto">يتوقع غالبية المستثمرين بلوغ طفرة الإنفاق على البنية التحتية للذكاء الاصطناعي ذروتها بحلول عام 2028، وسط تزايد الشكوك بشأن قدرة شركات التكنولوجيا الكبرى على مواصلة ضخ الأموال في مراكز البيانات والرقائق المتقدمة بالمعدلات الحالية. لمزيد من التفاصيل: <a href="https://www.argaam.com/ar/article/articledetail/id/1962906" target="_blank" rel="noopener"><bdi dir="ltr">https://www.argaam.com/ar/article/articledetail/id/1962906</bdi></a></p>
+    
+    <a class="btn" href="https://x.com/ArgaamIM/status/2135365230439903410" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|إعلان مهم">
+  <summary><span class="tm">03:15</span><span class="summain"><span class="sumbadges"><span class="badge sc-ok">7/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-ann">إعلان مهم</span></span><span class="sumtxt" dir="auto">AA-Omniscience v1.1, our proprietary knowledge and hallucination benchmark, has been verified by @EpochAIResearch HLE-Diamond by @CAIS and @scale…</span></span><span class="lk">♥ 84</span></summary>
+  <div class="body">
+    <div class="meta"><b>Artificial Analysis</b> <bdi class="h" dir="ltr">@ArtificialAnlys</bdi> <span class="why">سبب القبول: معهد Epoch AI يتحقق رسمياً من موثوقية 4 اختبارات معيارية منها AA-Omniscience v1.1 (للإهلوسة) وHLE-Diamond، ويكشف عيباً في اختبار خامس؛ وشراكة «شنايدر إلكتريك» و«آوتسايت» لتحسين تدفق المسافرين بمطارات الخليج</span></div>
+    <p class="full" dir="auto">AA-Omniscience v1.1, our proprietary knowledge and hallucination benchmark, has been verified by @EpochAIResearch HLE-Diamond by @CAIS and @scale_AI, another benchmark in the Artificial Analysis Intelligence Index, has also been verified</p>
+    <div class="dup">دُمجت 1 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@ForbesME</bdi>)</div>
+    <a class="btn" href="https://x.com/ArtificialAnlys/status/2135167225388789883" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details></div>
+</section><section class="block cat-sec" id="s3" data-total="11">
+  <div class="sec-head"><h2>🧭 أفكار وإدارة ومعرفة</h2><span class="count sec-cnt">11 خبر مُصفّى</span></div>
+  <div class="sum"><div class="sum-t">ماذا يحدث ولماذا يهم؟ (ملخص توضيحي للقسم)</div><ul><li>الصحة والبيئة والخدمات (ماذا يحدث؟): حذّرت وزارة الصحة أن 90% من حالات العناية المركزة للإنفلونزا لم يتلقوا اللقاح، ودُشّن مبنى «كابسارك» كأول مبنى Net Zero في المملكة يولّد 130% من طاقته، وانضمت محمية الإمام عبدالعزيز للقائمة الخضراء العالمية، وحصد «طيران الرياض» 4 جوائز تصميم عالمية. لماذا يهم؟ مزيج من التنبيه الصحي العاجل ومؤشرات ملموسة على تطور الاستدامة وجودة المشاريع الوطنية.</li><li>المهنة وريادة الأعمال في 2027 (ماذا يحدث؟): خلاصات Y Combinator تؤكد أن بناء منتج يحتاج له الناس والحديث مع عميل واحد اليوم أهم من القراءة الطويلة، بينما يوضح مختصون أن الجيل الجديد يرفع سقف المنافسة المهنية بدمج البرمجة وAI يومياً في عمله الفعلي. لماذا يهم؟ القيمة المهنية والتجارية تتجه لمن يطبّق الأدوات على مشكلات حقيقية ويتحقق منها ميدانياً.</li><li>المجتمع والطقس (ماذا يحدث؟): إشادة بنموذج مصنع بالرياض تديره 176 موظفة سعودية بينهن 77 من ذوات الاحتياجات الخاصة، وتواصل إغاثات مركز الملك سلمان في اليمن وغزة، بالتزامن مع ذروة برودة الشتاء ومؤشرات حالة مطرية الأسبوع المقبل. لماذا يهم؟ لقطات إيجابية مجتمعية وتنبيه عملي لطقس الأسبوع القادم.</li></ul></div>
+  <div class="list"><details class="acc" data-tags="تنبيه أمني|رقم مهم">
+  <summary><span class="tm">16:44</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-sec">تنبيه أمني</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">صدور توضيحات مهمة من وزارة الصحة.. &quot;على الجميع أخذ لقاح الإنفلونزا الموسمية وعدم تأجيله&quot;: • 9 من كل 10 مصابين بالإنفلونزا ممن دخلوا العناية المرك…</span></span><span class="lk">♥ 385</span></summary>
+  <div class="body">
+    <div class="meta"><b>أخبار السعودية</b> <bdi class="h" dir="ltr">@SaudiNews50</bdi> <span class="why">سبب القبول: تحذير رسمي من وزارة الصحة السعودية: 9 من كل 10 مصابين بالإنفلونزا الموسمية دخلوا العناية المركزة لم يتلقوا اللقاح؛ دعوة عاجلة للتطعيم عبر تطبيق «صحتي» لجميع الأعمار من 6 أشهر فأكثر</span></div>
+    <p class="full" dir="auto">صدور توضيحات مهمة من وزارة الصحة.. &quot;على الجميع أخذ لقاح الإنفلونزا الموسمية وعدم تأجيله&quot;: • 9 من كل 10 مصابين بالإنفلونزا ممن دخلوا العناية المركزة لم يتلقوا اللقاح. • التوصية بتلقي اللقاح لجميع أفراد المجتمع من عمر 6 أشهر فأكثر. • التطعيم السنوي يحد من مضاعفات الإنفلونزا الخطيرة. • الفئات الأكثر عرضة للمضاعفات: المصابون بالأمراض المزمنة. المصابون بضعف المناعة. المصابون بالسمنة المفرطة. البالغون من عمر 50 عامًا فأكثر. الأطفال من 6 أشهر إلى 5 سنوات. الحوامل. العاملون بالقطاع الصحي والمتعاملون مع الجمهور. • ضرورة تطعيم الأطفال ومساعدة كبار السن وذوي الإعاقة على تلقي اللقاح. • اللقاح متوفر في المراكز الصحية. • حجز موعد التطعيم عبر تطبيق «صحتي». • المبادرة بالتطعيم وعدم تأجيله. -</p>
+    <div class="dup">دُمجت 3 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/SaudiNews50/status/2135370829890191505" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">16:42</span><span class="summain"><span class="sumbadges"><span class="badge sc-hi">9/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">سمو وزير الطاقة، وزير الصناعة والثروة المعدنية يدشّن المبنى الجديد لكلية كابسارك للسياسات العامة، أول مبنى في المملكة مصمّم لتحقيق صافي استهلاك ص…</span></span><span class="lk">♥ 353</span></summary>
+  <div class="body">
+    <div class="meta"><b>أخبار السعودية</b> <bdi class="h" dir="ltr">@SaudiNews50</bdi> <span class="why">سبب القبول: وزير الطاقة يدشّن المبنى الجديد لكلية «كابسارك» للسياسات العامة (+20 ألف م²)، أول مبنى في المملكة بصافي استهلاك صفري للطاقة (Net Zero) ويستهدف توليد 130% من حاجته السنوية للكهرباء</span></div>
+    <p class="full" dir="auto">سمو وزير الطاقة، وزير الصناعة والثروة المعدنية يدشّن المبنى الجديد لكلية كابسارك للسياسات العامة، أول مبنى في المملكة مصمّم لتحقيق صافي استهلاك صفري للطاقة (Net Zero). وبتصميم معماري مستوحى من البيئة السعودية، يمتد هذا المبنى الأيقوني على مساحة تتجاوز 20 ألف متر مربع، ويستهدف توليد ما يعادل 130% من احتياجاته السنوية المتوقعة من الكهرباء، ليجمع بين إبداع التصميم والابتكار في الاستدامة. وقد حصد المبنى جائزة العمارة الدولية لعام 2025، ضمن فئة الكليات والجامعات، تقديرًا لتميّز تصميمه المعماري.</p>
+    
+    <a class="btn" href="https://x.com/SaudiNews50/status/2135370335088148881" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|خبر مهم">
+  <summary><span class="tm">16:55</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">هذا مصنع في الرياض تديره 176 موظفة سعودية 🇸🇦 منهم 77 موظفة من الاحتياجات الخاصة اعجبني انهم موفرين لهم حضانة للاطفال ومواصلات اتمنى نشوف اكثر من …</span></span><span class="lk">♥ 170</span></summary>
+  <div class="body">
+    <div class="meta"><b>هامورة</b> <bdi class="h" dir="ltr">@all_hamor</bdi> <span class="why">سبب القبول: نموذج تمكين وتوطين ملهم: مصنع في الرياض تديره 176 موظفة سعودية بينهن 77 من ذوات الاحتياجات الخاصة مع توفير حضانة أطفال ومواصلات</span></div>
+    <p class="full" dir="auto">هذا مصنع في الرياض تديره 176 موظفة سعودية 🇸🇦 منهم 77 موظفة من الاحتياجات الخاصة اعجبني انهم موفرين لهم حضانة للاطفال ومواصلات اتمنى نشوف اكثر من الشركات اللي يعتمدون على عيال البلد👍🏼</p>
+    
+    <a class="btn" href="https://x.com/all_hamor/status/2135373694708982175" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تحليل/فكرة">
+  <summary><span class="tm">05:39</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">The lie the startup world tells founders/// &quot;Build something you&#x27;re passionate about.&quot; YC&#x27;s version is better: &quot;Build something people want so ba…</span></span><span class="lk">♥ 83</span></summary>
+  <div class="body">
+    <div class="meta"><b>YC Insights.</b> <bdi class="h" dir="ltr">@YCInsight</bdi> <span class="why">سبب القبول: دروس Y Combinator للمؤسسين: لا تبنِ ما تحبه فقط بل ما يحتاجه الناس لدرجة الدفع مقابل نسخة بدائية منه، وتوقّف عن القراءة لتجري اليوم محادثة واحدة مع عميل يعاني فعلاً من المشكلة</span></div>
+    <p class="full" dir="auto">The lie the startup world tells founders/// &quot;Build something you&#x27;re passionate about.&quot; YC&#x27;s version is better: &quot;Build something people want so badly they&#x27;d pay for a bad version.&quot; Passion helps you survive the hard parts. But the business works because people need it, not because you love building it.</p>
+    <div class="dup">دُمجت 2 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/YCInsight/status/2135203420520989145" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تحليل/فكرة">
+  <summary><span class="tm">14:26</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">اللي يعجبني في الجيل القادم (الماليين) ان عندهم رغبة حقيقية بالتعلم والتجربة وما عندهم resistance للتقنيات الجديدة وللي يشتكي من ارتفاع متطلبات ا…</span></span><span class="lk">♥ 53</span></summary>
+  <div class="body">
+    <div class="meta"><b>Beyond the Mean</b> <bdi class="h" dir="ltr">@BeyondTheMu</bdi> <span class="why">سبب القبول: تحوّل المنافسة المهنية في 2027: الجيل الجديد من الماليين والمهنيين يتبنى البرمجة والذكاء الاصطناعي بلا مقاومة، وأنجع طريقة للتعلم هي تطبيق AI على مشروعك الفعلي اليوم لا الاكتفاء بالدورات</span></div>
+    <p class="full" dir="auto">اللي يعجبني في الجيل القادم (الماليين) ان عندهم رغبة حقيقية بالتعلم والتجربة وما عندهم resistance للتقنيات الجديدة وللي يشتكي من ارتفاع متطلبات الوظايف (الجيدة) ترى هذولا هم اللي قاعدين يرفعون سقف المنافسة فيه وجاية اجيال بترفعه اكثر واكثر المجال ما عاد يكفي فيه انك تقرا تعريفين وتقول انا جاهز انافس ترى فيه وحوش قادمين يتطورون كل يوم ولو بشي بسيط فالحق القطار معهم اذا كنت فعلا تبي تنافس وعدنا قبل نهاية ديسمبر يا ابطال 🔥</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@alex_prompter</bdi> · <bdi dir="ltr">@rileybrown</bdi>)</div>
+    <a class="btn" href="https://x.com/BeyondTheMu/status/2135336131243683892" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تحليل/فكرة|إعلان مهم">
+  <summary><span class="tm">16:30</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-idea">تحليل/فكرة</span><span class="tag t-ann">إعلان مهم</span></span><span class="sumtxt" dir="auto">دون مراجعة الجوازات.. خطوات إصدار تصاريح السفر لأفراد الأسرة عبر أبشر يمكن إصدار تصاريح السفر لأفراد الأسرة إلكترونيًا من خلال الخطوات الآتية: ▪️…</span></span><span class="lk">♥ 19</span></summary>
+  <div class="body">
+    <div class="meta"><b>خبر عاجل</b> <bdi class="h" dir="ltr">@AJELNEWS24</bdi> <span class="why">سبب القبول: خدمات رقمية عملية: خطوات إصدار تصاريح السفر لأفراد الأسرة إلكترونياً عبر «أبشر» دون مراجعة الجوازات، وخطوات تقديم عذر الغياب الدراسي في منصة «مدرستي»</span></div>
+    <p class="full" dir="auto">دون مراجعة الجوازات.. خطوات إصدار تصاريح السفر لأفراد الأسرة عبر أبشر يمكن إصدار تصاريح السفر لأفراد الأسرة إلكترونيًا من خلال الخطوات الآتية: ▪️ تسجيل الدخول إلى حساب ولي الأمر في منصة أبشر. ▪️ اختيار خدمات أفراد الأسرة. ▪️ اختيار «خدمات». ▪️ اختيار «تصاريح السفر لأفراد الأسرة». ▪️ استكمال متطلبات الخدمة وإصدار التصريح.</p>
+    <div class="dup">دُمجت 1 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@sersaudi</bdi>)</div>
+    <a class="btn" href="https://x.com/AJELNEWS24/status/2135367257148518525" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|خبر مهم">
+  <summary><span class="tm">16:35</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">خمس سنوات من العمل وفق المعايير العالمية تُتوّج بانضمام محمية الإمام عبدالعزيز بن محمد الملكية إلى القائمة الخضراء، في خطوة تعكس تقدم المملكة في …</span></span><span class="lk">♥ 17</span></summary>
+  <div class="body">
+    <div class="meta"><b>مشاريع السعودية</b> <bdi class="h" dir="ltr">@SaudiProject</bdi> <span class="why">سبب القبول: انضمام محمية الإمام عبدالعزيز بن محمد الملكية إلى القائمة الخضراء للاتحاد الدولي لحفظ الطبيعة (IUCN) بعد 5 سنوات من استيفاء المعايير العالمية للاستدامة</span></div>
+    <p class="full" dir="auto">خمس سنوات من العمل وفق المعايير العالمية تُتوّج بانضمام محمية الإمام عبدالعزيز بن محمد الملكية إلى القائمة الخضراء، في خطوة تعكس تقدم المملكة في إدارة المناطق المحمية واستدامتها</p>
+    
+    <a class="btn" href="https://x.com/SaudiProject/status/2135368567000649898" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="رقم مهم|خبر مهم">
+  <summary><span class="tm">01:35</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-num">رقم مهم</span><span class="tag t-news">خبر مهم</span></span><span class="sumtxt" dir="auto">في إطار المشاريع الإغاثية والإنسانية التي تنفذها المملكة في عدد من الدول عبر ذراعها الإنساني مركز الملك سلمان للإغاثة والأعمال الإنسانية : •محافظ…</span></span><span class="lk">♥ 11</span></summary>
+  <div class="body">
+    <div class="meta"><b>خبر عاجل</b> <bdi class="h" dir="ltr">@AJELNEWS24</bdi> <span class="why">سبب القبول: جهود مركز الملك سلمان للإغاثة في اليمن وغزة والسودان: 16 شاحنة إغاثية لعدن، و18 مشروعاً طبياً تطوعياً بتعز، و849 سلة غذائية بحضرموت وأبين، و472 قسيمة شرائية لشمال غزة</span></div>
+    <p class="full" dir="auto">في إطار المشاريع الإغاثية والإنسانية التي تنفذها المملكة في عدد من الدول عبر ذراعها الإنساني مركز الملك سلمان للإغاثة والأعمال الإنسانية : •محافظة عدن: تسيير 7 شاحنات إغاثية جديدة. •محافظة تعز: تدشين 18 مشروعًا طبيًّا تطوعيًّا. •محافظتا حضرموت وأبين: توزيع 849 سلة غذائية. •شمال قطاع غزة: تقديم 472 قسيمة شرائية. •محلية سنجة (ولاية سنار، السودان): توزيع 1,195 سلة غذائية. 🇸🇦🇸🇦</p>
+    <div class="dup">دُمجت 1 تغريدة متابعة لنفس الحدث من نفس المصدر</div>
+    <a class="btn" href="https://x.com/AJELNEWS24/status/2135142129060200457" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="إعلان مهم|رقم مهم">
+  <summary><span class="tm">15:01</span><span class="summain"><span class="sumbadges"><span class="badge sc-md">8/10</span><span class="tag t-ann">إعلان مهم</span><span class="tag t-num">رقم مهم</span></span><span class="sumtxt" dir="auto">طيران الرياض @RiyadhAir يحصد 4 جوائز عالمية ضمن جوائز TheDesignAir 2026 تقدير لتميّز تصاميم مقصوراته وهويته المستوحاة من الثقافة السعودية. —أبرز …</span></span><span class="lk">♥ 9</span></summary>
+  <div class="body">
+    <div class="meta"><b>في السعودية</b> <bdi class="h" dir="ltr">@inSaudi</bdi> <span class="why">سبب القبول: «طيران الرياض» يحصد 4 جوائز عالمية ضمن جوائز TheDesignAir 2026 بينها أفضل شركة طيران بالتصميم في الشرق الأوسط وأفضل تصميم لمقصورات الأعمال وبريميوم</span></div>
+    <p class="full" dir="auto">طيران الرياض @RiyadhAir يحصد 4 جوائز عالمية ضمن جوائز TheDesignAir 2026 تقدير لتميّز تصاميم مقصوراته وهويته المستوحاة من الثقافة السعودية. —أبرز التفاصيل: • أفضل شركة طيران من حيث التصميم في الشرق الأوسط. • أفضل تصميم جديد للسياحية بريميوم. • أفضل تصميم جديد لدرجة الأعمال. • أفضل تصميم جديد لدرجة الأعمال النخبة. إنجاز يعكس حضور الهوية السعودية والابتكار في عالم الطيران.</p>
+    
+    <a class="btn" href="https://x.com/inSaudi/status/2135344870659076537" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تحليل/فكرة|تنبيه أمني">
+  <summary><span class="tm">16:15</span><span class="summain"><span class="sumbadges"><span class="badge sc-ok">7/10</span><span class="tag t-idea">تحليل/فكرة</span><span class="tag t-sec">تنبيه أمني</span></span><span class="sumtxt" dir="auto">•ديسمبر ويناير أبرد شهور السنة في الشرق الأوسط. •تبلغ البرودة ذروتها أواخر ديسمبر وأوائل يناير. (الخبير عبدالله المسند) -</span></span><span class="lk">♥ 454</span></summary>
+  <div class="body">
+    <div class="meta"><b>أخبار السعودية</b> <bdi class="h" dir="ltr">@SaudiNews50</bdi> <span class="why">سبب القبول: الطقس بالمملكة: ذروة البرودة أواخر ديسمبر وأوائل يناير (المسند)، وأمطار وضباب ورياح مغبرة على 6 مناطق اليوم مع مؤشرات لحالة مطرية الأسبوع المقبل</span></div>
+    <p class="full" dir="auto">•ديسمبر ويناير أبرد شهور السنة في الشرق الأوسط. •تبلغ البرودة ذروتها أواخر ديسمبر وأوائل يناير. (الخبير عبدالله المسند) -</p>
+    <div class="dup">دُمجت 2 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@AJELNEWS24</bdi>)</div>
+    <a class="btn" href="https://x.com/SaudiNews50/status/2135363643118104955" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details><details class="acc" data-tags="تحليل/فكرة">
+  <summary><span class="tm">03:32</span><span class="summain"><span class="sumbadges"><span class="badge sc-ok">7/10</span><span class="tag t-idea">تحليل/فكرة</span></span><span class="sumtxt" dir="auto">I&#x27;m BEGGING you to run this prompt before 2027. If you&#x27;ve been working on the same project with ChatGPT or Claude for months, this can be the mos…</span></span><span class="lk">♥ 25</span></summary>
+  <div class="body">
+    <div class="meta"><b>Robert Youssef</b> <bdi class="h" dir="ltr">@rryssf</bdi> <span class="why">سبب القبول: 3 أفكار تشغيلية عملية: استخراج «برومبت رئيسي» من سجل محادثاتك وقراراتك السابقة، وبناء «وضع المسودة والتراجع السهل» في منصات الأعمال، وإدارة البيع الجزئي عند الهدف الأول</span></div>
+    <p class="full" dir="auto">I&#x27;m BEGGING you to run this prompt before 2027. If you&#x27;ve been working on the same project with ChatGPT or Claude for months, this can be the most valuable thing you feed your AI all year: &quot;Apply the entire methodology in this article to my project. Go through every previous conversation, instruction, decision, mistake, and file you can access. Understand what I&#x27;ve ultimately been trying to achieve, question the assumptions we&#x27;ve made along the way, identify opportunities we&#x27;ve overlooked and find better ways to reach my original goal. Use everything we&#x27;ve learned so far to rethink, simplify and improve the project. Research alternatives independently, test your improvements and implement everything you can safely change. Only involve me when absolutely necessary or when my approval is required. I want you to take the initiative and get me as close as possible to the outcome I&#x27;ve been working towards.&quot; Don&#x27;t let something you&#x27;ve been struggling with since 2026 become another unfinished project in 2027. Five minutes with this prompt could save you another six months of going in circles. Thank me later.</p>
+    <div class="dup">دُمجت 3 تغريدة مكررة حول نفس الحدث (منها: <bdi dir="ltr">@rjs</bdi> · <bdi dir="ltr">@gregisenberg</bdi> · <bdi dir="ltr">@abo_ammartasi</bdi>)</div>
+    <a class="btn" href="https://x.com/rryssf/status/2135171460797001873" target="_blank" rel="noopener">فتح التغريدة الأصلية على X ↗</a>
+  </div>
+</details></div>
+</section>
+</section>
+</main>
+<footer><div class="wrap">إحاطة X اليومية — 22 ديسمبر 2026 · النصوص منقولة من X كما نُشرت، والأخبار غير الرسمية لم يُتحقق منها خارج X.</div></footer>
+<script>
+const q=document.getElementById('q');
+const emptyMsg=document.getElementById('empty-msg');
+let activeTag='ALL';
+function applyFilter(){
+  const v=q.value.trim().toLowerCase();
+  const filtering=(activeTag!=='ALL'||v.length>0);
+  let totalVisible=0;
+  document.querySelectorAll('section.cat-sec').forEach(sec=>{
+    let vis=0;
+    const total=Number(sec.dataset.total||0);
+    sec.querySelectorAll('details.acc').forEach(d=>{
+      const tags=(d.dataset.tags||'').split('|');
+      const tagOk=(activeTag==='ALL'||tags.includes(activeTag));
+      const textOk=(!v||d.textContent.toLowerCase().includes(v));
+      const show=(tagOk&&textOk);
+      d.style.display=show?'':'none';
+      if(show) vis++;
+    });
+    totalVisible+=vis;
+    sec.style.display=(filtering&&vis===0)?'none':'';
+    const cnt=sec.querySelector('.sec-cnt');
+    if(cnt) cnt.textContent=filtering?`عرض ${vis} من ${total}`:`${total} خبر مُصفّى`;
+  });
+  emptyMsg.style.display=(filtering&&totalVisible===0)?'block':'none';
+}
+q.addEventListener('input',applyFilter);
+document.querySelectorAll('.fbtn').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.fbtn').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    activeTag=b.dataset.filter;
+    applyFilter();
+  });
+});
+document.querySelectorAll('.rtab').forEach(b=>{
+  b.addEventListener('click',()=>{
+    document.querySelectorAll('.rtab').forEach(x=>x.classList.remove('active'));
+    b.classList.add('active');
+    const tr=b.dataset.rtrack;
+    document.querySelectorAll('.radar-card').forEach(c=>{
+      c.style.display=(tr==='ALL'||c.dataset.track===tr)?'':'none';
+    });
+  });
+});
+</script>
+</body></html>
